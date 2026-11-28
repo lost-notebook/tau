@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Cayley's theorem (Level 5)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/algebra/group_theory/cayley_theorem/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** Added `cayley_theorem`: for every group G there is an injective group homomorphism `G →* Equiv.Perm G`. The explanatory Lean proof builds it by hand: g goes to the permutation x ↦ g·x (inverse x ↦ g⁻¹·x), which respects products by associativity, and is injective because applying it to 1 gives back g. Includes a diagram of the four permutations of the 4-hour clock.
+- **Why:** Next Level 5 theorem of the roadmap. Built on the `level-5` branch.
+- **Impact:** No id change. No relations to existing theorems (the roadmap planned none). Statement choice: "isomorphic to a subgroup of Sym(G)" is stated as "there is an injective homomorphism into `Equiv.Perm G`", which is equivalent (the README explains why); groups may be infinite. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Euler's theorem (Level 5)
 
 - **Type:** theorem

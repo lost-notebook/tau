@@ -10,6 +10,7 @@ Groups, subgroups, homomorphisms, actions.
 
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
+| [Cayley's theorem](../theorems/algebra/group_theory/cayley_theorem/README.md) | 5 | Group theory | Every group G is isomorphic to a group of permutations: to a subgroup of the symmetric group Sym(G) of all bijections from G to itself. |
 | [Lagrange's theorem](../theorems/algebra/group_theory/lagrange_theorem/README.md) | 5 | Group theory | If H is a subgroup of a finite group G, then the number of elements of H divides the number of elements of G. |
 
 ## Also related to this area

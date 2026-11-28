@@ -69,6 +69,19 @@
       ]
     },
     {
+      "id": "cayley_theorem",
+      "title": "Cayley's theorem",
+      "level": 5,
+      "categories": [
+        "group_theory"
+      ],
+      "path": "theorems/algebra/group_theory/cayley_theorem",
+      "status": "proven",
+      "proofs": [
+        "left_multiplication"
+      ]
+    },
+    {
       "id": "contrapositive_equivalence",
       "title": "A statement is equivalent to its contrapositive",
       "level": 0,

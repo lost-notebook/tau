@@ -1,0 +1,49 @@
+id: cayley_theorem
+title: Cayley's theorem
+aliases: ["Cayley's representation theorem", "representation theorem for groups", "every group is a permutation group", "left regular representation is faithful"]
+status: proven
+
+statement:
+  informal: >-
+    Every group G is isomorphic to a group of permutations: to a subgroup of
+    the symmetric group Sym(G) of all bijections from G to itself.
+  lean_reading: >-
+    For every type G (in the lowest universe) with a group structure, there
+    is a group homomorphism f from G to Equiv.Perm G, the group of all
+    bijections from G to G under composition, such that f is injective
+    (different elements of G are sent to different bijections).
+
+categories: [group_theory]
+level: 5
+
+primary_proof: left_multiplication
+proofs:
+  - id: left_multiplication
+    title: Left multiplication proof
+    style: explanatory
+    techniques: [construction]
+    difficulty: 2
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Every finite group with n elements is isomorphic to a subgroup of the symmetric group Sₙ"
+  - "A group action of G on a set X is the same as a homomorphism from G to the permutations of X"
+
+mathlib: [MulAction.toPermHom, Equiv.mulLeft, Equiv.Perm]
+
+sources:
+  - url: https://proofwiki.org/wiki/Cayley%27s_Representation_Theorem
+    supports: statement (every group is isomorphic to a permutation group; every finite group to a subgroup of Sₙ) and the proof with the left regular representation λ_x, which is a homomorphism (λ_x ∘ λ_y = λ_xy) with trivial kernel (λ_x(e) = x)
+  - url: https://en.wikipedia.org/wiki/Cayley%27s_theorem
+    supports: statement, the proof with f_g(x) = g ∗ x (a bijection, g ↦ f_g is an injective homomorphism into Sym(G)), and the history (Cayley 1854, Jordan, Dyck 1882)
+
+review:
+  statement: pending
+  explanation: pending
