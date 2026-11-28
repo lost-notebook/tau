@@ -7,7 +7,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 ## Foundations
 
 - [Logic](logic.md) (2)
-- [Set theory](set_theory.md) (1)
+- [Set theory](set_theory.md) (2)
 - Category theory (0)
 
 ## Number theory
@@ -55,7 +55,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 
 ## Combinatorics
 
-- Counting (0)
+- [Counting](enumerative_combinatorics.md) (1)
 - Graph theory (0)
 - Combinatorial structures (0)
 

@@ -1,6 +1,20 @@
 {
   "nodes": [
     {
+      "id": "card_powerset",
+      "title": "A set with n elements has 2ⁿ subsets",
+      "level": 0,
+      "categories": [
+        "set_theory",
+        "enumerative_combinatorics"
+      ],
+      "path": "theorems/foundations/set_theory/card_powerset",
+      "status": "proven",
+      "proofs": [
+        "add_one_element"
+      ]
+    },
+    {
       "id": "contrapositive_equivalence",
       "title": "A statement is equivalent to its contrapositive",
       "level": 0,

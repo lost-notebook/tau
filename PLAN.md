@@ -119,7 +119,7 @@ Only maintainers may change `review` fields.
 - [x] GitHub Actions CI running all of the above on every pull request (written; first run happens on push)
 - [x] Git repository + GitHub remote
 - [ ] Licence decision (see open decisions)
-- [ ] One end-to-end example theorem, to test the whole pipeline
+- [x] One end-to-end example theorem, to test the whole pipeline (done with the four Level 0 theorems)
 
 ### Phase 2: Choose the starting list
 - [ ] Discuss and agree the first batch of theorems (`BACKLOG.md`)

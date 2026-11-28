@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" font-family="Helvetica, Arial, sans-serif">
+  <title>Subsets of {a, b, c} split into two groups</title>
+  <desc>Left column: the 4 subsets of {a, b}, which are the subsets of {a, b, c} without c. Right column: the same 4 subsets with c added. Each left subset is joined by an arrow to its partner on the right. Total: 4 + 4 = 8 = 2 to the power 3.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/>
+    </marker>
+  </defs>
+
+  <text x="130" y="30" text-anchor="middle" font-size="15" font-weight="bold" fill="#000">Without c (subsets of {a, b})</text>
+  <text x="390" y="30" text-anchor="middle" font-size="15" font-weight="bold" fill="#000">With c (add c to each)</text>
+
+  <g font-size="17" text-anchor="middle" fill="#000">
+    <rect x="70" y="50" width="120" height="36" rx="6" fill="#dbe9f6" stroke="#000"/>
+    <text x="130" y="74">{ }</text>
+    <rect x="70" y="105" width="120" height="36" rx="6" fill="#dbe9f6" stroke="#000"/>
+    <text x="130" y="129">{a}</text>
+    <rect x="70" y="160" width="120" height="36" rx="6" fill="#dbe9f6" stroke="#000"/>
+    <text x="130" y="184">{b}</text>
+    <rect x="70" y="215" width="120" height="36" rx="6" fill="#dbe9f6" stroke="#000"/>
+    <text x="130" y="239">{a, b}</text>
+
+    <rect x="330" y="50" width="120" height="36" rx="6" fill="#f8e0c8" stroke="#000"/>
+    <text x="390" y="74">{c}</text>
+    <rect x="330" y="105" width="120" height="36" rx="6" fill="#f8e0c8" stroke="#000"/>
+    <text x="390" y="129">{a, c}</text>
+    <rect x="330" y="160" width="120" height="36" rx="6" fill="#f8e0c8" stroke="#000"/>
+    <text x="390" y="184">{b, c}</text>
+    <rect x="330" y="215" width="120" height="36" rx="6" fill="#f8e0c8" stroke="#000"/>
+    <text x="390" y="239">{a, b, c}</text>
+  </g>
+
+  <g stroke="#b5651d" stroke-width="1.8" marker-end="url(#arrow)">
+    <line x1="194" y1="68" x2="326" y2="68"/>
+    <line x1="194" y1="123" x2="326" y2="123"/>
+    <line x1="194" y1="178" x2="326" y2="178"/>
+    <line x1="194" y1="233" x2="326" y2="233"/>
+  </g>
+  <text x="260" y="60" text-anchor="middle" font-size="13" fill="#b5651d">add c</text>
+
+  <text x="260" y="285" text-anchor="middle" font-size="15" fill="#000">4 + 4 = 8 = 2³ subsets of {a, b, c}</text>
+</svg>

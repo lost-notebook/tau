@@ -25,7 +25,7 @@ Logic and sets.
 | De Morgan's laws: "not (A and B)" = "not A or not B" | `de_morgan_laws` | `logic` | related `contrapositive_equivalence` | [done](theorems/foundations/logic/de_morgan_laws/) |
 | A statement is equivalent to its contrapositive | `contrapositive_equivalence` | `logic` | related `de_morgan_laws` | [done](theorems/foundations/logic/contrapositive_equivalence/) |
 | The composition of two one-to-one functions is one-to-one | `injective_comp` | `set_theory` | | [done](theorems/foundations/set_theory/injective_comp/) |
-| A set with n elements has 2ⁿ subsets | `card_powerset` | `set_theory`, `enumerative_combinatorics` | | planned |
+| A set with n elements has 2ⁿ subsets | `card_powerset` | `set_theory`, `enumerative_combinatorics` | | [done](theorems/foundations/set_theory/card_powerset/) |
 
 ## Level 1: Arithmetic
 

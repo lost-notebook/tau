@@ -10,4 +10,5 @@ Sets, functions, relations, cardinality, ordinals.
 
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
+| [A set with n elements has 2ⁿ subsets](../theorems/foundations/set_theory/card_powerset/README.md) | 0 | Set theory, Counting | A finite set with n elements has exactly 2ⁿ subsets (counting the empty set and the whole set). |
 | [The composition of one-to-one functions is one-to-one](../theorems/foundations/set_theory/injective_comp/README.md) | 0 | Set theory | If f is a one-to-one function from a set A to a set B, and g is a one-to-one function from B to a set C, then "first f, then g" is a one-to-one function from A to C. |

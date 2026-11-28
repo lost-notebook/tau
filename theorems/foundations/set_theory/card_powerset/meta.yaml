@@ -1,0 +1,48 @@
+id: card_powerset
+title: A set with n elements has 2ⁿ subsets
+aliases: ["cardinality of the power set", "number of subsets", "size of the power set", "power set has 2^n elements"]
+status: proven
+
+statement:
+  informal: >-
+    A finite set with n elements has exactly 2ⁿ subsets (counting the empty set
+    and the whole set).
+  lean_reading: >-
+    For every type α and every finite set s of elements of α, the number of
+    elements of the power set of s (the finite set of all subsets of s) equals
+    2 raised to the number of elements of s.
+
+categories: [set_theory, enumerative_combinatorics]
+level: 0
+
+primary_proof: add_one_element
+proofs:
+  - id: add_one_element
+    title: Adding one element proof
+    style: explanatory
+    techniques: [induction, bijection]
+    difficulty: 2
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Sum of binomial coefficients: C(n,0) + C(n,1) + ... + C(n,n) = 2ⁿ (counts the same subsets by size)"
+  - "Cantor's theorem: every set has more subsets than elements"
+
+mathlib: [Finset.card_powerset, Finset.powerset_insert]
+
+sources:
+  - url: https://proofwiki.org/wiki/Cardinality_of_Power_Set_of_Finite_Set
+    supports: statement, and the proof by induction
+  - url: https://en.wikipedia.org/wiki/Power_set
+    supports: definition of the power set and examples
+
+review:
+  statement: pending
+  explanation: pending

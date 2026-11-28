@@ -2,6 +2,15 @@
 
 Every change to LeanBook, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add a set with n elements has 2ⁿ subsets; Level 0 complete
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/foundations/set_theory/card_powerset/`; generated pages; `ROADMAP.md`; `README.md`; `PLAN.md`
+- **What:** Proved by induction: adding one new element splits the subsets into those without it and those with it, two disjoint groups of equal size, so the count doubles. Filed under set theory with counting as a second area. Includes the doubling diagram for {a, b, c}.
+- **Why:** Level 0 of the roadmap, easy to hard. Last Level 0 theorem.
+- **Impact:** The statement uses Lean's `Type` rather than every universe level; this doesn't change the mathematics. Last Level 0 theorem, so Level 0 is complete; `PLAN.md` ticks the end-to-end pipeline test, done with the four Level 0 theorems. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add composition of one-to-one functions (Level 0)
 
 - **Type:** theorem
