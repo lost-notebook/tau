@@ -31,7 +31,6 @@ relations:
   related: [infinitely_many_primes]
 
 wanted:
-  - "Dirichlet's theorem: for coprime a and d there are infinitely many primes of the form a + nd"
   - "There are infinitely many primes of the form 4k + 1"
   - "There are infinitely many primes of the form 6k + 5"
 

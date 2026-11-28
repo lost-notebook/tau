@@ -1,0 +1,54 @@
+id: dirichlet_primes_in_ap
+title: Dirichlet's theorem on primes in arithmetic progressions
+aliases: ["Dirichlet's theorem", "Dirichlet's prime number theorem", "infinitely many primes in arithmetic progressions", "primes p ≡ a (mod d)"]
+status: proven
+
+statement:
+  informal: >-
+    If d ≥ 1 and a are whole numbers with gcd(a, d) = 1, then the arithmetic
+    progression a, a + d, a + 2d, … contains infinitely many prime numbers;
+    that is, there are infinitely many primes p ≡ a (mod d).
+  lean_reading: >-
+    For all natural numbers a and d with 1 ≤ d and a coprime to d (their
+    greatest common divisor is 1), the set of natural numbers p that are prime
+    and leave the same remainder as a when divided by d is infinite.
+
+categories: [analytic_number_theory]
+level: 6
+
+primary_proof: dirichlet_l_functions
+proofs:
+  - id: dirichlet_l_functions
+    title: Proof with Dirichlet L-functions
+    style: mathlib
+    techniques: [contradiction]
+    difficulty: 5
+
+relations:
+  uses: []
+  generalizes: [infinitely_many_primes, infinitely_many_primes_3_mod_4]
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Orthogonality of Dirichlet characters: summing χ(a)⁻¹χ(n) over the characters modulo d picks out n ≡ a (mod d)"
+  - "The L-function of a non-trivial Dirichlet character does not vanish at s = 1"
+  - "The sum of 1/p over the primes p ≡ a (mod d) diverges, and the primes are evenly distributed among the φ(d) classes"
+
+mathlib: [Nat.infinite_setOfPred_prime_and_eq_mod, Nat.forall_exists_prime_gt_and_eq_mod, ArithmeticFunction.vonMangoldt.residueClass, ArithmeticFunction.vonMangoldt.LSeries_residueClass_eq, ArithmeticFunction.vonMangoldt.not_summable_residueClass_prime_div, DirichletCharacter.LFunction_ne_zero_of_one_le_re, ZMod.isUnit_iff_coprime, ZMod.natCast_eq_natCast_iff']
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Dirichlet%27s_theorem_on_arithmetic_progressions
+    supports: statement (for coprime positive integers a and d there are infinitely many primes of the form a + nd), the example of the primes 4n + 3, the stronger forms (the sum of 1/p over the progression diverges; the primes are shared equally, in proportion 1/φ(d), among the progressions), the proof idea (the L-function of a non-trivial character is nonzero at 1), and the history (Euler 1737 and 1775, Legendre's conjecture, Dirichlet 1837 with L-series, the beginning of analytic number theory, Selberg's elementary proof 1949)
+  - url: https://en.wikipedia.org/wiki/Dirichlet_L-function
+    supports: Dirichlet L-functions, their Euler products, the simple pole of the principal character's L-function at s = 1, and that Dirichlet introduced them in 1837 to prove this theorem, showing L(1, χ) ≠ 0
+  - url: https://en.wikipedia.org/wiki/Dirichlet_character
+    supports: Dirichlet characters and their orthogonality relations, introduced in Dirichlet's 1837 paper on primes in arithmetic progressions
+  - url: https://mathworld.wolfram.com/DirichletsTheorem.html
+    supports: statement (an arithmetic progression with relatively prime first term and difference contains infinitely many primes), the history (conjectured by Gauss, proved by Dirichlet in 1837 with L-functions) and the remark that the proof is too difficult for Hardy and Wright's textbook
+
+review:
+  statement: pending
+  explanation: pending

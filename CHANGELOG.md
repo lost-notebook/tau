@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Dirichlet's theorem on primes in arithmetic progressions (Level 6)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/analytic_number_theory/dirichlet_primes_in_ap/` (the first theorem under `analytic_number_theory`); generated pages (including the new `categories/analytic_number_theory.md`); `infinitely_many_primes` and `infinitely_many_primes_3_mod_4` (`meta.yaml`: `wanted` line for Dirichlet's theorem removed; `README.md`: generated connections only); `ROADMAP.md` (its row, with the added connection); `README.md`
+- **What:** Added `dirichlet_primes_in_ap`: for natural numbers a and d with 1 ≤ d and `Nat.Coprime a d`, the set `{p | p.Prime ∧ p % d = a % d}` is infinite. The README explains Dirichlet's proof in outline (characters and their orthogonality, Euler products and −L'/L, the pole of the trivial character's L-function, non-vanishing of the others on re s ≥ 1, divergence of the sum of log p / p over the class), with a table of the primes by last digit. The Lean proof applies Mathlib's `Nat.infinite_setOfPred_prime_and_eq_mod` and translates "coprime" into "unit in `ZMod d`" and `(p : ZMod d) = a` into `p % d = a % d`.
+- **Why:** Last theorem of group 1 of the Level 6 roadmap. Built on the `level-5` branch. Level 6 is not complete: group 2 (analysis, topology and probability) follows.
+- **Impact:** No id change. Confirms the planned connection `generalizes: [infinitely_many_primes_3_mod_4]` and adds `generalizes: [infinitely_many_primes]` (the case d = 1); `ROADMAP.md` records both. Removed the now satisfied `wanted` entries for Dirichlet's theorem from `infinitely_many_primes` and `infinitely_many_primes_3_mod_4` (owner's rule: a theorem's commit removes the `wanted` lines it fulfils); their other `wanted` lines (primes 4k + 1, 6k + 5) are kept, since they ask for separate elementary proofs. Style is `mathlib`, stated at the top of the proof README. Statement choice: the set of primes with `p % d = a % d`, in the same form as `infinitely_many_primes_3_mod_4`. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Lagrange's four-square theorem (Level 6)
 
 - **Type:** theorem

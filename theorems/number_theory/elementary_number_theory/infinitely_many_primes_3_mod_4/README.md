@@ -65,8 +65,8 @@ Read in plain English:
 ## Connections
 
 - **Builds on:** [Every number greater than 1 has a prime factor](../exists_prime_factor/README.md)
+- **Generalized by:** [Dirichlet's theorem on primes in arithmetic progressions](../../analytic_number_theory/dirichlet_primes_in_ap/README.md)
 - **Related:** [Fermat's theorem on sums of two squares](../../diophantine_equations/fermat_two_squares/README.md) · [There are infinitely many primes](../infinitely_many_primes/README.md)
-- **Wanted (not in the library yet):** Dirichlet's theorem: for coprime a and d there are infinitely many primes of the form a + nd
 - **Wanted (not in the library yet):** There are infinitely many primes of the form 4k + 1
 - **Wanted (not in the library yet):** There are infinitely many primes of the form 6k + 5
 <!-- END GENERATED: connections -->

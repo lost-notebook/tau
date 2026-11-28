@@ -153,7 +153,7 @@ Graduate algebra, analysis, topology, probability, combinatorics and number theo
 | Hall's marriage theorem | `hall_marriage_theorem` | `combinatorial_structures`, `graph_theory` | related `pigeonhole_principle` | [done](theorems/combinatorics/combinatorial_structures/hall_marriage_theorem/) |
 | Fermat's theorem on sums of two squares: a prime p ≢ 3 (mod 4) is a sum of two squares | `fermat_two_squares` | `diophantine_equations`, `elementary_number_theory` | uses `wilson_theorem`, `pigeonhole_principle`; related `infinitely_many_primes_3_mod_4` | [done](theorems/number_theory/diophantine_equations/fermat_two_squares/) |
 | Lagrange's four-square theorem: every natural number is a sum of four squares | `lagrange_four_squares` | `diophantine_equations` | related `fermat_two_squares` | [done](theorems/number_theory/diophantine_equations/lagrange_four_squares/) |
-| Dirichlet's theorem: every arithmetic progression a, a + d, a + 2d, … with gcd(a, d) = 1 contains infinitely many primes | `dirichlet_primes_in_ap` | `analytic_number_theory` | generalizes `infinitely_many_primes_3_mod_4` | planned |
+| Dirichlet's theorem: every arithmetic progression a, a + d, a + 2d, … with gcd(a, d) = 1 contains infinitely many primes | `dirichlet_primes_in_ap` | `analytic_number_theory` | generalizes `infinitely_many_primes`, `infinitely_many_primes_3_mod_4` | [done](theorems/number_theory/analytic_number_theory/dirichlet_primes_in_ap/) |
 
 ## Level 7: Research
 

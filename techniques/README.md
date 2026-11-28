@@ -5,7 +5,7 @@
 Every proof, by the method it uses.
 
 - [Direct proof](direct.md) (18): Assume the hypotheses and derive the conclusion step by step.
-- [Proof by contradiction](contradiction.md) (13): Assume the statement is false and derive an impossibility.
+- [Proof by contradiction](contradiction.md) (14): Assume the statement is false and derive an impossibility.
 - Contrapositive (0): Prove 'not B implies not A' instead of 'A implies B'.
 - [Induction](induction.md) (9): Prove a base case and that each case implies the next.
 - [Strong induction](strong_induction.md) (6): Use all smaller cases to prove the next one.
