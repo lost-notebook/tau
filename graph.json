@@ -25,6 +25,19 @@
       "proofs": [
         "case_analysis"
       ]
+    },
+    {
+      "id": "injective_comp",
+      "title": "The composition of one-to-one functions is one-to-one",
+      "level": 0,
+      "categories": [
+        "set_theory"
+      ],
+      "path": "theorems/foundations/set_theory/injective_comp",
+      "status": "proven",
+      "proofs": [
+        "direct"
+      ]
     }
   ],
   "edges": [

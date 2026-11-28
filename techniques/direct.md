@@ -10,3 +10,4 @@ Assume the hypotheses and derive the conclusion step by step.
 |---|---|---|
 | [A statement is equivalent to its contrapositive](../theorems/foundations/logic/contrapositive_equivalence/README.md) | [Modus tollens proof](../theorems/foundations/logic/contrapositive_equivalence/proofs/modus_tollens/README.md) | 0 |
 | [De Morgan's laws](../theorems/foundations/logic/de_morgan_laws/README.md) | [Case analysis proof](../theorems/foundations/logic/de_morgan_laws/proofs/case_analysis/README.md) | 0 |
+| [The composition of one-to-one functions is one-to-one](../theorems/foundations/set_theory/injective_comp/README.md) | [Direct proof](../theorems/foundations/set_theory/injective_comp/proofs/direct/README.md) | 0 |

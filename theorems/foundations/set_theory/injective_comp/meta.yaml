@@ -1,0 +1,50 @@
+id: injective_comp
+title: The composition of one-to-one functions is one-to-one
+aliases: ["composite of injections is an injection", "composition of injective functions", "injective composition"]
+status: proven
+
+statement:
+  informal: >-
+    If f is a one-to-one function from a set A to a set B, and g is a one-to-one
+    function from B to a set C, then "first f, then g" is a one-to-one function
+    from A to C.
+  lean_reading: >-
+    For all types α, β and γ, every function f from α to β and every function g
+    from β to γ: if f is injective and g is injective, then the composition g ∘ f
+    (which sends x to g (f x)) is injective. Injective means: whenever two inputs
+    give the same output, the inputs are equal.
+
+categories: [set_theory]
+level: 0
+
+primary_proof: direct
+proofs:
+  - id: direct
+    title: Direct proof
+    style: explanatory
+    techniques: [direct]
+    difficulty: 1
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "The composition of two onto (surjective) functions is onto"
+  - "The composition of two bijections is a bijection"
+
+mathlib: [Function.Injective.comp]
+
+sources:
+  - url: https://proofwiki.org/wiki/Composite_of_Injections_is_Injection
+    supports: statement and proof
+  - url: https://en.wikipedia.org/wiki/Injective_function
+    supports: definition of injective (one-to-one) functions and examples
+
+review:
+  statement: pending
+  explanation: pending

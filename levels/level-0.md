@@ -10,3 +10,4 @@ Basic logic, sets, functions, induction.
 |---|---|---|---|
 | [A statement is equivalent to its contrapositive](../theorems/foundations/logic/contrapositive_equivalence/README.md) | 0 | Logic | For any two statements p and q, "if p then q" is equivalent to "if not q then not p". |
 | [De Morgan's laws](../theorems/foundations/logic/de_morgan_laws/README.md) | 0 | Logic | For any two statements p and q: "not (p and q)" is equivalent to "not p or not q", and "not (p or q)" is equivalent to "not p and not q". |
+| [The composition of one-to-one functions is one-to-one](../theorems/foundations/set_theory/injective_comp/README.md) | 0 | Set theory | If f is a one-to-one function from a set A to a set B, and g is a one-to-one function from B to a set C, then "first f, then g" is a one-to-one function from A to C. |

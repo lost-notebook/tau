@@ -2,6 +2,15 @@
 
 Every change to LeanBook, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add composition of one-to-one functions (Level 0)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/foundations/set_theory/injective_comp/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** If f and g are injective, so is g after f. Direct proof that peels off g, then f. Includes an arrow diagram of three sets and lists the surjective and bijective versions as wanted results.
+- **Why:** Level 0 of the roadmap, easy to hard.
+- **Impact:** The statement uses Lean's `Type` (ordinary types) rather than every universe level; this doesn't change the mathematics. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add contrapositive equivalence (Level 0)
 
 - **Type:** theorem
