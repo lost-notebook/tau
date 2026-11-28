@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 400" width="650" height="400" font-family="Helvetica, Arial, sans-serif">
+  <title>The Galois correspondence for Q(√2, √3) over Q</title>
+  <desc>Left: the five fields between Q and K = Q(√2, √3), drawn with larger fields higher: K at the top, Q(√2), Q(√3) and Q(√6) in the middle, Q at the bottom; each line is an extension of degree 2. Right: the five subgroups of the Galois group G = {1, f, g, fg}, drawn upside down, with smaller groups higher: {1} at the top, {1, g}, {1, f} and {1, fg} in the middle, G at the bottom. Here f changes the sign of √2 and g changes the sign of √3. Each field corresponds to the subgroup in the same position: K to {1}, Q(√2) to {1, g}, Q(√3) to {1, f}, Q(√6) to {1, fg}, and Q to G.</desc>
+  <rect width="650" height="400" fill="#ffffff"/>
+  <text x="165" y="32" text-anchor="middle" font-size="15" font-weight="bold" fill="#000">Intermediate fields</text>
+  <text x="485" y="32" text-anchor="middle" font-size="15" font-weight="bold" fill="#000">Subgroups of G (upside down)</text>
+  <line x1="60" y1="205" x2="165" y2="85" stroke="#000" stroke-width="1.4"/>
+  <line x1="60" y1="205" x2="165" y2="325" stroke="#000" stroke-width="1.4"/>
+  <line x1="165" y1="205" x2="165" y2="85" stroke="#000" stroke-width="1.4"/>
+  <line x1="165" y1="205" x2="165" y2="325" stroke="#000" stroke-width="1.4"/>
+  <line x1="270" y1="205" x2="165" y2="85" stroke="#000" stroke-width="1.4"/>
+  <line x1="270" y1="205" x2="165" y2="325" stroke="#000" stroke-width="1.4"/>
+  <rect x="105.7" y="69" width="118.6" height="32" rx="8" fill="#7fb3e0" stroke="#000" stroke-width="1.2"/>
+  <text x="165" y="90" text-anchor="middle" font-size="15" fill="#000">K = ℚ(√2, √3)</text>
+  <rect x="33.5" y="189" width="53.0" height="32" rx="8" fill="#7fb3e0" stroke="#000" stroke-width="1.2"/>
+  <text x="60" y="210" text-anchor="middle" font-size="15" fill="#000">ℚ(√2)</text>
+  <rect x="138.5" y="189" width="53.0" height="32" rx="8" fill="#7fb3e0" stroke="#000" stroke-width="1.2"/>
+  <text x="165" y="210" text-anchor="middle" font-size="15" fill="#000">ℚ(√3)</text>
+  <rect x="243.5" y="189" width="53.0" height="32" rx="8" fill="#7fb3e0" stroke="#000" stroke-width="1.2"/>
+  <text x="270" y="210" text-anchor="middle" font-size="15" fill="#000">ℚ(√6)</text>
+  <rect x="154.9" y="309" width="20.2" height="32" rx="8" fill="#7fb3e0" stroke="#000" stroke-width="1.2"/>
+  <text x="165" y="330" text-anchor="middle" font-size="15" fill="#000">ℚ</text>
+  <line x1="380" y1="205" x2="485" y2="85" stroke="#000" stroke-width="1.4"/>
+  <line x1="380" y1="205" x2="485" y2="325" stroke="#000" stroke-width="1.4"/>
+  <line x1="485" y1="205" x2="485" y2="85" stroke="#000" stroke-width="1.4"/>
+  <line x1="485" y1="205" x2="485" y2="325" stroke="#000" stroke-width="1.4"/>
+  <line x1="590" y1="205" x2="485" y2="85" stroke="#000" stroke-width="1.4"/>
+  <line x1="590" y1="205" x2="485" y2="325" stroke="#000" stroke-width="1.4"/>
+  <rect x="466.7" y="69" width="36.6" height="32" rx="8" fill="#f2b880" stroke="#000" stroke-width="1.2"/>
+  <text x="485" y="90" text-anchor="middle" font-size="15" fill="#000">{1}</text>
+  <rect x="349.4" y="189" width="61.2" height="32" rx="8" fill="#f2b880" stroke="#000" stroke-width="1.2"/>
+  <text x="380" y="210" text-anchor="middle" font-size="15" fill="#000">{1, g}</text>
+  <rect x="454.4" y="189" width="61.2" height="32" rx="8" fill="#f2b880" stroke="#000" stroke-width="1.2"/>
+  <text x="485" y="210" text-anchor="middle" font-size="15" fill="#000">{1, f}</text>
+  <rect x="555.3" y="189" width="69.4" height="32" rx="8" fill="#f2b880" stroke="#000" stroke-width="1.2"/>
+  <text x="590" y="210" text-anchor="middle" font-size="15" fill="#000">{1, fg}</text>
+  <rect x="409.3" y="309" width="151.4" height="32" rx="8" fill="#f2b880" stroke="#000" stroke-width="1.2"/>
+  <text x="485" y="330" text-anchor="middle" font-size="15" fill="#000">G = {1, f, g, fg}</text>
+  <text x="30" y="150" font-size="13" fill="#000">degree 2</text>
+  <text x="30" y="270" font-size="13" fill="#000">degree 2</text>
+  <text x="620" y="150" text-anchor="end" font-size="13" fill="#000">index 2</text>
+  <text x="620" y="270" text-anchor="end" font-size="13" fill="#000">index 2</text>
+  <text x="225" y="372" text-anchor="middle" font-size="13" fill="#000">f: √2 ↦ −√2, √3 ↦ √3</text>
+  <text x="425" y="372" text-anchor="middle" font-size="13" fill="#000">g: √2 ↦ √2, √3 ↦ −√3</text>
+  <text x="325" y="392" text-anchor="middle" font-size="13" fill="#000">each field corresponds to the subgroup in the same place: the elements of G that fix it</text>
+</svg>

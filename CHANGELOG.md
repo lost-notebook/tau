@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the fundamental theorem of Galois theory (Level 6)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/algebra/field_theory/fundamental_theorem_of_galois_theory/` (the first theorem under `field_theory`); generated pages (including the new `categories/field_theory.md`); `first_isomorphism_theorem/README.md` (generated connections only); `ROADMAP.md`; `README.md`
+- **What:** Added `fundamental_theorem_of_galois_theory`: for a finite Galois extension E/F (fields in `Type`), (1) the fixed field of `K.fixingSubgroup` is K, (2) the fixing subgroup of the fixed field of H is H, (3) K ≤ L ↔ Gal(E/L) ≤ Gal(E/K), (4) |Gal(E/K)| = [E : K], (5) Gal(E/K) is normal ↔ K/F is Galois, (6) for normal H, Gal(E/F)/H ≃* Gal(E^H/F). The README explains the standard proof: Artin's lemma [E : E^H] = |H| (with Dedekind's lemma), |Gal(E/K)| = [E : K] for Galois extensions, comparing sizes, conjugate fields for normality, and the restriction map with the first isomorphism theorem. The Lean proof applies Mathlib's Galois correspondence for (1), (2), (4), (6) and assembles (3) and (5) from Mathlib's lemmas. Includes a diagram of the correspondence for ℚ(√2, √3).
+- **Why:** Next Level 6 theorem of the roadmap (group 1). Built on the `level-5` branch.
+- **Impact:** No id change. Confirms the planned connection `related: [first_isomorphism_theorem]` (Step 6 of the human proof is that theorem; the Lean proof does not import it). Style is `mathlib`, stated at the top of the proof README. Statement choice: the inverse bijection written as two equations plus order reversal, the degree formula, the normality criterion and the quotient isomorphism, all for finite Galois extensions as in textbooks. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the Sylow theorems (Level 6)
 
 - **Type:** theorem

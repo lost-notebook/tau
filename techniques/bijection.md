@@ -14,3 +14,4 @@ Match two sets one-to-one to show they have the same size.
 | [First isomorphism theorem for groups](../theorems/algebra/group_theory/first_isomorphism_theorem/README.md) | [Induced map proof](../theorems/algebra/group_theory/first_isomorphism_theorem/proofs/induced_map/README.md) | 5 |
 | [Lagrange's theorem](../theorems/algebra/group_theory/lagrange_theorem/README.md) | [Counting cosets proof](../theorems/algebra/group_theory/lagrange_theorem/proofs/cosets/README.md) | 5 |
 | [Wilson's theorem](../theorems/number_theory/elementary_number_theory/wilson_theorem/README.md) | [Pairing with inverses proof](../theorems/number_theory/elementary_number_theory/wilson_theorem/proofs/inverse_pairs/README.md) | 5 |
+| [Fundamental theorem of Galois theory](../theorems/algebra/field_theory/fundamental_theorem_of_galois_theory/README.md) | [Proof with Artin's lemma](../theorems/algebra/field_theory/fundamental_theorem_of_galois_theory/proofs/artin_lemma/README.md) | 6 |

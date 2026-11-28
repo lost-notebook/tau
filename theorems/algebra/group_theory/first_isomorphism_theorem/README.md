@@ -56,7 +56,7 @@ The statement only asserts that an isomorphism exists. The textbook adds that it
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
-- **Related:** [Lagrange's theorem](../lagrange_theorem/README.md)
+- **Related:** [Fundamental theorem of Galois theory](../../field_theory/fundamental_theorem_of_galois_theory/README.md) · [Lagrange's theorem](../lagrange_theorem/README.md)
 - **Wanted (not in the library yet):** The kernel of a group homomorphism is a normal subgroup
 - **Wanted (not in the library yet):** Second and third isomorphism theorems for groups
 - **Wanted (not in the library yet):** First isomorphism theorem for rings: R/ker φ ≅ im φ

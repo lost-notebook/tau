@@ -361,6 +361,20 @@
       ]
     },
     {
+      "id": "fundamental_theorem_of_galois_theory",
+      "title": "Fundamental theorem of Galois theory",
+      "level": 6,
+      "categories": [
+        "field_theory",
+        "group_theory"
+      ],
+      "path": "theorems/algebra/field_theory/fundamental_theorem_of_galois_theory",
+      "status": "proven",
+      "proofs": [
+        "artin_lemma"
+      ]
+    },
+    {
       "id": "geometric_series_sum",
       "title": "Sum of a geometric series",
       "level": 3,
@@ -866,6 +880,11 @@
       "source": "fundamental_theorem_of_calculus",
       "target": "mean_value_theorem",
       "type": "uses"
+    },
+    {
+      "source": "fundamental_theorem_of_galois_theory",
+      "target": "first_isomorphism_theorem",
+      "type": "related"
     },
     {
       "source": "geometric_series_sum",

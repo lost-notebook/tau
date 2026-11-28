@@ -8,4 +8,5 @@ Graduate courses in any area.
 
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
+| [Fundamental theorem of Galois theory](../theorems/algebra/field_theory/fundamental_theorem_of_galois_theory/README.md) | 6 | Field theory, Group theory | For a finite Galois extension E/F with Galois group G, the maps sending an intermediate field K to the subgroup Gal(E/K) of automorphisms fixing K, and a subgroup H to its fixed field E^H, are inverse bijections between the intermediate fields and the subgroups of G. They reverse inclusions, |Gal(E/K)| = [E : K], K/F is Galois exactly when Gal(E/K) is a normal subgroup, and then G/H ≅ Gal(E^H/F) for the normal subgroup H. |
 | [Sylow theorems](../theorems/algebra/group_theory/sylow_theorems/README.md) | 6 | Group theory | Let G be a finite group and p a prime, and write |G| = p^k · m with p not dividing m. Then G has a subgroup of order p^n for every p^n dividing |G| (in particular a Sylow p-subgroup, of order p^k); any two Sylow p-subgroups are conjugate; and the number of Sylow p-subgroups is congruent to 1 modulo p and divides m. |
