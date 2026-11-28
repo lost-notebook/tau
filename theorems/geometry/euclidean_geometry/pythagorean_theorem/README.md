@@ -79,7 +79,6 @@ Read in plain English:
 - **Generalized by:** [Law of cosines](../law_of_cosines/README.md)
 - **Related:** [The Pythagorean identity](../../trigonometry/pythagorean_identity/README.md) · [Square of a sum](../../../algebra/elementary_algebra/square_of_sum/README.md)
 - **Wanted (not in the library yet):** Converse of the Pythagorean theorem: if a² + b² = c², the angle opposite c is a right angle
-- **Wanted (not in the library yet):** Law of cosines: c² = a² + b² − 2ab·cos γ (generalizes this theorem)
 - **Wanted (not in the library yet):** Pythagorean triples: all whole-number solutions of a² + b² = c²
 <!-- END GENERATED: connections -->
 

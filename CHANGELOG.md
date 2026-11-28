@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Remove wanted entries that are now in the library
+
+- **Type:** fix
+- **Changed:** `square_of_sum/meta.yaml`, `pythagorean_theorem/meta.yaml`, their generated README sections
+- **What:** Removed "The binomial theorem" from `square_of_sum`'s `wanted` list and "Law of cosines" from `pythagorean_theorem`'s.
+- **Why:** Both theorems now exist (Level 3), and their links already appear on these pages as "Generalized by"; the `wanted` lines were stale duplicates.
+- **Impact:** None on statements or proofs.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the Level 5 roadmap
 
 - **Type:** docs

@@ -35,7 +35,6 @@ relations:
 
 wanted:
   - "Converse of the Pythagorean theorem: if a² + b² = c², the angle opposite c is a right angle"
-  - "Law of cosines: c² = a² + b² − 2ab·cos γ (generalizes this theorem)"
   - "Pythagorean triples: all whole-number solutions of a² + b² = c²"
 
 mathlib: [EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_iff_angle_eq_pi_div_two, norm_sub_sq_real, InnerProductGeometry.inner_eq_zero_iff_angle_eq_pi_div_two, dist_eq_norm_vsub]

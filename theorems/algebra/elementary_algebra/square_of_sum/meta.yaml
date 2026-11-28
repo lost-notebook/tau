@@ -31,7 +31,6 @@ relations:
 
 wanted:
   - "Square of a difference: (a − b)² = a² − 2ab + b²"
-  - "The binomial theorem: (a + b)ⁿ expanded with binomial coefficients (generalizes this theorem)"
 
 mathlib: [add_sq, add_mul, mul_add]
 
