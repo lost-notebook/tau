@@ -1,0 +1,50 @@
+id: fundamental_theorem_of_arithmetic
+title: Fundamental theorem of arithmetic
+aliases: ["unique prime factorization", "unique factorization theorem", "prime factorization is unique", "FTA"]
+status: proven
+
+statement:
+  informal: >-
+    Every natural number n ≥ 1 can be written as a product of primes, and this
+    way is unique apart from the order of the factors. (For n = 1 it is the
+    empty product.)
+  lean_reading: >-
+    For every natural number n: if n is not 0, then there is exactly one multiset
+    f of natural numbers (a finite collection in which order does not matter but
+    repetitions count) such that every element of f is prime and the product of
+    the elements of f equals n.
+
+categories: [elementary_number_theory]
+level: 1
+
+primary_proof: prime_by_prime
+proofs:
+  - id: prime_by_prime
+    title: Prime-by-prime proof
+    style: explanatory
+    techniques: [strong_induction, induction]
+    difficulty: 3
+
+relations:
+  uses: [exists_prime_factor, euclid_lemma]
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Unique factorization of polynomials over a field"
+  - "Unique factorization fails in some number systems, e.g. 6 = 2 · 3 = (1 + √−5)(1 − √−5)"
+
+mathlib: [Nat.primeFactorsList_unique, Nat.prod_primeFactorsList]
+
+sources:
+  - url: https://proofwiki.org/wiki/Fundamental_Theorem_of_Arithmetic
+    supports: statement (for n > 1, uniquely up to order) and proof outline
+  - url: https://en.wikipedia.org/wiki/Fundamental_theorem_of_arithmetic
+    supports: statement, the convention that 1 is the empty product, history and proof
+
+review:
+  statement: pending
+  explanation: pending

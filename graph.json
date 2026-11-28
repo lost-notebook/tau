@@ -106,6 +106,19 @@
       ]
     },
     {
+      "id": "fundamental_theorem_of_arithmetic",
+      "title": "Fundamental theorem of arithmetic",
+      "level": 1,
+      "categories": [
+        "elementary_number_theory"
+      ],
+      "path": "theorems/number_theory/elementary_number_theory/fundamental_theorem_of_arithmetic",
+      "status": "proven",
+      "proofs": [
+        "prime_by_prime"
+      ]
+    },
+    {
       "id": "infinitely_many_primes",
       "title": "There are infinitely many primes",
       "level": 1,
@@ -173,6 +186,16 @@
       "source": "exists_prime_factor",
       "target": "divisibility_transitive",
       "type": "related"
+    },
+    {
+      "source": "fundamental_theorem_of_arithmetic",
+      "target": "euclid_lemma",
+      "type": "uses"
+    },
+    {
+      "source": "fundamental_theorem_of_arithmetic",
+      "target": "exists_prime_factor",
+      "type": "uses"
     },
     {
       "source": "infinitely_many_primes",

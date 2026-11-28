@@ -41,7 +41,7 @@ Elementary number theory.
 | √2 is irrational | `sqrt_two_irrational` | `elementary_number_theory` | uses `euclid_lemma` | [done](theorems/number_theory/elementary_number_theory/sqrt_two_irrational/) |
 | Euclid's lemma: if a prime divides ab, it divides a or b | `euclid_lemma` | `elementary_number_theory` | uses `bezout_identity` | [done](theorems/number_theory/elementary_number_theory/euclid_lemma/) |
 | Bézout's identity: gcd(a, b) = ax + by for some integers x, y | `bezout_identity` | `elementary_number_theory` | | [done](theorems/number_theory/elementary_number_theory/bezout_identity/) |
-| Fundamental theorem of arithmetic: every number factors uniquely into primes | `fundamental_theorem_of_arithmetic` | `elementary_number_theory` | uses `exists_prime_factor`, `euclid_lemma` | planned |
+| Fundamental theorem of arithmetic: every number factors uniquely into primes | `fundamental_theorem_of_arithmetic` | `elementary_number_theory` | uses `exists_prime_factor`, `euclid_lemma` | [done](theorems/number_theory/elementary_number_theory/fundamental_theorem_of_arithmetic/) |
 
 ## Level 2: School mathematics
 
@@ -95,7 +95,7 @@ The "Connects to" column shows the planned links. They will be confirmed when ea
 
 Some of these form natural chains. They will be used later to test that the connections between theorems work:
 
-- **Primes:** `exists_prime_factor` → `infinitely_many_primes`, and `bezout_identity` → `euclid_lemma` → `fundamental_theorem_of_arithmetic` (which also uses `exists_prime_factor`)
+- **Primes:** `exists_prime_factor` → `infinitely_many_primes`, and `bezout_identity` → `euclid_lemma` → `fundamental_theorem_of_arithmetic` (which also uses `exists_prime_factor`). Also `euclid_lemma` → `sqrt_two_irrational`. ✅ Built and verified in Level 1.
 - **Algebra into geometry:** `square_of_sum` → `pythagorean_theorem` → `law_of_cosines`
 - **Sums into series:** `sum_first_n_naturals` → `geometric_series_sum`
 - **Algebra into counting into calculus:** `square_of_sum` → `binomial_theorem` → `derivative_of_power`

@@ -7,7 +7,7 @@ An open library of mathematical theorems. Each one is **explained for people** a
 - **Find** it: browse by subject, proof technique or level.
 - **Follow** it: every theorem links to what it builds on and what builds on it.
 
-> **Status:** Level 0 (foundations) is complete, and Level 1 (arithmetic) is in progress: 12 theorems, each with a verified Lean proof. Browse by [category](categories/), [technique](techniques/) or [level](levels/). See [`ROADMAP.md`](ROADMAP.md) for what's next.
+> **Status:** Levels 0 (foundations) and 1 (arithmetic) are complete: 13 theorems, each with a verified Lean proof. Browse by [category](categories/), [technique](techniques/) or [level](levels/). See [`ROADMAP.md`](ROADMAP.md) for what's next.
 
 ## Contributing
 

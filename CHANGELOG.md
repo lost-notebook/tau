@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add fundamental theorem of arithmetic; Level 1 complete
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/elementary_number_theory/fundamental_theorem_of_arithmetic/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** Every n >= 1 has exactly one multiset of primes with product n. Existence by splitting off prime factors (uses exists_prime_factor); uniqueness by matching and cancelling primes (uses euclid_lemma). Includes two factor trees of 60 reaching the same primes, and explains why n = 1 is the empty product.
+- **Why:** Level 1 of the roadmap, easy to hard. Last Level 1 theorem.
+- **Impact:** Uses `exists_prime_factor` and `euclid_lemma`. The statement also covers n = 1 (the empty product); the README explains this. Last Level 1 theorem, so Level 1 is complete, and the roadmap's primes chain is marked as built and verified. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the square root of 2 is irrational (Level 1)
 
 - **Type:** theorem

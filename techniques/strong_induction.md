@@ -10,3 +10,4 @@ Use all smaller cases to prove the next one.
 |---|---|---|
 | [Bézout's identity](../theorems/number_theory/elementary_number_theory/bezout_identity/README.md) | [Euclidean algorithm proof](../theorems/number_theory/elementary_number_theory/bezout_identity/proofs/euclidean_algorithm/README.md) | 1 |
 | [Every number greater than 1 has a prime factor](../theorems/number_theory/elementary_number_theory/exists_prime_factor/README.md) | [Strong induction proof](../theorems/number_theory/elementary_number_theory/exists_prime_factor/proofs/strong_induction/README.md) | 1 |
+| [Fundamental theorem of arithmetic](../theorems/number_theory/elementary_number_theory/fundamental_theorem_of_arithmetic/README.md) | [Prime-by-prime proof](../theorems/number_theory/elementary_number_theory/fundamental_theorem_of_arithmetic/proofs/prime_by_prime/README.md) | 1 |

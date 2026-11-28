@@ -9,3 +9,4 @@ Prove a base case and that each case implies the next.
 | Theorem | Proof | Level |
 |---|---|---|
 | [A set with n elements has 2ⁿ subsets](../theorems/foundations/set_theory/card_powerset/README.md) | [Adding one element proof](../theorems/foundations/set_theory/card_powerset/proofs/add_one_element/README.md) | 0 |
+| [Fundamental theorem of arithmetic](../theorems/number_theory/elementary_number_theory/fundamental_theorem_of_arithmetic/README.md) | [Prime-by-prime proof](../theorems/number_theory/elementary_number_theory/fundamental_theorem_of_arithmetic/proofs/prime_by_prime/README.md) | 1 |
