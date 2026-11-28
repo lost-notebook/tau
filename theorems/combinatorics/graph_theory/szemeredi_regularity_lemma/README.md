@@ -66,6 +66,7 @@ Read in plain English:
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
+- **Related:** [Corners theorem](../../combinatorial_structures/corners_theorem/README.md)
 - **Wanted (not in the library yet):** Triangle removal lemma: a graph on n vertices with o(n³) triangles can be made triangle-free by removing o(n²) edges
 - **Wanted (not in the library yet):** Graph counting lemma: in ε-regular pairs, the number of copies of a small graph is close to what the edge densities predict
 - **Wanted (not in the library yet):** Szemerédi's theorem: every subset of the integers with positive upper density contains arbitrarily long arithmetic progressions

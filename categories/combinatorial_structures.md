@@ -12,6 +12,7 @@ Designs, extremal and Ramsey-type results.
 |---|---|---|---|
 | [Hall's marriage theorem](../theorems/combinatorics/combinatorial_structures/hall_marriage_theorem/README.md) | 6 | Combinatorial structures, Graph theory | A finite family of finite sets A₁, …, Aₙ has a system of distinct representatives (elements xᵢ ∈ Aᵢ, all different) if and only if every k of the sets together contain at least k elements. Equivalently, a finite bipartite graph has a matching covering one side X exactly when every set W of vertices of X has at least |W| neighbours. |
 | [Cauchy–Davenport theorem](../theorems/combinatorics/combinatorial_structures/cauchy_davenport/README.md) | 7 | Combinatorial structures | Let p be a prime and let A and B be nonempty sets of integers modulo p. Then the sumset A + B = {a + b : a ∈ A, b ∈ B} has at least min(p, |A| + |B| − 1) elements. |
+| [Corners theorem](../theorems/combinatorics/combinatorial_structures/corners_theorem/README.md) | 7 | Combinatorial structures | For every δ > 0 there is N₀ such that for every N ≥ N₀, every set of at least δN² points of the N × N grid contains a corner: three points (x, y), (x + d, y), (x, y + d) with d ≠ 0. |
 | [Erdős–Ginzburg–Ziv theorem](../theorems/combinatorics/combinatorial_structures/erdos_ginzburg_ziv/README.md) | 7 | Combinatorial structures, Elementary number theory | For every positive integer n, among any 2n − 1 integers (repetitions allowed) there are n whose sum is divisible by n. |
 
 ## Also related to this area

@@ -1,0 +1,55 @@
+id: corners_theorem
+title: Corners theorem
+aliases: ["Ajtai–Szemerédi corners theorem", "Ajtai-Szemeredi theorem", "corners problem", "dense subsets of the grid contain corners", "isosceles right triangles in dense sets"]
+status: proven
+
+statement:
+  informal: >-
+    For every δ > 0 there is N₀ such that for every N ≥ N₀, every set of at
+    least δN² points of the N × N grid contains a corner: three points
+    (x, y), (x + d, y), (x, y + d) with d ≠ 0.
+  lean_reading: >-
+    For every real number δ with 0 < δ there is a natural number N₀ such that
+    for every natural number N with N₀ ≤ N and every finite set A of pairs of
+    integers contained in {0, …, N − 1} × {0, …, N − 1} (Finset.Ico 0 N for each
+    coordinate): if δ · N² is at most the number of elements of A, then there
+    are integers x, y and d with d ≠ 0 such that (x, y), (x + d, y) and
+    (x, y + d) all belong to A.
+
+categories: [combinatorial_structures]
+level: 7
+
+primary_proof: triangle_removal
+proofs:
+  - id: triangle_removal
+    title: Solymosi's proof with the triangle removal lemma
+    style: mathlib
+    techniques: [contradiction, construction]
+    difficulty: 5
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [szemeredi_regularity_lemma]
+
+wanted:
+  - "Triangle removal lemma: for every ε > 0 there is δ > 0 such that a graph on n vertices with fewer than δn³ triangles can be made triangle-free by removing at most εn² edges"
+  - "Multidimensional corners theorem and multidimensional Szemerédi theorem (via the hypergraph removal lemma)"
+  - "Corners theorem with d > 0 only"
+
+mathlib: [corners_theorem_nat, corners_theorem, cornersTheoremBound, IsCorner, IsCornerFree, SimpleGraph.triangle_removal, SimpleGraph.FarFromTriangleFree.le_card_cliqueFinset, SimpleGraph.triangleRemovalBound]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Corners_theorem
+    supports: statement (for every ε > 0 and N large enough, any set of at least εN² points of {1, …, N}² contains a corner {(x, y), (x + h, y), (x, y + h)} with h ≠ 0), that h ≠ 0 can be relaxed to h > 0, the history (Ajtai and Szemerédi 1974, Solymosi's short proof 2003 with the triangle removal lemma), Solymosi's tripartite graph of vertical, horizontal and diagonal lines, the quantitative bounds, and that Roth's theorem follows directly from the corners theorem
+  - url: https://en.wikipedia.org/wiki/Graph_removal_lemma
+    supports: the triangle removal lemma, its proof from the Szemerédi regularity lemma and the counting lemma (remove the edges between irregular pairs, low-density pairs and inside parts), the tower-type bounds, and its use for Roth's theorem
+  - url: https://github.com/leanprover-community/mathlib4/blob/master/Mathlib/Combinatorics/Additive/Corner/Roth.lean
+    supports: the version proved here (Mathlib's corners_theorem_nat for subsets of range N × range N with density ε and the explicit threshold cornersTheoremBound), its proof from the triangle removal lemma through the corners theorem in finite abelian groups, and Mathlib's definition of a corner as (x₁, y₁), (x₁, y₂), (x₂, y₁) with x₁ + y₂ = x₂ + y₁
+
+review:
+  statement: pending
+  explanation: pending

@@ -229,6 +229,19 @@
       ]
     },
     {
+      "id": "corners_theorem",
+      "title": "Corners theorem",
+      "level": 7,
+      "categories": [
+        "combinatorial_structures"
+      ],
+      "path": "theorems/combinatorics/combinatorial_structures/corners_theorem",
+      "status": "proven",
+      "proofs": [
+        "triangle_removal"
+      ]
+    },
+    {
       "id": "de_morgan_laws",
       "title": "De Morgan's laws",
       "level": 0,
@@ -1107,6 +1120,11 @@
     {
       "source": "contrapositive_equivalence",
       "target": "de_morgan_laws",
+      "type": "related"
+    },
+    {
+      "source": "corners_theorem",
+      "target": "szemeredi_regularity_lemma",
       "type": "related"
     },
     {

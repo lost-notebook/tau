@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the corners theorem (Level 7)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/combinatorics/combinatorial_structures/corners_theorem/`; generated pages; `szemeredi_regularity_lemma/README.md` (generated connections only); `ROADMAP.md` (its row); `README.md` (80 theorems)
+- **What:** Added `corners_theorem`: for every real δ > 0 there is N₀ such that for every N ≥ N₀ and every finite set A ⊆ {0, …, N − 1}² of integer points with δN² ≤ |A|, there are integers x, y, d with d ≠ 0 and (x, y), (x + d, y), (x, y + d) ∈ A. The README explains Solymosi's proof (the graph of vertical, horizontal and diagonal lines, in which every edge lies in exactly one triangle when A is corner-free, and the triangle removal lemma, outlined from the regularity lemma). The Lean proof applies Mathlib's `corners_theorem_nat` with N₀ = `cornersTheoremBound (δ / 9)` to the copy of A in ℕ × ℕ, and turns Mathlib's corner (x₁, y₁), (x₁, y₂), (x₂, y₁) with x₁ + y₂ = x₂ + y₁, x₁ ≠ x₂ into the form of the statement. Includes a figure of a corner and the three lines through it.
+- **Why:** Next Level 7A theorem of the roadmap, the middle of the "Additive combinatorics" chain. Built on the `level-5` branch.
+- **Impact:** No id change. Planned connection `related: [szemeredi_regularity_lemma]` kept as related, not `uses`: Mathlib's triangle removal lemma relies on Mathlib's own regularity lemma, so the Lean proof cannot import the library's. Style is `mathlib`, stated at the top of the proof README. Statement choice: Wikipedia's version with d ≠ 0 (the d > 0 version is listed under `wanted`), in the grid {0, …, N − 1}² with integer coordinates, and with an existential threshold N₀ instead of Mathlib's explicit one. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Szemerédi's regularity lemma (Level 7)
 
 - **Type:** theorem
