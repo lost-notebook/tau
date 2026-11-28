@@ -26,7 +26,7 @@ domain (e.g. geometry)
 
 ### Rules
 1. List **1 to 3 areas** under `categories`. Use area ids, not domain ids. The domain is implied.
-2. **The first area is the primary one**: where a mathematician would file the theorem. It decides the theorem's main "home" on the website.
+2. **The first area is the primary one**: where a mathematician would file the theorem. It decides the theorem's folder, `theorems/<domain>/<area>/<theorem_id>/`, and its main home on the website. The other areas list it on their generated category pages.
 3. Add further areas only if the theorem **substantially belongs** there too: its statement involves that area's objects, or it's a standard result taught in that area. Example: Pythagoras is `euclidean_geometry` (primary), and also `elementary_algebra`, because its statement a² + b² = c² is an algebraic relation used throughout school algebra.
 4. **Categorize by statement, not by proof method.** A number theory result proved with geometry is still number theory. The method goes under `techniques`.
 5. **Use the most specific area** that fits. Don't pick `number_theory`-level generality when `elementary_number_theory` exists.
@@ -85,6 +85,8 @@ The taxonomy will grow. To add an area, technique or relation type:
 1. Open a **separate PR** that only changes `taxonomy.yaml`.
 2. For an area: give its id, display name, parent domain, MSC 2020 code, and a one-line description. Check that no existing area already covers it.
 3. Explain which theorem needs it.
+
+Changing a theorem's primary area moves its folder and changes its Lean module path, so every theorem importing it must be updated in the same PR. Do it only when the original choice was clearly wrong, and record it in the changelog.
 
 Never rename or delete an id that is in use. To retire one, mark it `deprecated: true` with `replaced_by: <new_id>`, and CI will ask for existing entries to be migrated.
 

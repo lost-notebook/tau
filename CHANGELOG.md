@@ -2,6 +2,15 @@
 
 Every change to LeanBook, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Organize theorem folders by main area
+
+- **Type:** docs
+- **Changed:** `PLAN.md` (decision D3), `AGENTS.md`, `docs/categorization.md`, `docs/lean-conventions.md`, `templates/proof/Proof.lean`
+- **What:** Theorems now live in `theorems/<domain>/<area>/<theorem_id>/`, where the area is the theorem's main (first) category. Their other areas still list them on generated category pages.
+- **Why:** The owner wants every topic in its proper place when browsing, not one long mixed folder.
+- **Impact:** Changing a theorem's main area moves its folder and Lean module path; `docs/categorization.md` explains how to do that safely.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add roadmap for levels 0–4
 
 - **Type:** docs

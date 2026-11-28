@@ -1,4 +1,4 @@
-import theorems.THEOREM_ID.Statement
+import theorems.DOMAIN.AREA.THEOREM_ID.Statement
 
 namespace LeanBook.THEOREM_ID
 

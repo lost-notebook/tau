@@ -31,7 +31,7 @@ Existing Lean datasets (Mathlib, Lean Workbook, miniF2F, PutnamBench, Compfiles,
 |---|---|---|
 | D1 | **Lean is the only judge of proof correctness.** Websites never "verify" a proof. | Lean cannot be fooled; websites can be wrong. |
 | D2 | **Trusted websites verify statements and explanations only**, from a fixed allowlist ([`sources.yaml`](sources.yaml)). | The one thing Lean can't check is whether the Lean statement means what the problem says. |
-| D3 | **A flat folder per theorem** (`theorems/<id>/`). Categories live in metadata, not in folder names. | A theorem can belong to several areas, and folder moves break links. |
+| D3 | **Each theorem lives in the folder of its main area**: `theorems/<domain>/<area>/<id>/`. Its other areas list it on generated category pages. | Browsing the folders shows the library organized by subject, and a theorem in several areas still appears in each. |
 | D4 | **Theorem ids are permanent.** | Every link and import depends on them. |
 | D5 | **One fixed taxonomy** ([`taxonomy.yaml`](taxonomy.yaml)) mapped to MSC 2020. Unknown tags fail CI. | Free-form tags decay into duplicates ("geometry", "Geometry", "euclid"). |
 | D6 | **The order of work doesn't matter.** Level is a label for filtering, not a queue. | Organization is the goal; contributors work on whatever they like. |
@@ -59,15 +59,16 @@ docs/
   review.md              ← what maintainers check before merging
 templates/               ← starting files for a new theorem / proof
 theorems/
-  <theorem_id>/
-    README.md            ← the theorem: statement, intuition, list of proofs
-    meta.yaml            ← categories, level, relations, sources, review status
-    Statement.lean       ← the Lean statement (reviewed once)
-    proofs/
-      <proof_id>/
-        README.md        ← this proof, explained step by step
-        Proof.lean       ← the verified Lean proof
-        figures/         ← SVG diagrams
+  <domain>/<area>/       ← the theorem's main area, from taxonomy.yaml
+    <theorem_id>/
+      README.md          ← the theorem: statement, intuition, list of proofs
+      meta.yaml          ← categories, level, relations, sources, review status
+      Statement.lean     ← the Lean statement (reviewed once)
+      proofs/
+        <proof_id>/
+          README.md      ← this proof, explained step by step
+          Proof.lean     ← the verified Lean proof
+          figures/       ← SVG diagrams
 categories/              ← GENERATED: one page per category
 techniques/              ← GENERATED: one page per proof technique
 levels/                  ← GENERATED: one page per level

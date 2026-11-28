@@ -33,7 +33,7 @@ Read these before adding or editing a theorem:
 ## Workflow: adding a theorem or a proof
 
 ### Step 1: Check the library
-- Search `theorems/*/meta.yaml` for the theorem's title, `aliases`, and statement. Also search by key words (e.g. "pythagor", "hypotenuse").
+- Search `theorems/**/meta.yaml` for the theorem's title, `aliases`, and statement. Also search by key words (e.g. "pythagor", "hypotenuse").
 - **If it already exists**, you are adding a **new proof**: go to Step 4 and add a folder under its `proofs/`. The proof must take a genuinely different approach from the existing ones.
 - **If it doesn't exist**, you are adding a **new theorem**.
 - List existing theorems that this one **uses**, **generalizes**, is a **special case of**, or is **related** to. You will need them in Step 6.
@@ -44,17 +44,18 @@ Read these before adding or editing a theorem:
 - Note the conditions in the statement carefully (e.g. "n ≥ 1", "p prime", "real numbers"). These are where formalization mistakes happen.
 
 ### Step 3: Write the statement (new theorems only)
-- Copy `templates/theorem/` to `theorems/<theorem_id>/`. Pick the id following `docs/categorization.md`.
+- Pick the id and the main area following `docs/categorization.md`.
+- Copy `templates/theorem/` to `theorems/<domain>/<area>/<theorem_id>/`, where `<area>` is the main (first) area and `<domain>` is its parent in `taxonomy.yaml`. Below, `<path>` means this folder.
 - Write `Statement.lean` following `docs/lean-conventions.md`.
 - **Back-translate:** without looking at the sources again, read your Lean statement and write in plain English exactly what it says, into `statement.lean_reading` in `meta.yaml`. Include every hypothesis and the type of every variable.
 - Compare `lean_reading` against the sources. If anything differs (a missing condition, the wrong number type, an off-by-one), fix `Statement.lean` and repeat.
 - Make sure the statement is not **trivially true by accident**, e.g. hypotheses that can never hold together, or division by zero quietly giving 0.
 
 ### Step 4: Prove it
-- Copy `templates/proof/` to `theorems/<theorem_id>/proofs/<proof_id>/`.
+- Copy `templates/proof/` to `<path>/proofs/<proof_id>/`.
 - Write `Proof.lean`. Build it:
   ```
-  lake build theorems.<theorem_id>.proofs.<proof_id>.Proof
+  lake build theorems.<domain>.<area>.<theorem_id>.proofs.<proof_id>.Proof
   ```
 - Read the errors, fix them, and repeat until it compiles.
 - Check axioms: the proof may use only `propext`, `Classical.choice` and `Quot.sound`.

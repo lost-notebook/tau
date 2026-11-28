@@ -10,12 +10,12 @@
 ## Files per theorem
 
 ```
-theorems/<theorem_id>/
-  Statement.lean            ← the statement, once
+theorems/<domain>/<area>/<theorem_id>/
+  Statement.lean                 ← the statement, once
   proofs/<proof_id>/Proof.lean   ← one per proof
 ```
 
-Lean module names follow the path, e.g. `theorems.pythagorean_theorem.Statement`. This is why ids are `snake_case`: hyphens aren't valid in Lean module names.
+Lean module names follow the path, e.g. `theorems.geometry.euclidean_geometry.pythagorean_theorem.Statement`. This is why ids are `snake_case`: hyphens aren't valid in Lean module names.
 
 ### `Statement.lean`
 
@@ -44,12 +44,12 @@ Rules:
   - Division by zero is `0` in Lean, which can make a statement accidentally true.
   - Missing hypotheses (`n ≥ 1`, `p` prime, `x > 0`).
   - The wrong number system (`ℕ` vs `ℤ` vs `ℝ`).
-- When the statement is complete, Lean must be able to check it: `lake build theorems.<theorem_id>.Statement`.
+- When the statement is complete, Lean must be able to check it: `lake build theorems.<domain>.<area>.<theorem_id>.Statement`.
 
 ### `Proof.lean`
 
 ```lean
-import theorems.sum_first_n_naturals.Statement
+import theorems.analysis.sequences_and_series.sum_first_n_naturals.Statement
 
 namespace LeanBook.sum_first_n_naturals
 
@@ -77,7 +77,7 @@ Rules:
 When a proof needs another theorem from the library:
 
 ```lean
-import theorems.area_of_square.proofs.direct.Proof
+import theorems.geometry.euclidean_geometry.area_of_square.proofs.direct.Proof
 ```
 
 and use `LeanBook.area_of_square.direct`. Import the proof listed as `primary_proof` in that theorem's `meta.yaml`. Then add the theorem to `relations.uses`; CI checks that imports and `uses` match.
