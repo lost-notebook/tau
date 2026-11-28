@@ -61,7 +61,7 @@ Read in plain English:
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
-- **Related:** [Pythagorean theorem](../../euclidean_geometry/pythagorean_theorem/README.md)
+- **Related:** [Law of cosines](../../euclidean_geometry/law_of_cosines/README.md) · [Pythagorean theorem](../../euclidean_geometry/pythagorean_theorem/README.md)
 - **Wanted (not in the library yet):** Angle addition formulas: sin(x + y) = sin x cos y + cos x sin y and cos(x + y) = cos x cos y − sin x sin y
 - **Wanted (not in the library yet):** Double angle formulas: sin 2x = 2 sin x cos x and cos 2x = cos² x − sin² x
 - **Wanted (not in the library yet):** 1 + tan² x = sec² x (when cos x ≠ 0)

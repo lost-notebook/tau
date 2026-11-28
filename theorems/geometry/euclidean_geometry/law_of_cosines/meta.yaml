@@ -1,0 +1,51 @@
+id: law_of_cosines
+title: Law of cosines
+aliases: ["cosine rule", "cosine law", "al-Kashi's theorem", "c^2 = a^2 + b^2 - 2ab cos C", "c² = a² + b² − 2ab cos γ"]
+status: proven
+
+statement:
+  informal: >-
+    In a triangle ABC with sides a = BC, b = AC, c = AB and angle γ at C,
+    c² = a² + b² − 2ab cos γ.
+  lean_reading: >-
+    For all points A, B and C of the Euclidean plane (EuclideanSpace ℝ (Fin 2)):
+    the distance from A to B squared equals the distance from B to C squared plus
+    the distance from A to C squared, minus 2 times the distance from B to C
+    times the distance from A to C times the cosine of the angle at C between A
+    and B (∠ A C B, in radians).
+
+categories: [euclidean_geometry, trigonometry]
+level: 3
+
+primary_proof: vectors
+proofs:
+  - id: vectors
+    title: Vector proof
+    style: explanatory
+    techniques: [vectors, algebraic_manipulation]
+    difficulty: 2
+
+relations:
+  uses: []
+  generalizes: [pythagorean_theorem]
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [pythagorean_identity]
+
+wanted:
+  - "Law of sines: a / sin α = b / sin β = c / sin γ"
+  - "Converse of the Pythagorean theorem: if a² + b² = c², the angle opposite c is a right angle"
+  - "Parallelogram law: the sum of the squares of the diagonals equals the sum of the squares of the sides"
+
+mathlib: [EuclideanGeometry.law_cos, norm_sub_sq_real, InnerProductGeometry.cos_angle_mul_norm_mul_norm, dist_eq_norm_vsub]
+
+sources:
+  - url: https://proofwiki.org/wiki/Law_of_Cosines
+    supports: statement (c² = a² + b² − 2ab cos C, with c opposite C), and the proof with coordinates that uses sin² + cos² = 1
+  - url: https://en.wikipedia.org/wiki/Law_of_cosines
+    supports: statement, its use in solving triangles, that it generalizes the Pythagorean theorem, and the proof with vectors and the dot product
+
+review:
+  statement: pending
+  explanation: pending

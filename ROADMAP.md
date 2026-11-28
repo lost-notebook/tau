@@ -70,7 +70,7 @@ Series, counting, trigonometry.
 | Pascal's rule: C(n, k) = C(n−1, k−1) + C(n−1, k) | `pascal_rule` | `enumerative_combinatorics` | related `card_powerset` | [done](theorems/combinatorics/enumerative_combinatorics/pascal_rule/) |
 | The pigeonhole principle | `pigeonhole_principle` | `enumerative_combinatorics` | | [done](theorems/combinatorics/enumerative_combinatorics/pigeonhole_principle/) |
 | sin²x + cos²x = 1 | `pythagorean_identity` | `trigonometry` | related `pythagorean_theorem` | [done](theorems/geometry/trigonometry/pythagorean_identity/) |
-| Law of cosines | `law_of_cosines` | `euclidean_geometry`, `trigonometry` | generalizes `pythagorean_theorem` | planned |
+| Law of cosines | `law_of_cosines` | `euclidean_geometry`, `trigonometry` | generalizes `pythagorean_theorem`; related `pythagorean_identity` | [done](theorems/geometry/euclidean_geometry/law_of_cosines/) |
 | Cauchy–Schwarz inequality | `cauchy_schwarz_inequality` | `inequalities`, `linear_algebra` | related `am_gm_two` | planned |
 | Fermat's little theorem | `fermat_little_theorem` | `elementary_number_theory` | uses `euclid_lemma` | planned |
 

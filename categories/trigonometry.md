@@ -11,3 +11,9 @@ Trigonometric functions, identities, and their use in geometry.
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
 | [The Pythagorean identity](../theorems/geometry/trigonometry/pythagorean_identity/README.md) | 3 | Trigonometry | For every real number x (an angle in radians), sin² x + cos² x = 1. |
+
+## Also related to this area
+
+| Theorem | Level | Areas | Statement |
+|---|---|---|---|
+| [Law of cosines](../theorems/geometry/euclidean_geometry/law_of_cosines/README.md) | 3 | Euclidean geometry, Trigonometry | In a triangle ABC with sides a = BC, b = AC, c = AB and angle γ at C, c² = a² + b² − 2ab cos γ. |

@@ -198,6 +198,20 @@
       ]
     },
     {
+      "id": "law_of_cosines",
+      "title": "Law of cosines",
+      "level": 3,
+      "categories": [
+        "euclidean_geometry",
+        "trigonometry"
+      ],
+      "path": "theorems/geometry/euclidean_geometry/law_of_cosines",
+      "status": "proven",
+      "proofs": [
+        "vectors"
+      ]
+    },
+    {
       "id": "odd_add_odd",
       "title": "The sum of two odd numbers is even",
       "level": 1,
@@ -413,6 +427,16 @@
       "source": "infinitely_many_primes",
       "target": "exists_prime_factor",
       "type": "uses"
+    },
+    {
+      "source": "law_of_cosines",
+      "target": "pythagorean_theorem",
+      "type": "generalizes"
+    },
+    {
+      "source": "law_of_cosines",
+      "target": "pythagorean_identity",
+      "type": "related"
     },
     {
       "source": "odd_add_odd",

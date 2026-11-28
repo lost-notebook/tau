@@ -9,3 +9,4 @@ Represent objects as vectors and use vector algebra.
 | Theorem | Proof | Level |
 |---|---|---|
 | [Pythagorean theorem](../theorems/geometry/euclidean_geometry/pythagorean_theorem/README.md) | [Vector proof](../theorems/geometry/euclidean_geometry/pythagorean_theorem/proofs/vectors/README.md) | 2 |
+| [Law of cosines](../theorems/geometry/euclidean_geometry/law_of_cosines/README.md) | [Vector proof](../theorems/geometry/euclidean_geometry/law_of_cosines/proofs/vectors/README.md) | 3 |

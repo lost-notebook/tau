@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 345" width="460" height="345" font-family="Helvetica, Arial, sans-serif">
+  <title>The sides of a triangle as arrows</title>
+  <desc>Triangle ABC with the angle γ at C. Blue arrow u goes from C to A, blue arrow v from C to B, and the orange arrow from B to A is u − v. The dot product of u and v equals the product of their lengths times cos γ.</desc>
+  <rect width="460" height="345" fill="#ffffff"/>
+  <defs><marker id="ar_b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3a7fc0"/></marker><marker id="ar_o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9822b"/></marker></defs>
+  <text x="230.0" y="30.0" text-anchor="middle" font-size="17" fill="#000" font-weight="bold">c = ‖u − v‖ with u = A − C and v = B − C</text>
+  <line x1="70.0" y1="262.0" x2="386.0" y2="262.0" stroke="#3a7fc0" stroke-width="3" marker-end="url(#ar_b)"/>
+  <line x1="70.0" y1="262.0" x2="168.0" y2="92.3" stroke="#3a7fc0" stroke-width="3" marker-end="url(#ar_b)"/>
+  <line x1="170.0" y1="88.8" x2="386.9" y2="259.5" stroke="#d9822b" stroke-width="3" marker-end="url(#ar_o)"/>
+  <path d="M104,262 A34,34 0 0 0 87.0,232.6" fill="none" stroke="#000" stroke-width="1.4"/>
+  <text x="116.0" y="248.0" text-anchor="middle" font-size="17" fill="#000" font-weight="normal">γ</text>
+  <text x="56.0" y="282.0" text-anchor="middle" font-size="17" fill="#000" font-weight="bold">C</text>
+  <text x="404.0" y="282.0" text-anchor="middle" font-size="17" fill="#000" font-weight="bold">A</text>
+  <text x="166.0" y="76.8" text-anchor="middle" font-size="17" fill="#000" font-weight="bold">B</text>
+  <text x="230.0" y="288.0" text-anchor="middle" font-size="16" fill="#3a7fc0" font-weight="normal">u = A − C</text>
+  <text x="70.0" y="175.4" text-anchor="middle" font-size="16" fill="#3a7fc0" font-weight="normal">v = B − C</text>
+  <text x="332.0" y="169.4" text-anchor="middle" font-size="16" fill="#d9822b" font-weight="normal">u − v = A − B</text>
+  <text x="230.0" y="328.0" text-anchor="middle" font-size="15" fill="#000" font-weight="normal">u · v = ‖u‖ ‖v‖ cos γ</text>
+</svg>

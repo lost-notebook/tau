@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 350" width="460" height="350" font-family="Helvetica, Arial, sans-serif">
+  <title>A triangle with sides a, b, c and the angle γ at C</title>
+  <desc>Triangle ABC drawn to scale with a = BC = 5, b = AC = 8 and the angle γ at C equal to 60 degrees. The side opposite C is c = AB. The law of cosines gives c² = 25 + 64 − 2·5·8·cos 60° = 49, so c = 7.</desc>
+  <rect width="460" height="350" fill="#ffffff"/>
+  <text x="230.0" y="30.0" text-anchor="middle" font-size="18" fill="#000" font-weight="bold">c² = a² + b² − 2ab · cos γ</text>
+  <polygon points="70,262 390.0,262.0 170.0,88.8" fill="#7fb3e0" fill-opacity="0.25" stroke="#000" stroke-width="2.2"/>
+  <path d="M104,262 A34,34 0 0 0 87.0,232.6" fill="none" stroke="#000" stroke-width="1.4"/>
+  <text x="116.0" y="248.0" text-anchor="middle" font-size="17" fill="#000" font-weight="normal">γ</text>
+  <text x="56.0" y="282.0" text-anchor="middle" font-size="17" fill="#000" font-weight="bold">C</text>
+  <text x="404.0" y="282.0" text-anchor="middle" font-size="17" fill="#000" font-weight="bold">A</text>
+  <text x="166.0" y="76.8" text-anchor="middle" font-size="17" fill="#000" font-weight="bold">B</text>
+  <text x="230.0" y="288.0" text-anchor="middle" font-size="16" fill="#000" font-weight="normal">b = AC</text>
+  <text x="82.0" y="175.4" text-anchor="middle" font-size="16" fill="#000" font-weight="normal">a = BC</text>
+  <text x="316.0" y="169.4" text-anchor="middle" font-size="16" fill="#000" font-weight="normal">c = AB</text>
+  <text x="230.0" y="314.0" text-anchor="middle" font-size="15" fill="#000" font-weight="normal">Example: a = 5, b = 8, γ = 60°:</text>
+  <text x="230.0" y="334.0" text-anchor="middle" font-size="15" fill="#000" font-weight="normal">c² = 25 + 64 − 2·5·8·½ = 49, so c = 7</text>
+</svg>

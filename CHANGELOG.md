@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the law of cosines (Level 3)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/geometry/euclidean_geometry/law_of_cosines/`; generated pages (including the connections sections of `pythagorean_theorem` and `pythagorean_identity`); `ROADMAP.md`; `README.md`
+- **What:** Added `law_of_cosines`: for points A, B, C of the Euclidean plane, AB² = BC² + AC² − 2·BC·AC·cos ∠ACB, i.e. c² = a² + b² − 2ab cos γ. The `explanatory` proof follows the vector proof of `pythagorean_theorem`: with u = A − C and v = B − C, c² = ‖u − v‖² = ‖u‖² − 2⟪u, v⟫ + ‖v‖², and ⟪u, v⟫ = ab cos γ. Two diagrams (a 5-8-7 triangle with γ = 60°, and the arrows u, v, u − v) and two allowlisted sources.
+- **Why:** Next Level 3 theorem.
+- **Impact:** No id change. Statement choice: the angle sits at C and the names match the library's Pythagorean theorem (a = BC, b = AC, c = AB); there is no non-degeneracy hypothesis, and the statement stays true for collinear or coinciding points (the README explains why). Connections: `generalizes` `pythagorean_theorem` as planned, plus `related` `pythagorean_identity` (used by the classic coordinate proof, described in the README). `pythagorean_theorem` still lists the law of cosines under `wanted:` in its hand-written `meta.yaml`; that file was not edited, so a maintainer may want to drop that line. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the Pythagorean identity sin²x + cos²x = 1 (Level 3)
 
 - **Type:** theorem
