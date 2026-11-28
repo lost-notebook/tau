@@ -63,6 +63,7 @@ Read in plain English:
 ## Connections
 
 - **Builds on:** [The product rule for derivatives](../product_rule/README.md)
+- **Related:** [The binomial theorem](../../../combinatorics/enumerative_combinatorics/binomial_theorem/README.md)
 - **Wanted (not in the library yet):** Proof of the power rule from the binomial theorem: (x + h)ⁿ = xⁿ + n·xⁿ⁻¹·h + (terms with h², h³, …) (needs binomial_theorem)
 - **Wanted (not in the library yet):** The power rule for negative integer exponents: (x⁻ⁿ)' = −n·x⁻ⁿ⁻¹ for x ≠ 0
 - **Wanted (not in the library yet):** The power rule for real exponents: (xʳ)' = r·xʳ⁻¹ for x > 0

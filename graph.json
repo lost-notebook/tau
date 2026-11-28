@@ -536,6 +536,11 @@
       "type": "uses"
     },
     {
+      "source": "derivative_of_power",
+      "target": "binomial_theorem",
+      "type": "related"
+    },
+    {
       "source": "difference_of_squares",
       "target": "square_of_sum",
       "type": "related"

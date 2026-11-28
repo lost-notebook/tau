@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Relate the power rule to the binomial theorem
+
+- **Type:** explanation
+- **Changed:** `derivative_of_power/meta.yaml`, generated connection sections of `derivative_of_power` and `binomial_theorem`
+- **What:** Added `related: [binomial_theorem]` to `derivative_of_power`.
+- **Why:** The power rule was built on the `level-4` branch before the binomial theorem existed, so the planned link was left out. The README already explains the binomial expansion; the link lets readers reach that theorem. The proof itself doesn't use it (it uses `product_rule`), so this is `related`, not `uses`; a binomial-theorem proof stays under `wanted`.
+- **Impact:** None on statements or proofs.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Remove wanted entries that are now in the library
 
 - **Type:** fix

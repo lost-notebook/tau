@@ -32,7 +32,7 @@ relations:
   special_case_of: []
   converse_of: []
   equivalent_to: []
-  related: []
+  related: [binomial_theorem]
 
 wanted:
   - "Proof of the power rule from the binomial theorem: (x + h)ⁿ = xⁿ + n·xⁿ⁻¹·h + (terms with h², h³, …) (needs binomial_theorem)"
