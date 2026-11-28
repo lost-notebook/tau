@@ -29,7 +29,6 @@ relations:
   related: []
 
 wanted:
-  - "There are infinitely many primes of the form 4k + 3"
   - "Dirichlet's theorem on primes in arithmetic progressions"
 
 mathlib: [Nat.infinite_setOfPred_prime, Nat.exists_infinite_primes]

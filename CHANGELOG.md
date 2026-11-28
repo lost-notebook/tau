@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Remove wanted entries added by Level 5
+
+- **Type:** fix
+- **Changed:** `fermat_little_theorem/meta.yaml`, `infinitely_many_primes/meta.yaml`, their generated README sections
+- **What:** Removed Euler's theorem and Wilson's theorem from `fermat_little_theorem`'s `wanted` list, and primes of the form 4k + 3 from `infinitely_many_primes`'s.
+- **Why:** All three are now in the library (`euler_totient_theorem`, `wilson_theorem`, `infinitely_many_primes_3_mod_4`) and already appear on these pages as connections.
+- **Impact:** None on statements or proofs.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the law of quadratic reciprocity (Level 5)
 
 - **Type:** theorem

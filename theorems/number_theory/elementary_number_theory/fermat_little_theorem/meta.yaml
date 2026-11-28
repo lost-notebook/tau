@@ -32,8 +32,6 @@ relations:
 
 wanted:
   - "Fermat's little theorem in the form a^(p−1) ≡ 1 (mod p) when p does not divide a"
-  - "Euler's theorem: a^φ(n) ≡ 1 (mod n) when gcd(a, n) = 1"
-  - "Wilson's theorem: (p − 1)! ≡ −1 (mod p) for every prime p"
   - "Freshman's dream: (a + b)^p ≡ a^p + b^p (mod p) for every prime p"
 
 mathlib: [ZMod.pow_card, Nat.ModEq.pow_card_sub_one_eq_one, Nat.Prime.dvd_choose_self, Nat.choose_mul_factorial_mul_factorial, Nat.Prime.dvd_factorial]
