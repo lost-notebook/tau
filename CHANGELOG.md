@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the Baire category theorem (Level 6)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/topology/general_topology/baire_category_theorem/`; generated pages; `reals_uncountable/README.md` (generated connections only); `ROADMAP.md`; `README.md`
+- **What:** Added `baire_category_theorem`: for a complete metric space X and a sequence U n of open dense subsets, the intersection ⋂ n, U n is dense. The explanatory Lean proof is the nested-ball argument: inside a ball B(x, ε), it chooses (by recursion with a choice function) closed balls each lying in the previous open ball and in the next U n, with radii at least halving; the centres form a Cauchy sequence whose limit lies in every closed ball, hence in B(x, ε) and in every U n. It does not use Mathlib's `BaireSpace` instance or `dense_iInter_of_isOpen`. Includes a figure of nested closed balls avoiding lines removed from the plane.
+- **Why:** Next Level 6 theorem of the roadmap (group 2). Built on the `level-5` branch.
+- **Impact:** No id change. Confirms the planned connection `related: [reals_uncountable]` (no import: the uncountability of complete metric spaces without isolated points is listed under `wanted`). Statement choice: the textbook form for complete metric spaces and sets indexed by ℕ; the locally compact Hausdorff form is listed under `wanted`. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the Banach fixed-point theorem (Level 6)
 
 - **Type:** theorem

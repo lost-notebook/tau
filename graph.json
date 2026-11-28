@@ -14,6 +14,19 @@
       ]
     },
     {
+      "id": "baire_category_theorem",
+      "title": "Baire category theorem",
+      "level": 6,
+      "categories": [
+        "general_topology"
+      ],
+      "path": "theorems/topology/general_topology/baire_category_theorem",
+      "status": "proven",
+      "proofs": [
+        "nested_balls"
+      ]
+    },
+    {
       "id": "banach_fixed_point_theorem",
       "title": "Banach fixed-point theorem",
       "level": 6,
@@ -911,6 +924,11 @@
     {
       "source": "am_gm_two",
       "target": "square_of_sum",
+      "type": "related"
+    },
+    {
+      "source": "baire_category_theorem",
+      "target": "reals_uncountable",
       "type": "related"
     },
     {

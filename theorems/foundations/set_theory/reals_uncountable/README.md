@@ -56,7 +56,7 @@ So the statement says: the set of all real numbers is not countable.
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
-- **Related:** [Cantor's theorem](../cantor_theorem/README.md)
+- **Related:** [Baire category theorem](../../../topology/general_topology/baire_category_theorem/README.md) · [Cantor's theorem](../cantor_theorem/README.md)
 - **Wanted (not in the library yet):** The rational numbers are countable
 - **Wanted (not in the library yet):** The real numbers have the same size as the set of all subsets of the natural numbers
 - **Wanted (not in the library yet):** Cantor's first uncountability proof, with nested intervals

@@ -11,6 +11,7 @@ Open sets, continuity, compactness, connectedness, metric spaces.
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
 | [Heine–Borel theorem](../theorems/topology/general_topology/heine_borel/README.md) | 5 | General topology, Real analysis and calculus | For all real numbers a and b, the closed interval [a, b] is compact: every collection of open sets that covers [a, b] has finitely many members that already cover [a, b]. |
+| [Baire category theorem](../theorems/topology/general_topology/baire_category_theorem/README.md) | 6 | General topology | In a complete metric space, the intersection of countably many open dense sets is dense. (Equivalently, a complete metric space is a Baire space.) |
 | [Banach fixed-point theorem](../theorems/topology/general_topology/banach_fixed_point_theorem/README.md) | 6 | General topology, Functional analysis | Let X be a non-empty complete metric space and T : X → X a contraction, meaning that there is a constant K with 0 ≤ K < 1 and d(T(x), T(y)) ≤ K · d(x, y) for all x and y. Then T has exactly one fixed point p (a point with T(p) = p), and for every starting point x₀ the sequence x₀, T(x₀), T(T(x₀)), … converges to p. |
 
 ## Also related to this area

@@ -1,0 +1,53 @@
+id: baire_category_theorem
+title: Baire category theorem
+aliases: ["Baire's theorem", "Baire theorem", "a complete metric space is a Baire space", "BCT"]
+status: proven
+
+statement:
+  informal: >-
+    In a complete metric space, the intersection of countably many open dense
+    sets is dense. (Equivalently, a complete metric space is a Baire space.)
+  lean_reading: >-
+    For every type X with a metric (MetricSpace) that is complete, and every
+    sequence U 0, U 1, U 2, … of subsets of X indexed by the natural numbers:
+    if every U n is open and every U n is dense in X (its closure is all of
+    X), then the intersection of all the U n is dense in X.
+
+categories: [general_topology]
+level: 6
+
+primary_proof: nested_balls
+proofs:
+  - id: nested_balls
+    title: Proof with nested closed balls
+    style: explanatory
+    techniques: [construction, induction]
+    difficulty: 3
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [reals_uncountable]
+
+wanted:
+  - "A non-empty complete metric space without isolated points is uncountable"
+  - "Baire category theorem for locally compact Hausdorff spaces"
+  - "Uniform boundedness principle (Banach–Steinhaus theorem)"
+  - "Open mapping theorem for Banach spaces"
+
+mathlib: [BaireSpace.of_pseudoEMetricSpace_completeSpace, dense_iInter_of_isOpen, Metric.dense_iff, Dense.inter_open_nonempty, cauchySeq_of_le_geometric, cauchySeq_tendsto_of_complete, IsClosed.mem_of_tendsto]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Baire_category_theorem
+    supports: statement (every complete (pseudo)metric space is a Baire space, a space in which every countable intersection of open dense sets is dense), the standard proof with nested closed balls of radius less than 1/n whose centres form a Cauchy sequence, the dependence on the axiom of dependent choice, the uses (open mapping theorem, closed graph theorem, uniform boundedness principle; a non-empty complete metric space without isolated points is uncountable, so ℝ is uncountable), and the history (Osgood 1897 for ℝ, Baire 1899 for ℝⁿ, Hausdorff 1914 for complete metric spaces)
+  - url: https://proofwiki.org/wiki/Baire_Category_Theorem/Complete_Metric_Space
+    supports: statement (a complete metric space is a Baire space) and the proof (closed ball inside W ∩ U₁, then recursively closed balls inside the previous open ball and Uₙ with radii below 1/n; the centres form a Cauchy sequence whose limit lies in W and in every Uₙ), using the axiom of dependent choice
+  - url: https://proofwiki.org/wiki/Baire_Category_Theorem
+    supports: the two forms of the theorem (complete metric spaces; locally compact Hausdorff spaces) and the use in functional analysis (a Hamel basis of an infinite-dimensional Banach space is uncountable)
+
+review:
+  statement: pending
+  explanation: pending

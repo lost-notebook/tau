@@ -38,7 +38,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 
 ## Topology
 
-- [General topology](general_topology.md) (3)
+- [General topology](general_topology.md) (4)
 - Algebraic topology (0)
 - Manifolds (0)
 
