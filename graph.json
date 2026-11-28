@@ -14,6 +14,20 @@
       ]
     },
     {
+      "id": "banach_fixed_point_theorem",
+      "title": "Banach fixed-point theorem",
+      "level": 6,
+      "categories": [
+        "general_topology",
+        "functional_analysis"
+      ],
+      "path": "theorems/topology/general_topology/banach_fixed_point_theorem",
+      "status": "proven",
+      "proofs": [
+        "iteration"
+      ]
+    },
+    {
       "id": "basel_problem",
       "title": "Basel problem",
       "level": 5,

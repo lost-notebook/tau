@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the Banach fixed-point theorem (Level 6)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/topology/general_topology/banach_fixed_point_theorem/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** Added `banach_fixed_point_theorem`: for a nonempty complete metric space X, a map T : X → X and a real K with 0 ≤ K < 1 and dist (T x) (T y) ≤ K · dist x y, there is a point p with T p = p, every fixed point equals p, and the iterates T^[n] x₀ of every x₀ tend to p. The explanatory Lean proof follows the iteration argument: consecutive iterates are at most dist x₀ (T x₀) · Kⁿ apart (induction), so they form a Cauchy sequence (`cauchySeq_of_le_geometric`), whose limit is fixed because T is continuous; two fixed points satisfy dist ≤ K · dist, so they coincide. It does not use Mathlib's `ContractingWith.exists_fixedPoint`. Includes a cobweb figure of the iteration of cos x on [0, 1].
+- **Why:** Next Level 6 theorem of the roadmap (group 2), the first link of the "Fixed points" chain. Built on the `level-5` branch.
+- **Impact:** No id change. No planned connections; the Picard–Lindelöf theorem is planned to build on it. Statement choice: existence, uniqueness and convergence of the iterates from every starting point, with the contraction condition written with distances; the error estimate is listed under `wanted`. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the dominated convergence theorem (Level 6)
 
 - **Type:** theorem

@@ -10,4 +10,5 @@ Normed and Hilbert spaces, operators.
 
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
+| [Banach fixed-point theorem](../theorems/topology/general_topology/banach_fixed_point_theorem/README.md) | 6 | General topology, Functional analysis | Let X be a non-empty complete metric space and T : X → X a contraction, meaning that there is a constant K with 0 ≤ K < 1 and d(T(x), T(y)) ≤ K · d(x, y) for all x and y. Then T has exactly one fixed point p (a point with T(p) = p), and for every starting point x₀ the sequence x₀, T(x₀), T(T(x₀)), … converges to p. |
 | [Spectral theorem](../theorems/algebra/linear_algebra/spectral_theorem/README.md) | 6 | Linear algebra, Functional analysis | A self-adjoint (symmetric) linear map T on a finite-dimensional real or complex inner product space has an orthonormal basis of eigenvectors, and all its eigenvalues are real. For matrices, a real symmetric matrix can be written as Q D Qᵀ with Q orthogonal and D real diagonal. |

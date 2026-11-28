@@ -1,0 +1,57 @@
+id: banach_fixed_point_theorem
+title: Banach fixed-point theorem
+aliases: ["contraction mapping theorem", "contraction mapping principle", "Banach contraction principle", "Banach–Caccioppoli theorem", "contractive mapping theorem"]
+status: proven
+
+statement:
+  informal: >-
+    Let X be a non-empty complete metric space and T : X → X a contraction,
+    meaning that there is a constant K with 0 ≤ K < 1 and
+    d(T(x), T(y)) ≤ K · d(x, y) for all x and y. Then T has exactly one fixed
+    point p (a point with T(p) = p), and for every starting point x₀ the
+    sequence x₀, T(x₀), T(T(x₀)), … converges to p.
+  lean_reading: >-
+    For every type X with a metric (MetricSpace) that is complete (every
+    Cauchy sequence converges) and nonempty, every function T from X to X,
+    and every real number K: if 0 ≤ K and K < 1, and for all x and y in X
+    the distance between T x and T y is at most K times the distance between
+    x and y, then there is a point p of X such that T p = p, every q with
+    T q = q equals p, and for every x₀ in X the sequence n ↦ T^[n] x₀ (T
+    applied n times to x₀) tends to p as n tends to infinity.
+
+categories: [general_topology, functional_analysis]
+level: 6
+
+primary_proof: iteration
+proofs:
+  - id: iteration
+    title: Proof by iteration
+    style: explanatory
+    techniques: [construction, induction]
+    difficulty: 2
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Error estimate for the iteration: d(xₙ, p) ≤ Kⁿ / (1 − K) · d(x₀, x₁)"
+  - "If some iterate Tⁿ of a map T on a complete metric space is a contraction, then T has a unique fixed point"
+  - "Brouwer fixed-point theorem: every continuous map of a closed ball in ℝⁿ to itself has a fixed point"
+  - "Inverse function theorem (proved with the contraction mapping theorem)"
+
+mathlib: [ContractingWith.exists_fixedPoint, ContractingWith.fixedPoint_unique, ContractingWith.tendsto_iterate_fixedPoint, cauchySeq_of_le_geometric, cauchySeq_tendsto_of_complete, LipschitzWith.of_dist_le_mul, tendsto_nhds_unique]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Banach_fixed-point_theorem
+    supports: statement (a non-empty complete metric space with a contraction T has a unique fixed point, and the iterates xₙ = T(xₙ₋₁) of any x₀ converge to it), the proof (d(xₙ₊₁, xₙ) ≤ qⁿ d(x₁, x₀) by induction, the sequence is Cauchy, its limit is a fixed point), the error estimates, the counterexample T(x) = x + 1/x on [1, ∞) for d(T(x), T(y)) < d(x, y), the application to the Picard–Lindelöf theorem, the variant where an iterate is a contraction, and the reference to Banach's 1922 paper
+  - url: https://proofwiki.org/wiki/Banach_Fixed-Point_Theorem
+    supports: statement (a contraction f with constant q in [0, 1) of a complete metric space has a unique fixed point), the uniqueness argument (1 − q) d(p₁, p₂) ≤ 0, the other names (contraction mapping principle, Banach contraction principle), and the historical note (proved by Stefan Banach in 1922)
+
+review:
+  statement: pending
+  explanation: pending
