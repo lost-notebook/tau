@@ -1,0 +1,58 @@
+id: dominated_convergence_theorem
+title: Dominated convergence theorem
+aliases: ["Lebesgue's dominated convergence theorem", "Lebesgue dominated convergence theorem", "DCT", "dominated convergence"]
+status: proven
+
+statement:
+  informal: >-
+    Let (fₙ) be a sequence of measurable real functions on a measure space
+    that converges almost everywhere to a function f, and suppose there is an
+    integrable function g with |fₙ(x)| ≤ g(x) for almost every x, for every n.
+    Then f is integrable, ∫ |fₙ − f| dμ → 0, and ∫ fₙ dμ → ∫ f dμ.
+  lean_reading: >-
+    For every type α with a σ-algebra (MeasurableSpace), every measure μ on
+    it, every sequence F of functions from α to the real numbers (indexed by
+    the natural numbers), and all functions f and g from α to the real
+    numbers: if every F n is measurable, and for μ-almost every x the
+    sequence F n x tends to f x as n tends to infinity, and g is integrable
+    with respect to μ, and for every n, |F n x| ≤ g x for μ-almost every x,
+    then three things hold: f is integrable with respect to μ; the integral
+    of |F n x − f x| with respect to μ tends to 0; and the integral of F n
+    tends to the integral of f. No measurability of f is assumed, and none of
+    g beyond what integrability includes.
+
+categories: [measure_theory]
+level: 6
+
+primary_proof: fatou_lemma
+proofs:
+  - id: fatou_lemma
+    title: Proof with Fatou's lemma
+    style: mathlib
+    techniques: [direct]
+    difficulty: 3
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Fatou's lemma: for nonnegative measurable fₙ, ∫ liminf fₙ ≤ liminf ∫ fₙ"
+  - "Monotone convergence theorem: for an increasing sequence of nonnegative measurable functions, ∫ lim fₙ = lim ∫ fₙ"
+  - "Bounded convergence theorem: on a finite measure space, uniformly bounded measurable functions converging almost everywhere have converging integrals"
+
+mathlib: [MeasureTheory.tendsto_integral_of_dominated_convergence, MeasureTheory.tendsto_lintegral_norm_of_dominated_convergence, MeasureTheory.tendsto_lintegral_of_dominated_convergence, MeasureTheory.lintegral_liminf_le, MeasureTheory.limsup_lintegral_le, MeasureTheory.aestronglyMeasurable_of_tendsto_ae, MeasureTheory.Integrable.mono']
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Dominated_convergence_theorem
+    supports: statement (measurable fₙ converging pointwise to f, |fₙ| ≤ g with g integrable; then f is integrable, ∫ fₙ → ∫ f, and even ∫ |fₙ − f| → 0), the relaxation to almost everywhere convergence and domination, the proof with Fatou's lemma, the example fₙ = n on (0, 1/n] showing that the integrable bound cannot be dropped, and the bounded convergence theorem as a corollary
+  - url: https://proofwiki.org/wiki/Lebesgue%27s_Dominated_Convergence_Theorem
+    supports: statement with convergence and the bound |fₙ(x)| ≤ g(x) holding for μ-almost all x, g μ-integrable, and the conclusion that f and every fₙ are integrable with ∫ f dμ = lim ∫ fₙ dμ
+
+review:
+  statement: pending
+  explanation: pending

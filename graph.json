@@ -240,6 +240,19 @@
       ]
     },
     {
+      "id": "dominated_convergence_theorem",
+      "title": "Dominated convergence theorem",
+      "level": 6,
+      "categories": [
+        "measure_theory"
+      ],
+      "path": "theorems/analysis/measure_theory/dominated_convergence_theorem",
+      "status": "proven",
+      "proofs": [
+        "fatou_lemma"
+      ]
+    },
+    {
       "id": "e_irrational",
       "title": "e is irrational",
       "level": 4,

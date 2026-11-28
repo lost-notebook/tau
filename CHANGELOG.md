@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the dominated convergence theorem (Level 6)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/analysis/measure_theory/dominated_convergence_theorem/` (the first theorem under `measure_theory`); generated pages (including the new `categories/measure_theory.md`); `ROADMAP.md`; `README.md`
+- **What:** Added `dominated_convergence_theorem`: on any measure space, if measurable real functions F n converge almost everywhere to f and |F n x| ≤ g x almost everywhere for every n, with g integrable, then f is integrable, ∫ |F n − f| → 0 and ∫ F n → ∫ f. The README explains the proof with Fatou's lemma applied to 2g − |fₙ − f|, and the spikes n on (0, 1/n] showing why the bound is needed (with a figure). The Lean proof checks that f is dominated and integrable, and applies Mathlib's `MeasureTheory.tendsto_integral_of_dominated_convergence` to F n and to |F n − f| (bound 2g).
+- **Why:** Next Level 6 theorem of the roadmap (group 2). Built on the `level-5` branch.
+- **Impact:** No id change. No planned connections. Style is `mathlib`, stated at the top of the proof README. Statement choice: real functions, measurable F n, almost-everywhere convergence and domination; the conclusion includes "f is integrable", so that ∫ f is not Mathlib's junk value 0 for non-integrable functions, and the L¹ convergence ∫ |F n − f| → 0. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Liouville's theorem (Level 6)
 
 - **Type:** theorem
