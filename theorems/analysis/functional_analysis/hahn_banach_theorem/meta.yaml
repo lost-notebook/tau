@@ -1,0 +1,55 @@
+id: hahn_banach_theorem
+title: Hahn–Banach theorem
+aliases: ["Hahn-Banach theorem", "Hahn–Banach extension theorem", "norm-preserving Hahn–Banach theorem", "Hahn–Banach dominated extension theorem"]
+status: proven
+
+statement:
+  informal: >-
+    Let E be a normed space over ℝ or ℂ, M a subspace of E and f a bounded
+    (continuous) linear functional on M. Then f extends to a bounded linear
+    functional g on the whole of E with the same norm: g(x) = f(x) for every
+    x in M, and ‖g‖ = ‖f‖.
+  lean_reading: >-
+    For every type 𝕜 that is ℝ or ℂ (Mathlib's class RCLike), every type E
+    that is a normed space over 𝕜, every subspace p of E (a 𝕜-submodule), and
+    every continuous 𝕜-linear map f from p to 𝕜: there is a continuous
+    𝕜-linear map g from E to 𝕜 such that g x = f x for every x in p, and the
+    operator norm of g equals the operator norm of f (the smallest C with
+    |g x| ≤ C ‖x‖ for all x, respectively |f x| ≤ C ‖x‖ for x in p).
+
+categories: [functional_analysis]
+level: 6
+
+primary_proof: dominated_extension
+proofs:
+  - id: dominated_extension
+    title: Proof with dominated extensions and Zorn's lemma
+    style: mathlib
+    techniques: [construction, extremal_principle]
+    difficulty: 4
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Hahn–Banach dominated extension theorem: a linear functional on a subspace dominated by a sublinear function extends to the whole space, still dominated"
+  - "Hahn–Banach separation theorem: two disjoint convex sets, one of them open, are separated by a closed hyperplane"
+  - "For every x in a normed space there is a functional g with ‖g‖ ≤ 1 and g(x) = ‖x‖"
+  - "Zorn's lemma: a partial order in which every chain has an upper bound has a maximal element"
+
+mathlib: [exists_extension_norm_eq, Module.Dual.exists_extension_of_le_seminorm, exists_extension_of_le_sublinear, riesz_extension, LinearMap.mkContinuous, LinearMap.mkContinuous_norm_le, ContinuousLinearMap.opNorm_le_bound]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Hahn%E2%80%93Banach_theorem
+    supports: statement (norm-preserving version, every continuous linear functional on a subspace of a real or complex normed space has a continuous linear extension F with ‖F‖ = ‖f‖), the dominated extension theorem for sublinear p, the proof with the one-dimensional extension lemma (a value b between a supremum and an infimum) and Zorn's lemma, the reduction of the complex case to real parts, the seminorm p(x) = ‖f‖ ‖x‖ for the norm-preserving version, the separation theorems, and the history (Helly 1912, M. Riesz 1923, Hahn 1927, Banach 1929)
+  - url: https://proofwiki.org/wiki/Hahn-Banach_Theorem
+    supports: statement of the dominated extension theorem for real vector spaces (sublinear p) and complex vector spaces (seminorm p, |f₀| ≤ p), and the historical note (first proved by Helly around 1912, about 15 years before Hahn and Banach found it independently)
+
+review:
+  statement: pending
+  explanation: pending

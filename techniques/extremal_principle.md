@@ -9,5 +9,6 @@ Consider the smallest or largest object and derive a property.
 | Theorem | Proof | Level |
 |---|---|---|
 | [Fundamental theorem of algebra](../theorems/analysis/complex_analysis/fundamental_theorem_of_algebra/README.md) | [Minimum modulus proof (d'Alembert's lemma)](../theorems/analysis/complex_analysis/fundamental_theorem_of_algebra/proofs/minimum_modulus/README.md) | 5 |
+| [Hahn–Banach theorem](../theorems/analysis/functional_analysis/hahn_banach_theorem/README.md) | [Proof with dominated extensions and Zorn's lemma](../theorems/analysis/functional_analysis/hahn_banach_theorem/proofs/dominated_extension/README.md) | 6 |
 | [Lagrange's four-square theorem](../theorems/number_theory/diophantine_equations/lagrange_four_squares/README.md) | [Lagrange's descent proof](../theorems/number_theory/diophantine_equations/lagrange_four_squares/proofs/lagrange_descent/README.md) | 6 |
 | [Spectral theorem](../theorems/algebra/linear_algebra/spectral_theorem/README.md) | [Proof with orthogonal eigenspaces](../theorems/algebra/linear_algebra/spectral_theorem/proofs/eigenspaces/README.md) | 6 |

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 410" width="680" height="410" font-family="Helvetica, Arial, sans-serif">
+  <title>Hahn–Banach theorem: norm-preserving extensions in the plane with the norm |x| + |y|</title>
+  <desc>The plane with the norm ‖(x, y)‖ = |x| + |y|; its unit ball is the diamond with corners (±1, 0) and (0, ±1). The subspace M is the x-axis, drawn thick, and f(x, 0) = x has norm 1 on M. A norm-1 extension g(x, y) = x + c·y must satisfy |c| ≤ 1. The lines g = 1, that is x + c·y = 1, for c = −1, −1/2, 0, 1/2 and 1 all pass through (1, 0) and touch the diamond without entering it. So the extension exists but is not unique here.</desc>
+  <rect width="680" height="410" fill="#ffffff"/>
+  <text x="340.0" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#000">Extending f(x, 0) = x from the x-axis without increasing its norm</text>
+  <line x1="18.75" y1="235" x2="475.0" y2="235" stroke="#2a6db0" stroke-width="4"/>
+  <text x="473.0" y="225" text-anchor="end" font-size="14" fill="#2a6db0">M (the x-axis)</text>
+  <line x1="200" y1="362.5" x2="200" y2="78.75" stroke="#000" stroke-width="1"/>
+  <polygon points="325.0,235.0 200.0,110.0 75.0,235.0 200.0,360.0" fill="#7fb3e0" fill-opacity="0.25" stroke="#000" stroke-width="1.8"/>
+  <line x1="200.0" y1="360.0" x2="450.0" y2="110.0" stroke="#e07b00" stroke-width="1.6"/>
+  <text x="200.0" y="376.0" text-anchor="middle" font-size="12" fill="#e07b00">c = −1</text>
+  <line x1="262.5" y1="360.0" x2="387.5" y2="110.0" stroke="#e07b00" stroke-width="1.6"/>
+  <text x="262.5" y="376.0" text-anchor="middle" font-size="12" fill="#e07b00">c = −1/2</text>
+  <line x1="325.0" y1="360.0" x2="325.0" y2="110.0" stroke="#e07b00" stroke-width="1.6"/>
+  <text x="325.0" y="376.0" text-anchor="middle" font-size="12" fill="#e07b00">c = 0</text>
+  <line x1="387.5" y1="360.0" x2="262.5" y2="110.0" stroke="#e07b00" stroke-width="1.6"/>
+  <text x="387.5" y="376.0" text-anchor="middle" font-size="12" fill="#e07b00">c = 1/2</text>
+  <line x1="450.0" y1="360.0" x2="200.0" y2="110.0" stroke="#e07b00" stroke-width="1.6"/>
+  <text x="450.0" y="376.0" text-anchor="middle" font-size="12" fill="#e07b00">c = 1</text>
+  <circle cx="325" cy="235" r="4.5" fill="#000"/>
+  <text x="333" y="253" font-size="13" fill="#000">(1, 0)</text>
+  <text x="192" y="104" text-anchor="end" font-size="13" fill="#000">(0, 1)</text>
+  <text x="69" y="255" text-anchor="end" font-size="13" fill="#000">(−1, 0)</text>
+  <text x="480" y="90" font-size="13" fill="#000">Norm ‖(x, y)‖ = |x| + |y|;</text>
+  <text x="480" y="111" font-size="13" fill="#000">unit ball: the diamond.</text>
+  <text x="480" y="153" font-size="13" fill="#000">On M: f(x, 0) = x, ‖f‖ = 1.</text>
+  <text x="480" y="195" font-size="13" fill="#000">Extensions g(x, y) = x + c·y</text>
+  <text x="480" y="216" font-size="13" fill="#000">with |c| ≤ 1 have ‖g‖ = 1.</text>
+  <text x="480" y="258" font-size="13" fill="#000">Orange: the lines g = 1.</text>
+  <text x="480" y="279" font-size="13" fill="#000">Each touches the diamond</text>
+  <text x="480" y="300" font-size="13" fill="#000">at (1, 0) and stays outside.</text>
+</svg>

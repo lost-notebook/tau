@@ -6,6 +6,12 @@
 
 Normed and Hilbert spaces, operators.
 
+## Theorems in this area
+
+| Theorem | Level | Areas | Statement |
+|---|---|---|---|
+| [Hahn–Banach theorem](../theorems/analysis/functional_analysis/hahn_banach_theorem/README.md) | 6 | Functional analysis | Let E be a normed space over ℝ or ℂ, M a subspace of E and f a bounded (continuous) linear functional on M. Then f extends to a bounded linear functional g on the whole of E with the same norm: g(x) = f(x) for every x in M, and ‖g‖ = ‖f‖. |
+
 ## Also related to this area
 
 | Theorem | Level | Areas | Statement |

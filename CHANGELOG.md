@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the Hahn–Banach theorem (Level 6)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/analysis/functional_analysis/hahn_banach_theorem/` (the first theorem with `functional_analysis` as its primary area); generated pages; `ROADMAP.md`; `README.md`
+- **What:** Added `hahn_banach_theorem`: for 𝕜 = ℝ or ℂ (`RCLike`), a normed space E over 𝕜, a subspace p and a continuous linear functional f : p →L[𝕜] 𝕜, there is g : E →L[𝕜] 𝕜 with g x = f x on p and ‖g‖ = ‖f‖. The README explains the proof: domination by N(x) = ‖f‖ ‖x‖, the one-dimensional extension with a value between a supremum and an infimum, Zorn's lemma, the complex case through real parts g(x) = U(x) − i U(ix), and the norm. The Lean proof sets up N, applies Mathlib's dominated extension theorem `Module.Dual.exists_extension_of_le_seminorm`, and proves continuity and the norm equality. Includes a figure of the norm-preserving extensions of f(x, 0) = x for the norm |x| + |y|.
+- **Why:** Next Level 6 theorem of the roadmap (group 2). Built on the `level-5` branch.
+- **Impact:** No id change. No planned connections. Style is `mathlib`, stated at the top of the proof README (Steps 2–4 come from Mathlib). Statement choice: the norm-preserving version for real and complex normed spaces; the dominated (sublinear) version and the separation theorem are listed under `wanted`. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Tychonoff's theorem (Level 6)
 
 - **Type:** theorem

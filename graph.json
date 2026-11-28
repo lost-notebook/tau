@@ -482,6 +482,19 @@
       ]
     },
     {
+      "id": "hahn_banach_theorem",
+      "title": "Hahn–Banach theorem",
+      "level": 6,
+      "categories": [
+        "functional_analysis"
+      ],
+      "path": "theorems/analysis/functional_analysis/hahn_banach_theorem",
+      "status": "proven",
+      "proofs": [
+        "dominated_extension"
+      ]
+    },
+    {
       "id": "hall_marriage_theorem",
       "title": "Hall's marriage theorem",
       "level": 6,

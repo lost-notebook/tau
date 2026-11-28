@@ -147,7 +147,7 @@ Graduate algebra, analysis, topology, probability, combinatorics and number theo
 | Banach fixed-point theorem: a contraction of a complete metric space has a unique fixed point | `banach_fixed_point_theorem` | `general_topology`, `functional_analysis` | | [done](theorems/topology/general_topology/banach_fixed_point_theorem/) |
 | Baire category theorem | `baire_category_theorem` | `general_topology` | related `reals_uncountable` | [done](theorems/topology/general_topology/baire_category_theorem/) |
 | Tychonoff's theorem: a product of compact spaces is compact | `tychonoff_theorem` | `general_topology` | related `heine_borel` | [done](theorems/topology/general_topology/tychonoff_theorem/) |
-| Hahn–Banach theorem | `hahn_banach_theorem` | `functional_analysis` | | planned |
+| Hahn–Banach theorem | `hahn_banach_theorem` | `functional_analysis` | | [done](theorems/analysis/functional_analysis/hahn_banach_theorem/) |
 | Picard–Lindelöf theorem: existence and uniqueness of solutions of ODEs | `picard_lindelof` | `differential_equations` | related `banach_fixed_point_theorem` | planned |
 | Strong law of large numbers | `strong_law_of_large_numbers` | `probability` | | planned |
 | Hall's marriage theorem | `hall_marriage_theorem` | `combinatorial_structures`, `graph_theory` | related `pigeonhole_principle` | [done](theorems/combinatorics/combinatorial_structures/hall_marriage_theorem/) |
