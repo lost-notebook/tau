@@ -11,3 +11,4 @@ Designs, extremal and Ramsey-type results.
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
 | [Hall's marriage theorem](../theorems/combinatorics/combinatorial_structures/hall_marriage_theorem/README.md) | 6 | Combinatorial structures, Graph theory | A finite family of finite sets A₁, …, Aₙ has a system of distinct representatives (elements xᵢ ∈ Aᵢ, all different) if and only if every k of the sets together contain at least k elements. Equivalently, a finite bipartite graph has a matching covering one side X exactly when every set W of vertices of X has at least |W| neighbours. |
+| [Erdős–Ginzburg–Ziv theorem](../theorems/combinatorics/combinatorial_structures/erdos_ginzburg_ziv/README.md) | 7 | Combinatorial structures, Elementary number theory | For every positive integer n, among any 2n − 1 integers (repetitions allowed) there are n whose sum is divisible by n. |

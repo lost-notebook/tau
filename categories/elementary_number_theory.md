@@ -32,3 +32,4 @@ Divisibility, primes, GCD, congruences, irrationality.
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
 | [Fermat's theorem on sums of two squares](../theorems/number_theory/diophantine_equations/fermat_two_squares/README.md) | 6 | Diophantine equations, Elementary number theory | A prime number p is a sum of two squares of whole numbers, p = a² + b², if and only if p = 2 or p leaves remainder 1 when divided by 4. |
+| [Erdős–Ginzburg–Ziv theorem](../theorems/combinatorics/combinatorial_structures/erdos_ginzburg_ziv/README.md) | 7 | Combinatorial structures, Elementary number theory | For every positive integer n, among any 2n − 1 integers (repetitions allowed) there are n whose sum is divisible by n. |

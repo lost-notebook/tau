@@ -12,7 +12,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 
 ## Number theory
 
-- [Elementary number theory](elementary_number_theory.md) (17)
+- [Elementary number theory](elementary_number_theory.md) (18)
 - [Diophantine equations](diophantine_equations.md) (4)
 - [Analytic number theory](analytic_number_theory.md) (1)
 - Algebraic number theory (0)
@@ -57,7 +57,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 
 - [Counting](enumerative_combinatorics.md) (4)
 - [Graph theory](graph_theory.md) (2)
-- [Combinatorial structures](combinatorial_structures.md) (1)
+- [Combinatorial structures](combinatorial_structures.md) (2)
 
 ## Probability and statistics
 

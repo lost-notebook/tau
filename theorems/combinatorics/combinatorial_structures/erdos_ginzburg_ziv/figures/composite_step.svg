@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 330" width="650" height="330" font-family="Helvetica, Arial, sans-serif">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#000"/></marker></defs>
+  <title>The step from 2 and 3 to 6 in the Erdős–Ginzburg–Ziv theorem</title>
+  <desc>Eleven integers 1, 3, 9, 5, 7, 4, 6, 2, 8, 10, 12 must contain six whose sum is divisible by 6. Using the case n = 2 repeatedly, pull out five disjoint pairs with even sums: (1, 3) with sum 4 = 2·2, (9, 5) with sum 14 = 2·7, (4, 6) with sum 10 = 2·5, (2, 8) with sum 10 = 2·5, (10, 12) with sum 22 = 2·11; the number 7 is left over. The halves 2, 7, 5, 5, 11 are five numbers, so the case n = 3 finds three with sum divisible by 3: 2 + 5 + 5 = 12. The three chosen pairs (orange) give the six numbers 1, 3, 4, 6, 2, 8 with sum 24 = 6·4.</desc>
+  <rect width="650" height="330" fill="#ffffff"/>
+  <text x="325" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#000">From 2 and 3 to 6: eleven integers contain six with sum divisible by 6</text>
+  <text x="20" y="62" font-size="13" fill="#000">Step A (case n = 2, five times): pull out disjoint pairs with even sum</text>
+  <rect x="25" y="80" width="100" height="44" rx="6" fill="#f2b880" stroke="#000" stroke-width="1.2"/>
+  <line x1="75" y1="86" x2="75" y2="118" stroke="#000" stroke-width="0.8"/>
+  <text x="50.0" y="108" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <text x="100.0" y="108" text-anchor="middle" font-size="17" fill="#000">3</text>
+  <text x="75" y="146" text-anchor="middle" font-size="13" fill="#000">sum 4 = 2·2</text>
+  <line x1="75" y1="154" x2="75" y2="184" stroke="#000" stroke-width="1.2" marker-end="url(#ar)"/>
+  <circle cx="75" cy="204" r="17" fill="#f2b880" stroke="#000" stroke-width="1.2"/>
+  <text x="75" y="210" text-anchor="middle" font-size="16" fill="#000">2</text>
+  <rect x="137" y="80" width="100" height="44" rx="6" fill="#e8f1fa" stroke="#000" stroke-width="1.2"/>
+  <line x1="187" y1="86" x2="187" y2="118" stroke="#000" stroke-width="0.8"/>
+  <text x="162.0" y="108" text-anchor="middle" font-size="17" fill="#000">9</text>
+  <text x="212.0" y="108" text-anchor="middle" font-size="17" fill="#000">5</text>
+  <text x="187" y="146" text-anchor="middle" font-size="13" fill="#000">sum 14 = 2·7</text>
+  <line x1="187" y1="154" x2="187" y2="184" stroke="#000" stroke-width="1.2" marker-end="url(#ar)"/>
+  <circle cx="187" cy="204" r="17" fill="#e8f1fa" stroke="#000" stroke-width="1.2"/>
+  <text x="187" y="210" text-anchor="middle" font-size="16" fill="#000">7</text>
+  <rect x="249" y="80" width="100" height="44" rx="6" fill="#f2b880" stroke="#000" stroke-width="1.2"/>
+  <line x1="299" y1="86" x2="299" y2="118" stroke="#000" stroke-width="0.8"/>
+  <text x="274.0" y="108" text-anchor="middle" font-size="17" fill="#000">4</text>
+  <text x="324.0" y="108" text-anchor="middle" font-size="17" fill="#000">6</text>
+  <text x="299" y="146" text-anchor="middle" font-size="13" fill="#000">sum 10 = 2·5</text>
+  <line x1="299" y1="154" x2="299" y2="184" stroke="#000" stroke-width="1.2" marker-end="url(#ar)"/>
+  <circle cx="299" cy="204" r="17" fill="#f2b880" stroke="#000" stroke-width="1.2"/>
+  <text x="299" y="210" text-anchor="middle" font-size="16" fill="#000">5</text>
+  <rect x="361" y="80" width="100" height="44" rx="6" fill="#f2b880" stroke="#000" stroke-width="1.2"/>
+  <line x1="411" y1="86" x2="411" y2="118" stroke="#000" stroke-width="0.8"/>
+  <text x="386.0" y="108" text-anchor="middle" font-size="17" fill="#000">2</text>
+  <text x="436.0" y="108" text-anchor="middle" font-size="17" fill="#000">8</text>
+  <text x="411" y="146" text-anchor="middle" font-size="13" fill="#000">sum 10 = 2·5</text>
+  <line x1="411" y1="154" x2="411" y2="184" stroke="#000" stroke-width="1.2" marker-end="url(#ar)"/>
+  <circle cx="411" cy="204" r="17" fill="#f2b880" stroke="#000" stroke-width="1.2"/>
+  <text x="411" y="210" text-anchor="middle" font-size="16" fill="#000">5</text>
+  <rect x="473" y="80" width="100" height="44" rx="6" fill="#e8f1fa" stroke="#000" stroke-width="1.2"/>
+  <line x1="523" y1="86" x2="523" y2="118" stroke="#000" stroke-width="0.8"/>
+  <text x="498.0" y="108" text-anchor="middle" font-size="17" fill="#000">10</text>
+  <text x="548.0" y="108" text-anchor="middle" font-size="17" fill="#000">12</text>
+  <text x="523" y="146" text-anchor="middle" font-size="13" fill="#000">sum 22 = 2·11</text>
+  <line x1="523" y1="154" x2="523" y2="184" stroke="#000" stroke-width="1.2" marker-end="url(#ar)"/>
+  <circle cx="523" cy="204" r="17" fill="#e8f1fa" stroke="#000" stroke-width="1.2"/>
+  <text x="523" y="210" text-anchor="middle" font-size="16" fill="#000">11</text>
+  <rect x="585" y="80" width="50" height="44" rx="6" fill="#ffffff" stroke="#000" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="610.0" y="108" text-anchor="middle" font-size="17" fill="#000">7</text>
+  <text x="610.0" y="146" text-anchor="middle" font-size="13" fill="#000">left over</text>
+  <text x="20" y="250" font-size="13" fill="#000">Step B (case n = 3 on the five halves 2, 7, 5, 5, 11): 2 + 5 + 5 = 12 is divisible by 3</text>
+  <text x="20" y="280" font-size="14" fill="#000">The three orange pairs give six numbers: 1 + 3 + 4 + 6 + 2 + 8 = 24 = 2 · (2 + 5 + 5) = 6 · 4.</text>
+  <text x="20" y="310" font-size="12" fill="#000">In general: 2mn − 1 numbers give 2n − 1 groups of m (sums m·bⱼ); n of the bⱼ have a sum divisible by n.</text>
+</svg>

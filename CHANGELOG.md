@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the Erdős–Ginzburg–Ziv theorem (Level 7)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/combinatorics/combinatorial_structures/erdos_ginzburg_ziv/`; generated pages; `pigeonhole_principle/README.md` and `fermat_little_theorem/README.md` (generated connections only); `ROADMAP.md` (its row, with the actual connections); `README.md` (77 theorems)
+- **What:** Added `erdos_ginzburg_ziv`: for every natural number n > 0 and every list a : Fin (2n − 1) → ℤ, there is a set t of exactly n positions with n ∣ ∑ i ∈ t, a i. The README explains the standard proof: for a prime p, the Chevalley–Warning theorem applied to Σ xᵢ^(p−1) and Σ aᵢ xᵢ^(p−1) gives a non-trivial common zero, whose support has p elements; then the cases m and n combine into mn by extracting 2n − 1 disjoint blocks of size m. Includes the sharpness example (n − 1 zeros and n − 1 ones) and a figure of the step from 2 and 3 to 6. The Lean proof applies Mathlib's `Int.erdos_ginzburg_ziv` to all positions.
+- **Why:** Next Level 7A theorem of the roadmap. Built on the `level-5` branch.
+- **Impact:** No id change. Planned connection `related: [pigeonhole_principle]` kept, and `fermat_little_theorem` added as related (the prime case uses xᵖ⁻¹ = 1 for x ≠ 0). Style is `mathlib`, stated at the top of the proof README; the Chevalley–Warning theorem is listed under `wanted`. Statement choice: integers indexed by positions, so repeated values count separately; the hypothesis 0 < n avoids the truncated subtraction 2 · 0 − 1 = 0. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the Ax–Grothendieck theorem (Level 7)
 
 - **Type:** theorem

@@ -308,6 +308,20 @@
       ]
     },
     {
+      "id": "erdos_ginzburg_ziv",
+      "title": "Erdős–Ginzburg–Ziv theorem",
+      "level": 7,
+      "categories": [
+        "combinatorial_structures",
+        "elementary_number_theory"
+      ],
+      "path": "theorems/combinatorics/combinatorial_structures/erdos_ginzburg_ziv",
+      "status": "proven",
+      "proofs": [
+        "chevalley_warning"
+      ]
+    },
+    {
       "id": "euclid_lemma",
       "title": "Euclid's lemma",
       "level": 1,
@@ -1091,6 +1105,16 @@
     {
       "source": "e_irrational",
       "target": "sqrt_two_irrational",
+      "type": "related"
+    },
+    {
+      "source": "erdos_ginzburg_ziv",
+      "target": "fermat_little_theorem",
+      "type": "related"
+    },
+    {
+      "source": "erdos_ginzburg_ziv",
+      "target": "pigeonhole_principle",
       "type": "related"
     },
     {

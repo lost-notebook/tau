@@ -1,0 +1,52 @@
+id: erdos_ginzburg_ziv
+title: Erdős–Ginzburg–Ziv theorem
+aliases: ["Erdos-Ginzburg-Ziv theorem", "EGZ theorem", "2n − 1 integers contain n with sum divisible by n", "zero-sum theorem for Z/nZ"]
+status: proven
+
+statement:
+  informal: >-
+    For every positive integer n, among any 2n − 1 integers (repetitions
+    allowed) there are n whose sum is divisible by n.
+  lean_reading: >-
+    For every natural number n with 0 < n, and every function a from Fin (2n − 1)
+    (the positions 0, 1, …, 2n − 2) to the integers, there is a finite set t of
+    positions with exactly n elements such that n, as an integer, divides the
+    sum of a i over the positions i in t.
+
+categories: [combinatorial_structures, elementary_number_theory]
+level: 7
+
+primary_proof: chevalley_warning
+proofs:
+  - id: chevalley_warning
+    title: Proof with the Chevalley–Warning theorem
+    style: mathlib
+    techniques: [strong_induction, construction]
+    difficulty: 4
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [pigeonhole_principle, fermat_little_theorem]
+
+wanted:
+  - "Chevalley–Warning theorem: if polynomials over a finite field of characteristic p have total degrees adding up to less than the number of variables, the number of common zeros is divisible by p"
+  - "Among any n integers there are some (at least one) whose sum is divisible by n"
+  - "Kemnitz's conjecture (Reiher's theorem): any 4n − 3 points of the integer lattice ℤ² contain n whose centroid is a lattice point"
+
+mathlib: [Int.erdos_ginzburg_ziv, ZMod.erdos_ginzburg_ziv, Int.erdos_ginzburg_ziv_multiset, char_dvd_card_solutions_of_add_lt, ZMod.pow_card_sub_one, Nat.prime_composite_induction]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Zero-sum_problem
+    supports: statement (any multiset of 2n − 1 integers has a subset of size n whose sum is a multiple of n), that 2n − 2 is not enough (n − 1 copies of 0 and n − 1 copies of 1), the 1961 paper of Erdős, Ginzburg and Ziv, and that it can also be deduced from the Cauchy–Davenport theorem
+  - url: https://mathworld.wolfram.com/Erdos-Ginzburg-ZivTheorem.html
+    supports: statement (every sequence of 2n − 1 integers contains n terms whose sum is divisible by n; equivalently in the cyclic group of order n) and sharpness of the length 2n − 1
+  - url: https://en.wikipedia.org/wiki/Chevalley%E2%80%93Warning_theorem
+    supports: the Chevalley–Warning theorem used in the prime case (if the total degrees of polynomials over a finite field add up to less than the number of variables, the number of common solutions is divisible by the characteristic p), and Chevalley's corollary that a system with the trivial solution has a non-trivial one
+
+review:
+  statement: pending
+  explanation: pending
