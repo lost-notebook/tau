@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the sum of the first n natural numbers (Level 2)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/analysis/sequences_and_series/sum_first_n_naturals/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** For every natural number n, 2 * (0 + 1 + ... + n) = n(n + 1), stated without division because natural-number division rounds down. Gauss's pairing proof: add the sum to itself written backwards; each of the n + 1 columns i + (n - i) equals n. Includes a grid diagram for n = 4.
+- **Why:** Level 2 of the roadmap, easy to hard.
+- **Impact:** Stated without division, as 2·(0 + 1 + ⋯ + n) = n(n + 1), because natural-number division rounds down. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the difference of two squares (Level 2)
 
 - **Type:** theorem

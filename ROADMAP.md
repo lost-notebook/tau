@@ -51,7 +51,7 @@ Algebra, geometry, inequalities.
 |---|---|---|---|---|
 | (a + b)² = a² + 2ab + b² | `square_of_sum` | `elementary_algebra` | related `difference_of_squares`, `am_gm_two`, `pythagorean_theorem` | [done](theorems/algebra/elementary_algebra/square_of_sum/) |
 | a² − b² = (a + b)(a − b) | `difference_of_squares` | `elementary_algebra` | related `square_of_sum` | [done](theorems/algebra/elementary_algebra/difference_of_squares/) |
-| 1 + 2 + … + n = n(n + 1)/2 | `sum_first_n_naturals` | `sequences_and_series`, `elementary_algebra` | | planned |
+| 1 + 2 + … + n = n(n + 1)/2 | `sum_first_n_naturals` | `sequences_and_series`, `elementary_algebra` | related `sum_first_n_odds` | [done](theorems/analysis/sequences_and_series/sum_first_n_naturals/) |
 | 1 + 3 + 5 + … + (2n − 1) = n² | `sum_first_n_odds` | `sequences_and_series`, `elementary_algebra` | related `sum_first_n_naturals` | planned |
 | The quadratic formula | `quadratic_formula` | `elementary_algebra`, `polynomials` | uses `square_of_sum` | planned |
 | AM–GM for two numbers: (a + b)/2 ≥ √(ab) | `am_gm_two` | `inequalities` | uses `square_of_sum` | planned |

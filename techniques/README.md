@@ -13,14 +13,14 @@ Every proof, by the method it uses.
 - [Case analysis](case_analysis.md) (3): Split into cases and prove each.
 - [Construction](construction.md) (1): Prove existence by building the object explicitly.
 - Counterexample (0): Disprove a claim with one specific example.
-- [Algebraic manipulation](algebraic_manipulation.md) (6): The proof is mainly a calculation or rearrangement of expressions.
+- [Algebraic manipulation](algebraic_manipulation.md) (7): The proof is mainly a calculation or rearrangement of expressions.
 - Double counting (0): Count the same set in two ways.
 - [Bijection](bijection.md) (1): Match two sets one-to-one to show they have the same size.
 - Pigeonhole principle (0): More objects than boxes forces two objects into one box.
 - Extremal principle (0): Consider the smallest or largest object and derive a property.
 - Invariant (0): Find a quantity that never changes.
 - Area argument (0): Compare areas of figures.
-- Rearrangement / dissection (0): Cut and rearrange figures to compare them.
+- [Rearrangement / dissection](rearrangement.md) (1): Cut and rearrange figures to compare them.
 - Similar triangles (0): Use equal angle and side ratios of similar triangles.
 - Coordinates (0): Place the figure in coordinates and compute.
 - Vectors (0): Represent objects as vectors and use vector algebra.

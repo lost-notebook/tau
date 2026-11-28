@@ -10,3 +10,4 @@ School algebra, geometry, simple inequalities.
 |---|---|---|---|
 | [Difference of two squares](../theorems/algebra/elementary_algebra/difference_of_squares/README.md) | 2 | Elementary algebra | For all real numbers a and b, a² − b² = (a + b)(a − b). |
 | [Square of a sum](../theorems/algebra/elementary_algebra/square_of_sum/README.md) | 2 | Elementary algebra | For all real numbers a and b, (a + b)² = a² + 2ab + b². |
+| [Sum of the first n natural numbers](../theorems/analysis/sequences_and_series/sum_first_n_naturals/README.md) | 2 | Sequences and series, Elementary algebra | For every natural number n, 1 + 2 + ⋯ + n = n(n + 1)/2. |

@@ -1,0 +1,46 @@
+id: sum_first_n_naturals
+title: Sum of the first n natural numbers
+aliases: ["1 + 2 + ... + n = n(n+1)/2", "triangular numbers formula", "closed form for triangular numbers", "Gauss's sum", "arithmetic series 1 to n"]
+status: proven
+
+statement:
+  informal: >-
+    For every natural number n, 1 + 2 + ⋯ + n = n(n + 1)/2.
+  lean_reading: >-
+    For every natural number n, 2 times the sum of i over i = 0, 1, ..., n (the
+    numbers in range (n + 1)) equals n times (n + 1).
+
+categories: [sequences_and_series, elementary_algebra]
+level: 2
+
+primary_proof: pairing
+proofs:
+  - id: pairing
+    title: Gauss's pairing proof
+    style: explanatory
+    techniques: [rearrangement, algebraic_manipulation]
+    difficulty: 1
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Sum of an arithmetic progression: a + (a + d) + ⋯ + (a + nd)"
+  - "Sum of the first n squares: 1² + 2² + ⋯ + n² = n(n + 1)(2n + 1)/6"
+
+mathlib: [Finset.sum_range_id_mul_two, Finset.sum_range_reflect, Finset.sum_add_distrib, Finset.sum_const]
+
+sources:
+  - url: https://proofwiki.org/wiki/Closed_Form_for_Triangular_Numbers
+    supports: statement, and the direct proof that adds the sum to itself written backwards
+  - url: https://en.wikipedia.org/wiki/Triangular_number
+    supports: statement, the picture of two triangles of dots forming an n by (n + 1) rectangle, and the story about Gauss
+
+review:
+  statement: pending
+  explanation: pending
