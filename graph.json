@@ -252,6 +252,19 @@
       ]
     },
     {
+      "id": "mean_value_theorem",
+      "title": "Mean value theorem",
+      "level": 4,
+      "categories": [
+        "real_analysis"
+      ],
+      "path": "theorems/analysis/real_analysis/mean_value_theorem",
+      "status": "proven",
+      "proofs": [
+        "rolle"
+      ]
+    },
+    {
       "id": "odd_add_odd",
       "title": "The sum of two odd numbers is even",
       "level": 1,

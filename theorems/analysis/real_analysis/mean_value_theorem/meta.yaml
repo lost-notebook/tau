@@ -1,0 +1,53 @@
+id: mean_value_theorem
+title: Mean value theorem
+aliases: ["Lagrange's mean value theorem", "MVT", "Lagrange's theorem (calculus)", "mean value theorem for derivatives"]
+status: proven
+
+statement:
+  informal: >-
+    Let a < b and let f be a real function that is continuous on the closed
+    interval [a, b] and differentiable on the open interval (a, b). Then there
+    is a point c with a < c < b such that f'(c) = (f(b) − f(a)) / (b − a).
+  lean_reading: >-
+    For every function f from the real numbers to the real numbers and all real
+    numbers a and b: if a < b, f is continuous on the closed interval [a, b]
+    (the set of x with a ≤ x ≤ b), and f is differentiable at every point of
+    the open interval (a, b), then there is a real number c with a < c < b such
+    that the derivative of f at c equals (f(b) − f(a)) / (b − a).
+
+categories: [real_analysis]
+level: 4
+
+primary_proof: rolle
+proofs:
+  - id: rolle
+    title: Proof from Rolle's theorem
+    style: explanatory
+    techniques: [construction, direct]
+    difficulty: 2
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Rolle's theorem: if f is continuous on [a, b], differentiable on (a, b) and f(a) = f(b), then f'(c) = 0 for some c in (a, b) (a special case of this theorem, used in its proof)"
+  - "Extreme value theorem: a continuous function on [a, b] has a largest and a smallest value"
+  - "Cauchy's mean value theorem, for two functions f and g"
+  - "A function with derivative 0 everywhere on an interval is constant"
+
+mathlib: [exists_deriv_eq_slope, exists_hasDerivAt_eq_slope, exists_deriv_eq_zero, DifferentiableOn.differentiableAt]
+
+sources:
+  - url: https://proofwiki.org/wiki/Mean_Value_Theorem
+    supports: statement (f continuous on [a, b], differentiable on (a, b)), and the proof that adds a linear function to f so that Rolle's theorem applies
+  - url: https://en.wikipedia.org/wiki/Mean_value_theorem
+    supports: statement with a < b, the picture of a tangent parallel to the secant, the name Lagrange's mean value theorem, and the proof with g(x) = f(x) − rx and Rolle's theorem
+
+review:
+  statement: pending
+  explanation: pending

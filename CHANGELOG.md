@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the mean value theorem (Level 4)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/analysis/real_analysis/mean_value_theorem/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** Added `mean_value_theorem`: if a < b, f is continuous on [a, b] and differentiable on (a, b), then deriv f c = (f(b) − f(a))/(b − a) for some c in (a, b). The explanatory Lean proof subtracts the secant line from f and applies Rolle's theorem, taken from Mathlib as a building block (`exists_deriv_eq_zero`). Includes a secant–tangent diagram.
+- **Why:** Next Level 4 theorem of the roadmap, and a building block for the fundamental theorem of calculus. Built on the separate `level-4` branch while Level 3 is written elsewhere.
+- **Impact:** No id change. The statement matches the textbook hypotheses exactly. Rolle's theorem is not a separate Tau theorem yet; it is listed under `wanted`. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the derivative of xⁿ is nxⁿ⁻¹ (Level 4)
 
 - **Type:** theorem
