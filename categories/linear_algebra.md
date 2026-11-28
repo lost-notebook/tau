@@ -6,6 +6,12 @@
 
 Vectors, matrices, determinants, eigenvalues.
 
+## Theorems in this area
+
+| Theorem | Level | Areas | Statement |
+|---|---|---|---|
+| [Cayley–Hamilton theorem](../theorems/algebra/linear_algebra/cayley_hamilton/README.md) | 5 | Linear algebra | Every square matrix A over a commutative ring satisfies its own characteristic equation: if p(t) = det(t·I − A) is the characteristic polynomial of A, then p(A) is the zero matrix. |
+
 ## Also related to this area
 
 | Theorem | Level | Areas | Statement |

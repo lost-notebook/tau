@@ -109,6 +109,19 @@
       ]
     },
     {
+      "id": "cayley_hamilton",
+      "title": "Cayley–Hamilton theorem",
+      "level": 5,
+      "categories": [
+        "linear_algebra"
+      ],
+      "path": "theorems/algebra/linear_algebra/cayley_hamilton",
+      "status": "proven",
+      "proofs": [
+        "adjugate"
+      ]
+    },
+    {
       "id": "cayley_theorem",
       "title": "Cayley's theorem",
       "level": 5,

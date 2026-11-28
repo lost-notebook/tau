@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the Cayley–Hamilton theorem (Level 5)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/algebra/linear_algebra/cayley_hamilton/` (the first theorem with `linear_algebra` as its main area); generated pages; `ROADMAP.md`; `README.md`
+- **What:** Added `cayley_hamilton`: for every commutative ring R and every n × n matrix A over R (indexed by `Fin n`), `Polynomial.aeval A (Matrix.charpoly A) = 0`. The explanatory Lean proof is the adjugate argument: adj(tI − A)(tI − A) = p(t)·I (`Matrix.adjugate_mul`), read as an identity of polynomials with matrix coefficients (`matPolyEquiv`, under which tI − A becomes X − C A), then evaluated at A on the right, where the left side vanishes (`eval_mul_X_sub_C`) and the right side becomes p(A). These are the same steps as Mathlib's own proof `Matrix.aeval_self_charpoly`, which is not called; the README says so. No diagram; the README works through a 2 × 2 example instead.
+- **Why:** Next Level 5 theorem of the roadmap. Built on the `level-5` branch.
+- **Impact:** No id change; no connections (none were planned). Statement choice: matrices indexed by `Fin n` and the ring `R` in `Type`, as in the textbook n × n form. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the Basel problem (Level 5)
 
 - **Type:** theorem

@@ -109,7 +109,7 @@ Abstract algebra, number theory, real analysis, topology.
 | Extreme value theorem: a continuous function on [a, b] attains a maximum and a minimum | `extreme_value_theorem` | `real_analysis`, `general_topology` | uses `bolzano_weierstrass`; related `mean_value_theorem` | [done](theorems/analysis/real_analysis/extreme_value_theorem/) |
 | Heine–Borel: a closed bounded interval [a, b] is compact | `heine_borel` | `general_topology`, `real_analysis` | related `bolzano_weierstrass` | [done](theorems/topology/general_topology/heine_borel/) |
 | Basel problem: 1 + 1/4 + 1/9 + … = π²/6 | `basel_problem` | `sequences_and_series` | related `harmonic_series_diverges` | [done](theorems/analysis/sequences_and_series/basel_problem/) |
-| Cayley–Hamilton theorem: every square matrix satisfies its own characteristic polynomial | `cayley_hamilton` | `linear_algebra` | | planned |
+| Cayley–Hamilton theorem: every square matrix satisfies its own characteristic polynomial | `cayley_hamilton` | `linear_algebra` | | [done](theorems/algebra/linear_algebra/cayley_hamilton/) |
 | Fundamental theorem of algebra: every non-constant complex polynomial has a root | `fundamental_theorem_of_algebra` | `complex_analysis`, `polynomials` | related `quadratic_formula` | planned |
 
 The "Connects to" column shows the planned links. They will be confirmed when each theorem is written, because the actual proof decides what it uses.
