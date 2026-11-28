@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Hall's marriage theorem (Level 6)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/combinatorics/combinatorial_structures/hall_marriage_theorem/` (the first theorem under `combinatorial_structures`); generated pages (including the new `categories/combinatorial_structures.md`); `pigeonhole_principle/README.md` (generated connections only); `ROADMAP.md`; `README.md`
+- **What:** Added `hall_marriage_theorem`: for a finite index type ι, a type α with decidable equality and finite sets t i ⊆ α, Hall's condition (∀ s, #s ≤ #(s.biUnion t)) holds if and only if there is an injective f with f i ∈ t i for all i. The explanatory Lean proof shrinks the sets: by strong induction on the total size ∑ #(t i), if every set is a singleton the elements are distinct by Hall's condition for pairs; otherwise a set with two elements a₁ ≠ a₂ loses one of them while keeping Hall's condition, by the count |U₁ ∪ U₂| + |U₁ ∩ U₂| = |U₁| + |U₂| applied to the two would-be violations. It does not use Mathlib's `Finset.all_card_le_biUnion_card_iff_exists_injective`. Includes a figure of four sets and a choice of distinct representatives.
+- **Why:** Next Level 6 theorem of the roadmap (group 1). Built on the `level-5` branch.
+- **Impact:** No id change. Confirms the planned connection `related: [pigeonhole_principle]` (no import: the necessity direction is a direct count). Statement choice: indexed families of finite sets with a finite index type, as in the textbook; the graph form is explained in the README. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the spectral theorem (Level 6)
 
 - **Type:** theorem

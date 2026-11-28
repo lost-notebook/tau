@@ -56,6 +56,7 @@ The objects are "different" in the sense of being different elements of `α`, so
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
+- **Related:** [Hall's marriage theorem](../../combinatorial_structures/hall_marriage_theorem/README.md)
 - **Wanted (not in the library yet):** Generalized pigeonhole principle: if n objects are put into k boxes, some box holds at least ⌈n/k⌉ of them
 - **Wanted (not in the library yet):** Infinite pigeonhole principle: infinitely many objects in finitely many boxes put infinitely many in one box
 - **Wanted (not in the library yet):** Dirichlet's approximation theorem (proved with the pigeonhole principle)

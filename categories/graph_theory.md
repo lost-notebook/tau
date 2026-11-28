@@ -11,3 +11,9 @@ Graphs, trees, colourings, paths.
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
 | [Handshake lemma](../theorems/combinatorics/graph_theory/handshake_lemma/README.md) | 4 | Graph theory | In every finite simple graph, the degrees of all vertices add up to twice the number of edges; in particular, the sum of the degrees is even. |
+
+## Also related to this area
+
+| Theorem | Level | Areas | Statement |
+|---|---|---|---|
+| [Hall's marriage theorem](../theorems/combinatorics/combinatorial_structures/hall_marriage_theorem/README.md) | 6 | Combinatorial structures, Graph theory | A finite family of finite sets A₁, …, Aₙ has a system of distinct representatives (elements xᵢ ∈ Aᵢ, all different) if and only if every k of the sets together contain at least k elements. Equivalently, a finite bipartite graph has a matching covering one side X exactly when every set W of vertices of X has at least |W| neighbours. |

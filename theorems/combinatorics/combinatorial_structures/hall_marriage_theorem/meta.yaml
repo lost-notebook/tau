@@ -1,0 +1,57 @@
+id: hall_marriage_theorem
+title: Hall's marriage theorem
+aliases: ["Hall's theorem", "marriage theorem", "Hall's condition", "systems of distinct representatives", "Hall's matching theorem"]
+status: proven
+
+statement:
+  informal: >-
+    A finite family of finite sets A₁, …, Aₙ has a system of distinct
+    representatives (elements xᵢ ∈ Aᵢ, all different) if and only if every k
+    of the sets together contain at least k elements. Equivalently, a finite
+    bipartite graph has a matching covering one side X exactly when every set
+    W of vertices of X has at least |W| neighbours.
+  lean_reading: >-
+    For all types ι and α (in the lowest universe), where ι is finite (Fintype)
+    and α has decidable equality, and every function t sending each i in ι to
+    a finite set t i of elements of α: the following are equivalent. (a) For
+    every finite set s of indices, the number of elements of s is at most the
+    number of elements of the union of the sets t i for i in s. (b) There is a
+    function f from ι to α that is injective (different indices give
+    different values) and satisfies f i ∈ t i for every i.
+
+categories: [combinatorial_structures, graph_theory]
+level: 6
+
+primary_proof: shrinking_sets
+proofs:
+  - id: shrinking_sets
+    title: Proof by shrinking the sets
+    style: explanatory
+    techniques: [strong_induction, contradiction]
+    difficulty: 3
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [pigeonhole_principle]
+
+wanted:
+  - "Hall's marriage theorem for infinite families of finite sets (proved by compactness)"
+  - "König's theorem: in a bipartite graph, the largest matching has the size of the smallest vertex cover"
+  - "Every regular bipartite graph with at least one edge has a perfect matching"
+  - "Dilworth's theorem: a finite partial order can be covered by as many chains as the size of its largest antichain"
+
+mathlib: [Finset.all_card_le_biUnion_card_iff_exists_injective, Finset.card_union_add_card_inter, Finset.card_image_of_injective, Finset.one_lt_card, Finset.card_eq_one, Finset.sum_lt_sum, Function.update]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Hall%27s_marriage_theorem
+    supports: statement in the combinatorial form (a finite family of finite sets has a transversal exactly when it satisfies the marriage condition) and in the graph form (an X-perfect matching exists exactly when every W ⊆ X has at least |W| neighbours), why the condition is necessary, examples of a family with a transversal and of one violating the condition, the application to a deck of cards dealt into 13 piles, related theorems (König, Dilworth), the extension to infinite families, and the history (Philip Hall 1935; the name from Halmos and Vaughan 1950)
+  - url: https://proofwiki.org/wiki/Hall%27s_Marriage_Theorem/Finite_Set
+    supports: statement for a finite indexed family of finite sets (the marriage condition is equivalent to an injection f with f(k) ∈ S_k), the proof that an injection forces the condition, and a different proof of the converse by induction on the number of sets
+
+review:
+  statement: pending
+  explanation: pending

@@ -402,6 +402,20 @@
       ]
     },
     {
+      "id": "hall_marriage_theorem",
+      "title": "Hall's marriage theorem",
+      "level": 6,
+      "categories": [
+        "combinatorial_structures",
+        "graph_theory"
+      ],
+      "path": "theorems/combinatorics/combinatorial_structures/hall_marriage_theorem",
+      "status": "proven",
+      "proofs": [
+        "shrinking_sets"
+      ]
+    },
+    {
       "id": "handshake_lemma",
       "title": "Handshake lemma",
       "level": 4,
@@ -954,6 +968,11 @@
     {
       "source": "geometric_series_sum",
       "target": "sum_first_n_naturals",
+      "type": "related"
+    },
+    {
+      "source": "hall_marriage_theorem",
+      "target": "pigeonhole_principle",
       "type": "related"
     },
     {
