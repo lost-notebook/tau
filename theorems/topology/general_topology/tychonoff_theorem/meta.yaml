@@ -1,0 +1,54 @@
+id: tychonoff_theorem
+title: Tychonoff's theorem
+aliases: ["Tychonoff theorem", "Tikhonov's theorem", "a product of compact spaces is compact"]
+status: proven
+
+statement:
+  informal: >-
+    For any family (Xᵢ), i ∈ I, of compact topological spaces, indexed by an
+    arbitrary set I, the product ∏ Xᵢ with the product topology is compact.
+  lean_reading: >-
+    For every type ι and every family X of types indexed by ι, where each
+    X i carries a topology and is a compact space, the type of functions
+    that pick an element of X i for each i (the product of the X i), with
+    Mathlib's product topology, is a compact space. Mathlib's CompactSpace Y
+    means that the whole of Y is compact (IsCompact Set.univ); IsCompact is
+    defined with filters and is equivalent (isCompact_iff_finite_subcover) to
+    every cover by open sets having a finite subcover.
+
+categories: [general_topology]
+level: 6
+
+primary_proof: ultrafilters
+proofs:
+  - id: ultrafilters
+    title: Proof with ultrafilters
+    style: explanatory
+    techniques: [compactness, construction]
+    difficulty: 3
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [heine_borel]
+
+wanted:
+  - "A topological space is compact if and only if every ultrafilter on it converges"
+  - "Tychonoff's theorem implies the axiom of choice (Kelley, 1950)"
+  - "Banach–Alaoglu theorem: the closed unit ball of the dual of a normed space is weak-* compact"
+  - "Heine–Borel theorem in ℝⁿ: a subset of ℝⁿ is compact if and only if it is closed and bounded"
+
+mathlib: [Pi.compactSpace, isCompact_univ_pi, isCompact_iff_ultrafilter_le_nhds, IsCompact.ultrafilter_le_nhds, Ultrafilter.map, nhds_pi, Filter.le_pi]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Tychonoff%27s_theorem
+    supports: statement (the product of any family of compact spaces is compact in the product topology), the proof with ultrafilters (a space is compact iff every ultrafilter converges; the projections of an ultrafilter are ultrafilters, which converge to points xᵢ, and the ultrafilter converges to x = (xᵢ); the axiom of choice is used to build ultrafilters and to pick the xᵢ), the equivalence with the axiom of choice, the applications (Banach–Alaoglu, Stone–Čech compactification, compactness theorem of logic), and the history (Tychonoff 1930 for powers of [0, 1], 1935 in general; Cartan and Bourbaki's filters)
+  - url: https://proofwiki.org/wiki/Tychonoff%27s_Theorem
+    supports: statement (a product of non-empty spaces is compact iff each factor is compact) and Proof 1 (every ultrafilter on the product converges, because its images under the projections are ultrafilters on the compact factors, which converge, and a filter on a product converges iff its projections converge)
+
+review:
+  statement: pending
+  explanation: pending

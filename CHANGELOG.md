@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Tychonoff's theorem (Level 6)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/topology/general_topology/tychonoff_theorem/`; generated pages; `heine_borel/README.md` (generated connections only); `ROADMAP.md`; `README.md`
+- **What:** Added `tychonoff_theorem`: for every index type ι and family of compact topological spaces X i, the product `(i : ι) → X i` with the product topology is a compact space. The explanatory Lean proof is the ultrafilter proof: compactness means every ultrafilter converges (`isCompact_iff_ultrafilter_le_nhds`); the image of an ultrafilter on the product under each coordinate map converges to some x i in the compact X i; with all x i chosen, the ultrafilter converges to x because the product neighbourhood filter is generated coordinatewise (`nhds_pi`, `Filter.le_pi`). It does not use Mathlib's `Pi.compactSpace` or `isCompact_univ_pi`. Includes a figure of a basic neighbourhood in the Hilbert cube, drawn in parallel coordinates.
+- **Why:** Next Level 6 theorem of the roadmap (group 2). Built on the `level-5` branch.
+- **Impact:** No id change. Confirms the planned connection `related: [heine_borel]`. Statement choice: an arbitrary index type and the `CompactSpace` class (compactness of the whole space, which Mathlib defines with filters and proves equivalent to the open cover definition; the README explains this). Since Mathlib has `Pi.compactSpace` as an instance, the statement could be closed by `inferInstance`; the proof does not do so. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the Baire category theorem (Level 6)
 
 - **Type:** theorem

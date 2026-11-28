@@ -55,7 +55,7 @@ The statement covers all `a` and `b`. If `a > b`, the interval is empty, and the
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
-- **Related:** [Bolzano–Weierstrass theorem](../../../analysis/real_analysis/bolzano_weierstrass/README.md)
+- **Related:** [Bolzano–Weierstrass theorem](../../../analysis/real_analysis/bolzano_weierstrass/README.md) · [Tychonoff's theorem](../tychonoff_theorem/README.md)
 - **Wanted (not in the library yet):** Heine–Borel theorem in ℝⁿ: a subset of ℝⁿ is compact if and only if it is closed and bounded
 - **Wanted (not in the library yet):** A compact subset of a metric space is closed and bounded
 - **Wanted (not in the library yet):** The continuous image of a compact set is compact

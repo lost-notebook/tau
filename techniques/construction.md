@@ -18,3 +18,4 @@ Prove existence by building the object explicitly.
 | [Heine–Borel theorem](../theorems/topology/general_topology/heine_borel/README.md) | [Least upper bound proof with open covers](../theorems/topology/general_topology/heine_borel/proofs/open_cover/README.md) | 5 |
 | [Baire category theorem](../theorems/topology/general_topology/baire_category_theorem/README.md) | [Proof with nested closed balls](../theorems/topology/general_topology/baire_category_theorem/proofs/nested_balls/README.md) | 6 |
 | [Banach fixed-point theorem](../theorems/topology/general_topology/banach_fixed_point_theorem/README.md) | [Proof by iteration](../theorems/topology/general_topology/banach_fixed_point_theorem/proofs/iteration/README.md) | 6 |
+| [Tychonoff's theorem](../theorems/topology/general_topology/tychonoff_theorem/README.md) | [Proof with ultrafilters](../theorems/topology/general_topology/tychonoff_theorem/proofs/ultrafilters/README.md) | 6 |

@@ -146,7 +146,7 @@ Graduate algebra, analysis, topology, probability, combinatorics and number theo
 | Dominated convergence theorem | `dominated_convergence_theorem` | `measure_theory` | | [done](theorems/analysis/measure_theory/dominated_convergence_theorem/) |
 | Banach fixed-point theorem: a contraction of a complete metric space has a unique fixed point | `banach_fixed_point_theorem` | `general_topology`, `functional_analysis` | | [done](theorems/topology/general_topology/banach_fixed_point_theorem/) |
 | Baire category theorem | `baire_category_theorem` | `general_topology` | related `reals_uncountable` | [done](theorems/topology/general_topology/baire_category_theorem/) |
-| Tychonoff's theorem: a product of compact spaces is compact | `tychonoff_theorem` | `general_topology` | related `heine_borel` | planned |
+| Tychonoff's theorem: a product of compact spaces is compact | `tychonoff_theorem` | `general_topology` | related `heine_borel` | [done](theorems/topology/general_topology/tychonoff_theorem/) |
 | Hahn–Banach theorem | `hahn_banach_theorem` | `functional_analysis` | | planned |
 | Picard–Lindelöf theorem: existence and uniqueness of solutions of ODEs | `picard_lindelof` | `differential_equations` | related `banach_fixed_point_theorem` | planned |
 | Strong law of large numbers | `strong_law_of_large_numbers` | `probability` | | planned |

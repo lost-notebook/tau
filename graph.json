@@ -907,6 +907,19 @@
       ]
     },
     {
+      "id": "tychonoff_theorem",
+      "title": "Tychonoff's theorem",
+      "level": 6,
+      "categories": [
+        "general_topology"
+      ],
+      "path": "theorems/topology/general_topology/tychonoff_theorem",
+      "status": "proven",
+      "proofs": [
+        "ultrafilters"
+      ]
+    },
+    {
       "id": "wilson_theorem",
       "title": "Wilson's theorem",
       "level": 5,
@@ -1219,6 +1232,11 @@
     {
       "source": "sylow_theorems",
       "target": "lagrange_theorem",
+      "type": "related"
+    },
+    {
+      "source": "tychonoff_theorem",
+      "target": "heine_borel",
       "type": "related"
     },
     {

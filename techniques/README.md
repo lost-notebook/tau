@@ -11,7 +11,7 @@ Every proof, by the method it uses.
 - [Strong induction](strong_induction.md) (6): Use all smaller cases to prove the next one.
 - [Infinite descent](infinite_descent.md) (1): Show a solution would give a smaller one forever, which is impossible.
 - [Case analysis](case_analysis.md) (7): Split into cases and prove each.
-- [Construction](construction.md) (10): Prove existence by building the object explicitly.
+- [Construction](construction.md) (11): Prove existence by building the object explicitly.
 - Counterexample (0): Disprove a claim with one specific example.
 - [Algebraic manipulation](algebraic_manipulation.md) (19): The proof is mainly a calculation or rearrangement of expressions.
 - [Double counting](double_counting.md) (4): Count the same set in two ways.
@@ -25,7 +25,7 @@ Every proof, by the method it uses.
 - Coordinates (0): Place the figure in coordinates and compute.
 - [Vectors](vectors.md) (2): Represent objects as vectors and use vector algebra.
 - [Epsilon-delta](epsilon_delta.md) (1): Direct use of the limit definition.
-- [Compactness](compactness.md) (2): Use compactness to extract finite or convergent pieces.
+- [Compactness](compactness.md) (3): Use compactness to extract finite or convergent pieces.
 - [Diagonalization](diagonalization.md) (2): Build an object that differs from every item in a list.
 - Probabilistic method (0): Show existence by proving a random object works with positive probability.
 - Generating functions (0): Encode a sequence as a power series.
