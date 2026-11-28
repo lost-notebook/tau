@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add every number greater than 1 has a prime factor (Level 1)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/elementary_number_theory/exists_prime_factor/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** Strong induction: a prime is its own prime factor; otherwise take a smaller factor m, which has a prime factor by induction, and pass it along by transitivity. Includes the 60 -> 15 -> 5 chain diagram.
+- **Why:** Level 1 of the roadmap, easy to hard.
+- **Impact:** Adds a `related` link to `divisibility_transitive`. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add divisibility is transitive (Level 1)
 
 - **Type:** theorem

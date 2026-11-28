@@ -9,5 +9,6 @@ Integers, divisibility, primes.
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
 | [Divisibility is transitive](../theorems/number_theory/elementary_number_theory/divisibility_transitive/README.md) | 1 | Elementary number theory | For integers a, b and c: if a divides b and b divides c, then a divides c. |
+| [Every number greater than 1 has a prime factor](../theorems/number_theory/elementary_number_theory/exists_prime_factor/README.md) | 1 | Elementary number theory | Every natural number n ≥ 2 is divisible by at least one prime. |
 | [The sum of two even numbers is even](../theorems/number_theory/elementary_number_theory/even_add_even/README.md) | 1 | Elementary number theory | If m and n are even integers, then m + n is even. |
 | [The sum of two odd numbers is even](../theorems/number_theory/elementary_number_theory/odd_add_odd/README.md) | 1 | Elementary number theory | If m and n are odd integers, then m + n is even. |

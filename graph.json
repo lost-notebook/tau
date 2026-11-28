@@ -67,6 +67,19 @@
       ]
     },
     {
+      "id": "exists_prime_factor",
+      "title": "Every number greater than 1 has a prime factor",
+      "level": 1,
+      "categories": [
+        "elementary_number_theory"
+      ],
+      "path": "theorems/number_theory/elementary_number_theory/exists_prime_factor",
+      "status": "proven",
+      "proofs": [
+        "strong_induction"
+      ]
+    },
+    {
       "id": "injective_comp",
       "title": "The composition of one-to-one functions is one-to-one",
       "level": 0,
@@ -97,6 +110,11 @@
     {
       "source": "contrapositive_equivalence",
       "target": "de_morgan_laws",
+      "type": "related"
+    },
+    {
+      "source": "exists_prime_factor",
+      "target": "divisibility_transitive",
       "type": "related"
     },
     {

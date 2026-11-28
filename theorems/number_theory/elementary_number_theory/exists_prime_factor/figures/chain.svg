@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 210" width="600" height="210" font-family="Helvetica, Arial, sans-serif">
+  <title>Finding a prime factor of 60</title>
+  <desc>60 is not prime; one of its factors is 15. 15 is not prime; one of its factors is 5. 5 is prime. Since 5 divides 15 and 15 divides 60, 5 is a prime factor of 60.</desc>
+  <rect width="600" height="210" fill="#ffffff"/>
+  <text x="300" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#000">Keep taking a smaller factor until you reach a prime</text>
+  <circle cx="80" cy="90" r="32" fill="#7fb3e0" stroke="#000" stroke-width="1.5"/>
+  <text x="80" y="97" text-anchor="middle" font-size="20" font-weight="bold" fill="#000">60</text>
+  <text x="80" y="150" text-anchor="middle" font-size="13" font-weight="normal" fill="#000">not prime: 60 = 4 × 15</text>
+  <circle cx="300" cy="90" r="32" fill="#7fb3e0" stroke="#000" stroke-width="1.5"/>
+  <text x="300" y="97" text-anchor="middle" font-size="20" font-weight="bold" fill="#000">15</text>
+  <text x="300" y="150" text-anchor="middle" font-size="13" font-weight="normal" fill="#000">not prime: 15 = 3 × 5</text>
+  <circle cx="520" cy="90" r="32" fill="#f2b880" stroke="#000" stroke-width="1.5"/>
+  <text x="520" y="97" text-anchor="middle" font-size="20" font-weight="bold" fill="#000">5</text>
+  <text x="520" y="150" text-anchor="middle" font-size="13" font-weight="normal" fill="#000">prime ✓</text>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker></defs>
+  <line x1="116" y1="90" x2="264" y2="90" stroke="#000" stroke-width="1.8" marker-end="url(#a)"/>
+  <line x1="336" y1="90" x2="484" y2="90" stroke="#000" stroke-width="1.8" marker-end="url(#a)"/>
+  <text x="190" y="80" text-anchor="middle" font-size="12" font-weight="normal" fill="#000">factor 15</text>
+  <text x="410" y="80" text-anchor="middle" font-size="12" font-weight="normal" fill="#000">factor 5</text>
+  <text x="300" y="190" text-anchor="middle" font-size="14" font-weight="normal" fill="#000">5 divides 15 and 15 divides 60, so the prime 5 divides 60.</text>
+</svg>

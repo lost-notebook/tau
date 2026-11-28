@@ -1,0 +1,45 @@
+id: exists_prime_factor
+title: Every number greater than 1 has a prime factor
+aliases: ["existence of prime divisor", "every integer greater than 1 has a prime divisor", "prime factor exists"]
+status: proven
+
+statement:
+  informal: >-
+    Every natural number n ≥ 2 is divisible by at least one prime.
+  lean_reading: >-
+    For every natural number n: if 2 ≤ n, then there is a natural number p such
+    that p is prime and p divides n.
+
+categories: [elementary_number_theory]
+level: 1
+
+primary_proof: strong_induction
+proofs:
+  - id: strong_induction
+    title: Strong induction proof
+    style: explanatory
+    techniques: [strong_induction, case_analysis]
+    difficulty: 2
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [divisibility_transitive]
+
+wanted:
+  - "The smallest factor greater than 1 of any number is prime"
+
+mathlib: [Nat.exists_prime_and_dvd, Nat.exists_dvd_of_not_prime2]
+
+sources:
+  - url: https://proofwiki.org/wiki/Positive_Integer_Greater_than_1_has_Prime_Divisor
+    supports: statement, and a proof that does not use unique factorization
+  - url: https://proofwiki.org/wiki/Existence_of_Prime_Divisor
+    supports: statement
+
+review:
+  statement: pending
+  explanation: pending

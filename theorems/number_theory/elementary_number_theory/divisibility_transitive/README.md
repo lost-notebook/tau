@@ -50,7 +50,7 @@ The symbol `∣` is a special vertical bar typed as `\mid`, not the ordinary `|`
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
-No connections to other theorems in the library yet.
+- **Related:** [Every number greater than 1 has a prime factor](../exists_prime_factor/README.md)
 <!-- END GENERATED: connections -->
 
 ## Sources
