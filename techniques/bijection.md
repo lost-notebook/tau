@@ -13,3 +13,4 @@ Match two sets one-to-one to show they have the same size.
 | [The pigeonhole principle](../theorems/combinatorics/enumerative_combinatorics/pigeonhole_principle/README.md) | [Counting the occupied boxes proof](../theorems/combinatorics/enumerative_combinatorics/pigeonhole_principle/proofs/counting_images/README.md) | 3 |
 | [First isomorphism theorem for groups](../theorems/algebra/group_theory/first_isomorphism_theorem/README.md) | [Induced map proof](../theorems/algebra/group_theory/first_isomorphism_theorem/proofs/induced_map/README.md) | 5 |
 | [Lagrange's theorem](../theorems/algebra/group_theory/lagrange_theorem/README.md) | [Counting cosets proof](../theorems/algebra/group_theory/lagrange_theorem/proofs/cosets/README.md) | 5 |
+| [Wilson's theorem](../theorems/number_theory/elementary_number_theory/wilson_theorem/README.md) | [Pairing with inverses proof](../theorems/number_theory/elementary_number_theory/wilson_theorem/proofs/inverse_pairs/README.md) | 5 |

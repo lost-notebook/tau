@@ -99,7 +99,7 @@ Abstract algebra, number theory, real analysis, topology.
 | Cayley's theorem: every group is a group of permutations | `cayley_theorem` | `group_theory` | | [done](theorems/algebra/group_theory/cayley_theorem/) |
 | First isomorphism theorem for groups | `first_isomorphism_theorem` | `group_theory` | related `lagrange_theorem` | [done](theorems/algebra/group_theory/first_isomorphism_theorem/) |
 | Euler's theorem: a^φ(n) ≡ 1 (mod n) when gcd(a, n) = 1 | `euler_totient_theorem` | `elementary_number_theory`, `group_theory` | generalizes `fermat_little_theorem`; uses `lagrange_theorem` | [done](theorems/number_theory/elementary_number_theory/euler_totient_theorem/) |
-| Wilson's theorem: (p − 1)! ≡ −1 (mod p) for every prime p | `wilson_theorem` | `elementary_number_theory` | related `fermat_little_theorem` | planned |
+| Wilson's theorem: (p − 1)! ≡ −1 (mod p) for every prime p | `wilson_theorem` | `elementary_number_theory` | related `fermat_little_theorem` | [done](theorems/number_theory/elementary_number_theory/wilson_theorem/) |
 | Chinese remainder theorem | `chinese_remainder_theorem` | `elementary_number_theory`, `ring_theory` | uses `bezout_identity` | planned |
 | There are infinitely many primes of the form 4k + 3 | `infinitely_many_primes_3_mod_4` | `elementary_number_theory` | related `infinitely_many_primes` | planned |
 | Quadratic reciprocity | `quadratic_reciprocity` | `elementary_number_theory` | related `fermat_little_theorem` | planned |

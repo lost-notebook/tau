@@ -1,0 +1,49 @@
+id: wilson_theorem
+title: Wilson's theorem
+aliases: ["Wilson–Lagrange theorem", "(p − 1)! ≡ −1 (mod p)", "Wilson's lemma"]
+status: proven
+
+statement:
+  informal: >-
+    For every prime p, (p − 1)! ≡ −1 (mod p): the product 1 · 2 ⋯ (p − 1) is
+    one less than a multiple of p.
+  lean_reading: >-
+    For every natural number p: if p is prime, then the factorial of p − 1
+    (natural-number subtraction, here at least 1), turned into an integer, is
+    congruent to −1 modulo p (Int.ModEq): p divides (p − 1)! − (−1) = (p − 1)! + 1.
+
+categories: [elementary_number_theory]
+level: 5
+
+primary_proof: inverse_pairs
+proofs:
+  - id: inverse_pairs
+    title: Pairing with inverses proof
+    style: explanatory
+    techniques: [bijection, case_analysis]
+    difficulty: 3
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [fermat_little_theorem]
+
+wanted:
+  - "Converse of Wilson's theorem: if n > 1 and (n − 1)! ≡ −1 (mod n), then n is prime"
+  - "Every nonzero remainder modulo a prime has a multiplicative inverse"
+  - "−1 is a square modulo an odd prime p exactly when p ≡ 1 (mod 4)"
+
+mathlib: [ZMod.wilsons_lemma, Nat.prime_iff_fac_equiv_neg_one, Finset.prod_involution, Finset.prod_Ico_id_eq_factorial, mul_self_eq_one_iff, ZMod.intCast_eq_intCast_iff]
+
+sources:
+  - url: https://proofwiki.org/wiki/Wilson%27s_Theorem/Necessary_Condition
+    supports: statement ((p − 1)! ≡ −1 mod p for prime p) and the proof pairing each n with its inverse n′ modulo p, where only n = 1 and n = p − 1 are their own inverses
+  - url: https://en.wikipedia.org/wiki/Wilson%27s_theorem
+    supports: statement (with its converse), the elementary proof by pairing inverses (a ≡ a⁻¹ only for a ≡ ±1, by Euclid's lemma), the table of (n − 1)! mod n, and the history (Ibn al-Haytham, Waring and Wilson 1770, Lagrange's proof 1771)
+
+review:
+  statement: pending
+  explanation: pending

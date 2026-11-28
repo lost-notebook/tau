@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Wilson's theorem (Level 5)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/elementary_number_theory/wilson_theorem/`; generated pages; `fermat_little_theorem/README.md` (generated connections only); `ROADMAP.md`; `README.md`
+- **What:** Added `wilson_theorem`: for every prime p, `((p - 1)! : ℤ) ≡ -1 [ZMOD p]`. The explanatory Lean proof is the classic pairing: in `ZMod p` the numbers 2, …, p − 2 are matched with their inverses by `Finset.prod_involution` (no number is its own inverse, since k·k = 1 forces k = ±1), so their product is 1 and (p − 1)! = 1 · 1 · (p − 1) = −1. It does not use Mathlib's `ZMod.wilsons_lemma`. Includes a diagram of the inverse pairs modulo 11.
+- **Why:** Next Level 5 theorem of the roadmap. Built on the `level-5` branch.
+- **Impact:** No id change. Confirms the planned connection `related: [fermat_little_theorem]`. Statement choice: only the direction "p prime ⇒ (p − 1)! ≡ −1" is stated; the converse is listed under `wanted`. The `p − 1` is natural-number subtraction, harmless since p ≥ 2. `fermat_little_theorem`'s `wanted` list still names Wilson's theorem; that hand-written entry is left for the maintainers. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the first isomorphism theorem for groups (Level 5)
 
 - **Type:** theorem
