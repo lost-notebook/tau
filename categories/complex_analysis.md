@@ -11,3 +11,4 @@ Holomorphic functions, contour integrals, residues.
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
 | [Fundamental theorem of algebra](../theorems/analysis/complex_analysis/fundamental_theorem_of_algebra/README.md) | 5 | Complex analysis, Polynomials | Every non-constant polynomial with complex coefficients has at least one complex root: if p(z) = aₙzⁿ + ⋯ + a₁z + a₀ with n ≥ 1 and aₙ ≠ 0, then p(z) = 0 for some complex number z. |
+| [Cauchy's integral formula](../theorems/analysis/complex_analysis/cauchy_integral_formula/README.md) | 6 | Complex analysis | Let f be a complex function that is continuous on a closed disc |z − c| ≤ R and complex differentiable on the open disc |z − c| < R. Then for every point w of the open disc, f(w) = (1 / 2πi) ∮ f(z) / (z − w) dz, where the integral goes once counterclockwise around the circle |z − c| = R. |

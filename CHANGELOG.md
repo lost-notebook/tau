@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Cauchy's integral formula (Level 6)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/analysis/complex_analysis/cauchy_integral_formula/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** Added `cauchy_integral_formula`: for f : ℂ → ℂ continuous on the closed disc `closedBall c R` and complex differentiable on the open disc `ball c R`, and w in the open disc, `∮ z in C(c, R), f z / (z - w) = 2πi · f w`. The explanatory Lean proof applies Cauchy's integral theorem (Mathlib's `Complex.circleIntegral_eq_zero_of_differentiable_on_off_countable`, with the one exceptional point w) to the difference quotient `dslope f w`, splits the integral on the circle, and uses ∮ (z − w)⁻¹ = 2πi (`circleIntegral.integral_sub_inv_of_mem_ball`). It does not use Mathlib's statement of the formula. Includes a figure of the disc, the point w and the segment z − w.
+- **Why:** First theorem of group 2 (analysis, topology and probability) of the Level 6 roadmap. Built on the `level-5` branch.
+- **Impact:** No id change. No planned connections; Liouville's theorem will use this theorem. Statement choice: the textbook version for a disc (continuous on the closed disc, differentiable inside), with values in ℂ; Mathlib's stronger form with countably many exceptional points is mentioned in the README. Cauchy's integral theorem and ∮ (z − w)⁻¹ = 2πi are Mathlib building blocks, explained in the proof README. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Dirichlet's theorem on primes in arithmetic progressions (Level 6)
 
 - **Type:** theorem

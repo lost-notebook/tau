@@ -141,7 +141,7 @@ Graduate algebra, analysis, topology, probability, combinatorics and number theo
 | Hilbert's basis theorem: polynomials over a Noetherian ring form a Noetherian ring | `hilbert_basis_theorem` | `ring_theory` | [done](theorems/algebra/ring_theory/hilbert_basis_theorem/) |
 | Hilbert's Nullstellensatz | `hilbert_nullstellensatz` | `algebraic_geometry`, `ring_theory` | related `hilbert_basis_theorem`, `fundamental_theorem_of_algebra` | [done](theorems/geometry/algebraic_geometry/hilbert_nullstellensatz/) |
 | Spectral theorem: a symmetric (self-adjoint) operator has an orthonormal basis of eigenvectors | `spectral_theorem` | `linear_algebra`, `functional_analysis` | related `cayley_hamilton` | [done](theorems/algebra/linear_algebra/spectral_theorem/) |
-| Cauchy's integral formula | `cauchy_integral_formula` | `complex_analysis` | | planned |
+| Cauchy's integral formula | `cauchy_integral_formula` | `complex_analysis` | | [done](theorems/analysis/complex_analysis/cauchy_integral_formula/) |
 | Liouville's theorem: a bounded entire function is constant | `liouville_theorem` | `complex_analysis` | related `fundamental_theorem_of_algebra`, `cauchy_integral_formula` | planned |
 | Dominated convergence theorem | `dominated_convergence_theorem` | `measure_theory` | | planned |
 | Banach fixed-point theorem: a contraction of a complete metric space has a unique fixed point | `banach_fixed_point_theorem` | `general_topology`, `functional_analysis` | | planned |

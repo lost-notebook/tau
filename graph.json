@@ -95,6 +95,19 @@
       ]
     },
     {
+      "id": "cauchy_integral_formula",
+      "title": "Cauchy's integral formula",
+      "level": 6,
+      "categories": [
+        "complex_analysis"
+      ],
+      "path": "theorems/analysis/complex_analysis/cauchy_integral_formula",
+      "status": "proven",
+      "proofs": [
+        "difference_quotient"
+      ]
+    },
+    {
       "id": "cauchy_schwarz_inequality",
       "title": "Cauchy–Schwarz inequality",
       "level": 3,

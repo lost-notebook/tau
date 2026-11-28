@@ -1,0 +1,63 @@
+id: cauchy_integral_formula
+title: Cauchy's integral formula
+aliases: ["Cauchy integral formula", "Cauchy's formula", "Cauchy integral formula for a disc"]
+status: proven
+
+statement:
+  informal: >-
+    Let f be a complex function that is continuous on a closed disc
+    |z − c| ≤ R and complex differentiable on the open disc |z − c| < R. Then
+    for every point w of the open disc, f(w) = (1 / 2πi) ∮ f(z) / (z − w) dz,
+    where the integral goes once counterclockwise around the circle
+    |z − c| = R.
+  lean_reading: >-
+    For every function f from the complex numbers to the complex numbers,
+    all complex numbers c and w, and every real number R: if f is continuous
+    on the closed ball of centre c and radius R (the points z with
+    dist z c ≤ R), and f is complex differentiable at every point of the open
+    ball of centre c and radius R (dist z c < R), and w lies in that open
+    ball, then the circle integral of z ↦ f z / (z − w) over the circle of
+    centre c and radius R equals 2 · π · i · f w. Mathlib's circle integral
+    ∮ z in C(c, R), g z is the integral over θ from 0 to 2π of
+    g(c + R e^{iθ}) times the derivative i R e^{iθ} of the parametrization,
+    so the circle is run through once counterclockwise. Since w is in the open
+    ball, R is positive.
+
+categories: [complex_analysis]
+level: 6
+
+primary_proof: difference_quotient
+proofs:
+  - id: difference_quotient
+    title: Proof with Cauchy's integral theorem applied to the difference quotient
+    style: explanatory
+    techniques: [direct]
+    difficulty: 3
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Cauchy's integral theorem: the integral of a holomorphic function around a closed curve in a simply connected domain is 0"
+  - "Cauchy's integral formula for derivatives: f⁽ⁿ⁾(w) = n!/(2πi) ∮ f(z)/(z − w)ⁿ⁺¹ dz"
+  - "A complex differentiable function on an open disc is given by a convergent power series there"
+  - "Gauss's mean value theorem: f(c) is the average of f over any circle around c"
+
+mathlib: [Complex.circleIntegral_div_sub_of_differentiable_on_off_countable, DiffContOnCl.circleIntegral_sub_inv_smul, Complex.circleIntegral_eq_zero_of_differentiable_on_off_countable, circleIntegral.integral_sub_inv_of_mem_ball, continuousOn_dslope, differentiableAt_dslope_of_ne, circleIntegral.integral_congr]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Cauchy%27s_integral_formula
+    supports: statement for a disc (f holomorphic, a inside, f(a) = (1/2πi) ∮ f(z)/(z − a) dz), the weaker hypothesis "holomorphic inside and continuous on the closure", the proof sketch (Cauchy's integral theorem, ∮ dz/(z − a) = 2πi), and the consequences (power series, formulas for derivatives, Cauchy's estimate and Liouville's theorem, Gauss's mean value theorem)
+  - url: https://proofwiki.org/wiki/Cauchy%27s_Integral_Formula
+    supports: statement for a closed disk, the proof writing f(z) = f(z₀) + (f(z) − f(z₀)) and computing ∮ dz/(z − z₀) = 2πi with z − z₀ = re^{iθ}, the version for the n-th derivative, and the historical note (Cauchy; found independently by Weierstrass)
+  - url: https://en.wikipedia.org/wiki/Cauchy%27s_integral_theorem
+    supports: Cauchy's integral theorem (also called the Cauchy–Goursat theorem), Goursat's proof assuming only that the complex derivative exists, and the version for f holomorphic inside and continuous on the closure
+
+review:
+  statement: pending
+  explanation: pending
