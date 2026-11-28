@@ -95,7 +95,7 @@ Abstract algebra, number theory, real analysis, topology.
 
 | Theorem | Planned id | Areas | Connects to | Status |
 |---|---|---|---|---|
-| Lagrange's theorem: the order of a subgroup divides the order of the group | `lagrange_theorem` | `group_theory` | related `fermat_little_theorem` | planned |
+| Lagrange's theorem: the order of a subgroup divides the order of the group | `lagrange_theorem` | `group_theory` | related `fermat_little_theorem` | [done](theorems/algebra/group_theory/lagrange_theorem/) |
 | Cayley's theorem: every group is a group of permutations | `cayley_theorem` | `group_theory` | | planned |
 | First isomorphism theorem for groups | `first_isomorphism_theorem` | `group_theory` | | planned |
 | Euler's theorem: a^φ(n) ≡ 1 (mod n) when gcd(a, n) = 1 | `euler_totient_theorem` | `elementary_number_theory`, `group_theory` | generalizes `fermat_little_theorem`; uses `lagrange_theorem` | planned |

@@ -9,3 +9,4 @@ Count the same set in two ways.
 | Theorem | Proof | Level |
 |---|---|---|
 | [Handshake lemma](../theorems/combinatorics/graph_theory/handshake_lemma/README.md) | [Double counting proof](../theorems/combinatorics/graph_theory/handshake_lemma/proofs/double_counting/README.md) | 4 |
+| [Lagrange's theorem](../theorems/algebra/group_theory/lagrange_theorem/README.md) | [Counting cosets proof](../theorems/algebra/group_theory/lagrange_theorem/proofs/cosets/README.md) | 5 |

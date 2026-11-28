@@ -1,0 +1,50 @@
+id: lagrange_theorem
+title: Lagrange's theorem
+aliases: ["Lagrange's theorem (group theory)", "Lagrange's group theorem", "order of a subgroup divides the order of the group", "|G| = [G:H] · |H|"]
+status: proven
+
+statement:
+  informal: >-
+    If H is a subgroup of a finite group G, then the number of elements of H
+    divides the number of elements of G.
+  lean_reading: >-
+    For every type G (in the lowest universe) with a group structure that is
+    finite, and for every subgroup H of G, the number of elements of H
+    (Nat.card H) divides the number of elements of G (Nat.card G).
+
+categories: [group_theory]
+level: 5
+
+primary_proof: cosets
+proofs:
+  - id: cosets
+    title: Counting cosets proof
+    style: explanatory
+    techniques: [double_counting, bijection]
+    difficulty: 2
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [fermat_little_theorem]
+
+wanted:
+  - "The order of an element of a finite group divides the order of the group"
+  - "Every group of prime order is cyclic"
+  - "Cauchy's theorem: if a prime p divides |G|, then G has an element of order p"
+  - "Sylow theorems"
+
+mathlib: [Subgroup.card_subgroup_dvd_card, Subgroup.card_mul_index, Subgroup.groupEquivQuotientProdSubgroup, QuotientGroup.eq, Equiv.sigmaFiberEquiv, Nat.card_sigma]
+
+sources:
+  - url: https://proofwiki.org/wiki/Lagrange%27s_Theorem_(Group_Theory)
+    supports: statement (for a finite group G and a subgroup H, the order of H divides the order of G) and the proof that the left cosets partition G and each has as many elements as H, so |G| = [G:H] · |H|
+  - url: https://en.wikipedia.org/wiki/Lagrange%27s_theorem_(group_theory)
+    supports: statement, the coset proof (cosets are equivalence classes, x ↦ ax is a bijection from H to aH), the example of the integers modulo 8, the consequence that the order of an element divides |G| (used for Fermat's and Euler's theorems), and the history (Lagrange 1771, Gauss 1801, Cauchy 1844, Jordan 1861)
+
+review:
+  statement: pending
+  explanation: pending

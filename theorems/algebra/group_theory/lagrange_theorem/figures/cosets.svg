@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="Helvetica, Arial, sans-serif">
+  <title>The cosets of H = {0, 4, 8} split the 12-hour clock into four equal pieces</title>
+  <desc>The group of the twelve hours 0 to 11 under addition is drawn as a large box. Inside it are four smaller boxes, the cosets of the subgroup H = {0, 4, 8}: H itself, shaded blue, and 1 + H = {1, 5, 9}, 2 + H = {2, 6, 10} and 3 + H = {3, 7, 11}, shaded orange. Every hour lies in exactly one box and every box has 3 elements, so 12 = 4 times 3.</desc>
+  <rect width="680" height="330" fill="#ffffff"/>
+  <text x="340.0" y="30" text-anchor="middle" font-size="15" font-weight="bold" fill="#000">G = the 12 hours {0, 1, …, 11} under addition, H = {0, 4, 8}</text>
+  <rect x="30" y="50" width="620" height="210" rx="10" fill="none" stroke="#000" stroke-width="1.5"/>
+  <text x="44" y="72" font-size="14" font-style="italic" fill="#000">G</text>
+  <rect x="50.0" y="85" width="130" height="160" rx="8" fill="#7fb3e0" stroke="#000" stroke-width="1.2"/>
+  <text x="115.0" y="109" text-anchor="middle" font-size="14" font-weight="bold" fill="#000">H = 0 + H</text>
+  <circle cx="115.0" cy="145" r="14" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="115.0" y="150" text-anchor="middle" font-size="14" fill="#000">0</text>
+  <circle cx="115.0" cy="181" r="14" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="115.0" y="186" text-anchor="middle" font-size="14" fill="#000">4</text>
+  <circle cx="115.0" cy="217" r="14" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="115.0" y="222" text-anchor="middle" font-size="14" fill="#000">8</text>
+  <rect x="200.0" y="85" width="130" height="160" rx="8" fill="#f2b880" stroke="#000" stroke-width="1.2"/>
+  <text x="265.0" y="109" text-anchor="middle" font-size="14" font-weight="bold" fill="#000">1 + H</text>
+  <circle cx="265.0" cy="145" r="14" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="265.0" y="150" text-anchor="middle" font-size="14" fill="#000">1</text>
+  <circle cx="265.0" cy="181" r="14" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="265.0" y="186" text-anchor="middle" font-size="14" fill="#000">5</text>
+  <circle cx="265.0" cy="217" r="14" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="265.0" y="222" text-anchor="middle" font-size="14" fill="#000">9</text>
+  <rect x="350.0" y="85" width="130" height="160" rx="8" fill="#f2b880" stroke="#000" stroke-width="1.2"/>
+  <text x="415.0" y="109" text-anchor="middle" font-size="14" font-weight="bold" fill="#000">2 + H</text>
+  <circle cx="415.0" cy="145" r="14" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="415.0" y="150" text-anchor="middle" font-size="14" fill="#000">2</text>
+  <circle cx="415.0" cy="181" r="14" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="415.0" y="186" text-anchor="middle" font-size="14" fill="#000">6</text>
+  <circle cx="415.0" cy="217" r="14" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="415.0" y="222" text-anchor="middle" font-size="14" fill="#000">10</text>
+  <rect x="500.0" y="85" width="130" height="160" rx="8" fill="#f2b880" stroke="#000" stroke-width="1.2"/>
+  <text x="565.0" y="109" text-anchor="middle" font-size="14" font-weight="bold" fill="#000">3 + H</text>
+  <circle cx="565.0" cy="145" r="14" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="565.0" y="150" text-anchor="middle" font-size="14" fill="#000">3</text>
+  <circle cx="565.0" cy="181" r="14" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="565.0" y="186" text-anchor="middle" font-size="14" fill="#000">7</text>
+  <circle cx="565.0" cy="217" r="14" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="565.0" y="222" text-anchor="middle" font-size="14" fill="#000">11</text>
+  <text x="340.0" y="290" text-anchor="middle" font-size="14" fill="#000">Every hour is in exactly one coset, and every coset has 3 elements (as many as H).</text>
+  <text x="340.0" y="314" text-anchor="middle" font-size="14" font-weight="bold" fill="#000">|G| = (number of cosets) · |H|:   12 = 4 · 3</text>
+</svg>

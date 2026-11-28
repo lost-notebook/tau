@@ -291,6 +291,19 @@
       ]
     },
     {
+      "id": "lagrange_theorem",
+      "title": "Lagrange's theorem",
+      "level": 5,
+      "categories": [
+        "group_theory"
+      ],
+      "path": "theorems/algebra/group_theory/lagrange_theorem",
+      "status": "proven",
+      "proofs": [
+        "cosets"
+      ]
+    },
+    {
       "id": "law_of_cosines",
       "title": "Law of cosines",
       "level": 3,
@@ -594,6 +607,11 @@
       "source": "infinitely_many_primes",
       "target": "exists_prime_factor",
       "type": "uses"
+    },
+    {
+      "source": "lagrange_theorem",
+      "target": "fermat_little_theorem",
+      "type": "related"
     },
     {
       "source": "law_of_cosines",

@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Lagrange's theorem (Level 5)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/algebra/group_theory/lagrange_theorem/` (the first theorem in `group_theory`); generated pages (including the new `categories/group_theory.md` and `levels/level-5.md`); `theorems/number_theory/elementary_number_theory/fermat_little_theorem/README.md` (generated connections only); `ROADMAP.md`; `README.md`
+- **What:** Added `lagrange_theorem`: for every finite group G and subgroup H, `Nat.card H ∣ Nat.card G`. The explanatory Lean proof builds the counting argument itself: G splits into the left cosets of H (`Equiv.sigmaFiberEquiv` over the quotient `G ⧸ H`), each coset is in bijection with H through h ↦ g·h, so |G| = (number of cosets)·|H|. It does not quote Mathlib's `Subgroup.card_subgroup_dvd_card`. Includes a diagram of the cosets of {0, 4, 8} in the 12-hour clock.
+- **Why:** First Level 5 theorem of the roadmap (group 1: algebra and number theory). Built on the `level-5` branch.
+- **Impact:** No id change. Confirms the planned connection `related: [fermat_little_theorem]`. Statement choice: `Nat.card` with a `[Finite G]` hypothesis; without it the statement would be vacuous for infinite groups (`Nat.card` is 0 there). Groups are taken in `Type` (the lowest universe), like the other Tau statements. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Bring the plan and backlog up to date
 
 - **Type:** docs
