@@ -1,0 +1,43 @@
+id: goldbach_conjecture
+title: Goldbach's conjecture
+aliases: ["Goldbach conjecture", "strong Goldbach conjecture", "binary Goldbach conjecture", "even Goldbach conjecture", "every even number is a sum of two primes", "Landau's first problem"]
+status: statement_only
+status_note: >-
+  Open problem since 1742. It has been checked by computer for every even
+  number up to 4 × 10¹⁸, but no proof is known.
+
+statement:
+  informal: >-
+    Every even whole number greater than 2 is the sum of two prime numbers.
+  lean_reading: >-
+    For every natural number n, if 2 is less than n and n is even, then there
+    exist natural numbers p and q such that p is prime, q is prime and
+    p + q = n. The two primes may be equal.
+
+categories: [elementary_number_theory]
+level: 7
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "The weak (ternary) Goldbach conjecture: every odd number greater than 5 is the sum of three primes (Helfgott, 2013)"
+  - "Chen's theorem: every sufficiently large even number is the sum of a prime and a number that is a prime or a product of two primes"
+  - "Vinogradov's theorem: every sufficiently large odd number is the sum of three primes"
+
+mathlib: [Nat.Prime, Even]
+
+sources:
+  - url: https://proofwiki.org/wiki/Goldbach_Conjecture
+    supports: statement (every even integer greater than 2 is the sum of two primes), its origin in Goldbach's 1742 letter to Euler and Euler's reformulation, that it has been checked by computer up to at least 10¹⁸, Vinogradov's theorem (1937) and Chen's theorem (1973)
+  - url: https://en.wikipedia.org/wiki/Goldbach%27s_conjecture
+    supports: statement, the letters of June 1742 between Goldbach and Euler, the computer verification up to 4 × 10¹⁸ (Oliveira e Silva), the partial results (almost all even numbers, 1937–1938; Chen, 1973; Montgomery and Vaughan, 1975; at most 4 primes from Helfgott's work on the weak conjecture), the weak conjecture and its status, and Goldbach's comet with its dependence on the remainder mod 3
+
+review:
+  statement: pending
+  explanation: pending

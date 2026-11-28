@@ -573,6 +573,17 @@
       ]
     },
     {
+      "id": "goldbach_conjecture",
+      "title": "Goldbach's conjecture",
+      "level": 7,
+      "categories": [
+        "elementary_number_theory"
+      ],
+      "path": "theorems/number_theory/elementary_number_theory/goldbach_conjecture",
+      "status": "statement_only",
+      "proofs": []
+    },
+    {
       "id": "hahn_banach_theorem",
       "title": "Hahn–Banach theorem",
       "level": 6,

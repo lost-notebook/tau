@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Goldbach's conjecture as a statement (Level 7)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/elementary_number_theory/goldbach_conjecture/` (no `proofs/`) with a figure; generated pages; `ROADMAP.md` (its 7B row); `README.md` (status: 2 of 5 Level 7B problems added); `BACKLOG.md` (added so far)
+- **What:** Added `goldbach_conjecture` with `status: statement_only`: for every natural number n with 2 < n and n even, there are primes p and q (possibly equal) with p + q = n. The README gives a table of decompositions, a bar chart of the number of ways for every even n up to 100, why "greater than 2" and "even" are needed, and what is known (computer check up to 4 × 10¹⁸; almost all even numbers; Chen's theorem; Montgomery–Vaughan; the weak conjecture), kept apart from what is proved. It says plainly that there is no proof here.
+- **Why:** Second Level 7B entry, approved by the owner. The conjecture has been open since 1742.
+- **Impact:** No id change. No relations (none planned in the roadmap). Nothing `uses` this entry, and validation forbids it. No Lean proof was added. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Fermat's Last Theorem as a statement (Level 7)
 
 - **Type:** theorem

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 400" width="650" height="400" font-family="Helvetica, Arial, sans-serif">
+  <title>Number of ways to write each even number from 4 to 100 as a sum of two primes</title>
+  <desc>A bar chart. For each even number n from 4 to 100, the height of the bar is the number of ways to write n = p + q with primes p ≤ q. Every bar has height at least 1: for example 4 = 2 + 2, 6 = 3 + 3, 8 = 3 + 5 and 12 = 5 + 7 have exactly one way each, while 60 = 7 + 53 = 13 + 47 = 17 + 43 = 19 + 41 = 23 + 37 = 29 + 31 has six, and 90 has nine. The counts tend to grow as n grows, with jumps up at multiples of 3 such as 30, 60 and 90.</desc>
+  <rect width="650" height="400" fill="#ffffff"/>
+  <text x="325.0" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#000">Ways to write n = p + q with primes p ≤ q</text>
+  <text x="325.0" y="46" text-anchor="middle" font-size="12" fill="#000">every even n from 4 to 100 has at least one way</text>
+  <line x1="60" y1="340.0" x2="630" y2="340.0" stroke="#ddd" stroke-width="1"/>
+  <text x="52" y="344.0" text-anchor="end" font-size="11" fill="#000">0</text>
+  <line x1="60" y1="312.0" x2="630" y2="312.0" stroke="#ddd" stroke-width="1"/>
+  <text x="52" y="316.0" text-anchor="end" font-size="11" fill="#000">1</text>
+  <line x1="60" y1="284.0" x2="630" y2="284.0" stroke="#ddd" stroke-width="1"/>
+  <text x="52" y="288.0" text-anchor="end" font-size="11" fill="#000">2</text>
+  <line x1="60" y1="256.0" x2="630" y2="256.0" stroke="#ddd" stroke-width="1"/>
+  <text x="52" y="260.0" text-anchor="end" font-size="11" fill="#000">3</text>
+  <line x1="60" y1="228.0" x2="630" y2="228.0" stroke="#ddd" stroke-width="1"/>
+  <text x="52" y="232.0" text-anchor="end" font-size="11" fill="#000">4</text>
+  <line x1="60" y1="200.0" x2="630" y2="200.0" stroke="#ddd" stroke-width="1"/>
+  <text x="52" y="204.0" text-anchor="end" font-size="11" fill="#000">5</text>
+  <line x1="60" y1="172.0" x2="630" y2="172.0" stroke="#ddd" stroke-width="1"/>
+  <text x="52" y="176.0" text-anchor="end" font-size="11" fill="#000">6</text>
+  <line x1="60" y1="144.0" x2="630" y2="144.0" stroke="#ddd" stroke-width="1"/>
+  <text x="52" y="148.0" text-anchor="end" font-size="11" fill="#000">7</text>
+  <line x1="60" y1="116.0" x2="630" y2="116.0" stroke="#ddd" stroke-width="1"/>
+  <text x="52" y="120.0" text-anchor="end" font-size="11" fill="#000">8</text>
+  <line x1="60" y1="88.0" x2="630" y2="88.0" stroke="#ddd" stroke-width="1"/>
+  <text x="52" y="92.0" text-anchor="end" font-size="11" fill="#000">9</text>
+  <line x1="60" y1="60.0" x2="630" y2="60.0" stroke="#ddd" stroke-width="1"/>
+  <text x="52" y="64.0" text-anchor="end" font-size="11" fill="#000">10</text>
+  <rect x="61.5" y="312.0" width="8.6" height="28.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <text x="65.8" y="356" text-anchor="middle" font-size="11" fill="#000">4</text>
+  <rect x="73.1" y="312.0" width="8.6" height="28.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="84.8" y="312.0" width="8.6" height="28.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="96.4" y="284.0" width="8.6" height="56.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <text x="100.7" y="356" text-anchor="middle" font-size="11" fill="#000">10</text>
+  <rect x="108.0" y="312.0" width="8.6" height="28.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="119.7" y="284.0" width="8.6" height="56.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="131.3" y="284.0" width="8.6" height="56.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="142.9" y="284.0" width="8.6" height="56.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="154.6" y="284.0" width="8.6" height="56.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <text x="158.9" y="356" text-anchor="middle" font-size="11" fill="#000">20</text>
+  <rect x="166.2" y="256.0" width="8.6" height="84.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="177.8" y="256.0" width="8.6" height="84.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="189.5" y="256.0" width="8.6" height="84.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="201.1" y="284.0" width="8.6" height="56.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="212.7" y="256.0" width="8.6" height="84.0" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <text x="217.0" y="356" text-anchor="middle" font-size="11" fill="#000">30</text>
+  <rect x="224.4" y="284.0" width="8.6" height="56.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="236.0" y="228.0" width="8.6" height="112.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="247.6" y="228.0" width="8.6" height="112.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="259.3" y="284.0" width="8.6" height="56.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="270.9" y="256.0" width="8.6" height="84.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <text x="275.2" y="356" text-anchor="middle" font-size="11" fill="#000">40</text>
+  <rect x="282.5" y="228.0" width="8.6" height="112.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="294.2" y="256.0" width="8.6" height="84.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="305.8" y="228.0" width="8.6" height="112.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="317.4" y="200.0" width="8.6" height="140.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="329.1" y="228.0" width="8.6" height="112.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <text x="333.4" y="356" text-anchor="middle" font-size="11" fill="#000">50</text>
+  <rect x="340.7" y="256.0" width="8.6" height="84.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="352.3" y="200.0" width="8.6" height="140.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="363.9" y="256.0" width="8.6" height="84.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="375.6" y="228.0" width="8.6" height="112.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="387.2" y="172.0" width="8.6" height="168.0" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <text x="391.5" y="356" text-anchor="middle" font-size="11" fill="#000">60</text>
+  <rect x="398.8" y="256.0" width="8.6" height="84.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="410.5" y="200.0" width="8.6" height="140.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="422.1" y="172.0" width="8.6" height="168.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="433.7" y="284.0" width="8.6" height="56.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="445.4" y="200.0" width="8.6" height="140.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <text x="449.7" y="356" text-anchor="middle" font-size="11" fill="#000">70</text>
+  <rect x="457.0" y="172.0" width="8.6" height="168.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="468.6" y="200.0" width="8.6" height="140.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="480.3" y="200.0" width="8.6" height="140.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="491.9" y="144.0" width="8.6" height="196.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="503.5" y="228.0" width="8.6" height="112.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <text x="507.9" y="356" text-anchor="middle" font-size="11" fill="#000">80</text>
+  <rect x="515.2" y="200.0" width="8.6" height="140.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="526.8" y="116.0" width="8.6" height="224.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="538.4" y="200.0" width="8.6" height="140.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="550.1" y="228.0" width="8.6" height="112.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="561.7" y="88.0" width="8.6" height="252.0" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <text x="566.0" y="356" text-anchor="middle" font-size="11" fill="#000">90</text>
+  <rect x="573.3" y="228.0" width="8.6" height="112.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="585.0" y="200.0" width="8.6" height="140.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="596.6" y="144.0" width="8.6" height="196.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="608.2" y="256.0" width="8.6" height="84.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <rect x="619.9" y="172.0" width="8.6" height="168.0" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <text x="624.2" y="356" text-anchor="middle" font-size="11" fill="#000">100</text>
+  <line x1="60" y1="340" x2="630" y2="340" stroke="#000" stroke-width="1"/>
+  <line x1="60" y1="340" x2="60" y2="54" stroke="#000" stroke-width="1"/>
+  <text x="345.0" y="378" text-anchor="middle" font-size="12" fill="#000">even number n</text>
+  <text x="18" y="200.0" text-anchor="middle" font-size="12" fill="#000" transform="rotate(-90 18 200.0)">number of ways</text>
+  <rect x="72" y="62" width="12" height="12" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <text x="90" y="72" font-size="11" fill="#000">n = 30, 60, 90: multiples of 3 tend to have more ways</text>
+</svg>
