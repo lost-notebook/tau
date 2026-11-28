@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Lagrange's four-square theorem (Level 6)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/diophantine_equations/lagrange_four_squares/`; generated pages (including the new `techniques/infinite_descent.md`); `fermat_two_squares/README.md` (generated connections only); `ROADMAP.md`; `README.md`
+- **What:** Added `lagrange_four_squares`: every natural number n is a² + b² + c² + d² with natural a, b, c, d. The explanatory Lean proof is Lagrange's descent: Euler's four-square identity (written so that equal arguments give (Σ, 0, 0, 0)) reduces the theorem to primes by induction over the factorization (`Nat.recOnMul`); for an odd prime p, Mathlib's `Int.exists_sq_add_sq_add_one_eq_mul` gives a first multiple kp (0 < k < p), and for the smallest such multiple mp the even case halves by pairing parities, while the odd case reduces the xᵢ modulo m (`ZMod.valMinAbs`), applies Euler's identity and divides by m² to get rp with 0 < r < m. It does not use Mathlib's `Nat.sum_four_squares` or `Nat.Prime.sum_four_squares`. No diagram; the README has a table of examples and works the descent through for p = 17.
+- **Why:** Next Level 6 theorem of the roadmap (group 1). Built on the `level-5` branch.
+- **Impact:** No id change. Confirms the planned connection `related: [fermat_two_squares]`. The first multiple a² + b² + 1 = kp is taken from Mathlib as a building block (the README explains its pigeonhole proof); everything else is proved in the file. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Fermat's theorem on sums of two squares (Level 6)
 
 - **Type:** theorem

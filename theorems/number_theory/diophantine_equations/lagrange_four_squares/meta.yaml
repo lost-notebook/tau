@@ -1,0 +1,51 @@
+id: lagrange_four_squares
+title: Lagrange's four-square theorem
+aliases: ["four-square theorem", "Bachet's conjecture", "every natural number is a sum of four squares", "Lagrange's theorem on sums of four squares"]
+status: proven
+
+statement:
+  informal: >-
+    Every natural number n can be written as a sum of four squares of whole
+    numbers, n = a² + b² + c² + d².
+  lean_reading: >-
+    For every natural number n there are natural numbers a, b, c and d with
+    a² + b² + c² + d² = n.
+
+categories: [diophantine_equations]
+level: 6
+
+primary_proof: lagrange_descent
+proofs:
+  - id: lagrange_descent
+    title: Lagrange's descent proof
+    style: explanatory
+    techniques: [infinite_descent, extremal_principle]
+    difficulty: 4
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [fermat_two_squares]
+
+wanted:
+  - "Euler's four-square identity: a product of two sums of four squares is a sum of four squares"
+  - "Legendre's three-square theorem: n is a sum of three squares exactly when n is not of the form 4ᵏ(8m + 7)"
+  - "Jacobi's four-square theorem: the number of ways to write n as a sum of four squares of integers"
+  - "Waring's problem: for every k, every natural number is a sum of a bounded number of k-th powers"
+
+mathlib: [Nat.sum_four_squares, Nat.Prime.sum_four_squares, euler_four_squares, Int.exists_sq_add_sq_add_one_eq_mul, ZMod.valMinAbs, ZMod.natAbs_valMinAbs_le, ZMod.coe_valMinAbs, Nat.find, Nat.recOnMul]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Lagrange%27s_four-square_theorem
+    supports: statement (every nonnegative integer is a sum of four integer squares), the examples 3 = 1² + 1² + 1² + 0² and 31 = 5² + 2² + 1² + 1², the proof (reduction to primes by Euler's four-square identity; a² + b² + 1 = np by the pigeonhole principle; the smallest m with mp a sum of four squares; yᵢ ≡ xᵢ (mod m) with −m/2 < yᵢ ≤ m/2; the products zᵢ, all divisible by m, giving rp with r < m), and the history (Diophantus, Bachet 1621, Lagrange 1770, Legendre's three-square theorem, Jacobi's four-square theorem)
+  - url: https://proofwiki.org/wiki/Lagrange%27s_Four_Square_Theorem
+    supports: statement (every positive integer is a sum of four squares) and a proof by the least m with mp a sum of four squares, including the case of even m, where the four numbers are paired by parity and mp/2 becomes a sum of four squares
+  - url: https://en.wikipedia.org/wiki/Euler%27s_four-square_identity
+    supports: Euler's four-square identity (the product of two sums of four squares is a sum of four squares, with explicit formulas)
+
+review:
+  statement: pending
+  explanation: pending

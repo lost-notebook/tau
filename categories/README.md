@@ -13,7 +13,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 ## Number theory
 
 - [Elementary number theory](elementary_number_theory.md) (17)
-- [Diophantine equations](diophantine_equations.md) (1)
+- [Diophantine equations](diophantine_equations.md) (2)
 - Analytic number theory (0)
 - Algebraic number theory (0)
 

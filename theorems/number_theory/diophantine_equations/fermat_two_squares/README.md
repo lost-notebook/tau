@@ -60,7 +60,7 @@ The squares are of natural numbers, which loses nothing, since $(-a)^2 = a^2$; $
 ## Connections
 
 - **Builds on:** [The pigeonhole principle](../../../combinatorics/enumerative_combinatorics/pigeonhole_principle/README.md) · [Wilson's theorem](../../elementary_number_theory/wilson_theorem/README.md)
-- **Related:** [There are infinitely many primes of the form 4k + 3](../../elementary_number_theory/infinitely_many_primes_3_mod_4/README.md)
+- **Related:** [There are infinitely many primes of the form 4k + 3](../../elementary_number_theory/infinitely_many_primes_3_mod_4/README.md) · [Lagrange's four-square theorem](../lagrange_four_squares/README.md)
 - **Wanted (not in the library yet):** Sum of two squares theorem: n is a sum of two squares exactly when every prime factor of n of the form 4k + 3 appears to an even power
 - **Wanted (not in the library yet):** The representation p = a² + b² of a prime p ≡ 1 (mod 4) is unique up to order and signs
 - **Wanted (not in the library yet):** Brahmagupta–Fibonacci identity: (a² + b²)(c² + d²) = (ac − bd)² + (ad + bc)²

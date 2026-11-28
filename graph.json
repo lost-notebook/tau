@@ -549,6 +549,19 @@
       ]
     },
     {
+      "id": "lagrange_four_squares",
+      "title": "Lagrange's four-square theorem",
+      "level": 6,
+      "categories": [
+        "diophantine_equations"
+      ],
+      "path": "theorems/number_theory/diophantine_equations/lagrange_four_squares",
+      "status": "proven",
+      "proofs": [
+        "lagrange_descent"
+      ]
+    },
+    {
       "id": "lagrange_theorem",
       "title": "Lagrange's theorem",
       "level": 5,
@@ -1032,6 +1045,11 @@
     {
       "source": "infinitely_many_primes_3_mod_4",
       "target": "infinitely_many_primes",
+      "type": "related"
+    },
+    {
+      "source": "lagrange_four_squares",
+      "target": "fermat_two_squares",
       "type": "related"
     },
     {
