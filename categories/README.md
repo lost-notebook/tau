@@ -19,7 +19,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 
 ## Algebra
 
-- [Elementary algebra](elementary_algebra.md) (6)
+- [Elementary algebra](elementary_algebra.md) (7)
 - [Polynomials](polynomials.md) (1)
 - Linear algebra (0)
 - Group theory (0)
@@ -55,7 +55,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 
 ## Combinatorics
 
-- [Counting](enumerative_combinatorics.md) (2)
+- [Counting](enumerative_combinatorics.md) (3)
 - Graph theory (0)
 - Combinatorial structures (0)
 

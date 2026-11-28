@@ -66,7 +66,7 @@ Series, counting, trigonometry.
 | Theorem | Planned id | Areas | Connects to | Status |
 |---|---|---|---|---|
 | Sum of a geometric series | `geometric_series_sum` | `sequences_and_series` | related `sum_first_n_naturals` | [done](theorems/analysis/sequences_and_series/geometric_series_sum/) |
-| The binomial theorem | `binomial_theorem` | `enumerative_combinatorics`, `elementary_algebra` | generalizes `square_of_sum`; uses `pascal_rule` | planned |
+| The binomial theorem | `binomial_theorem` | `enumerative_combinatorics`, `elementary_algebra` | uses `pascal_rule`; generalizes `square_of_sum` | [done](theorems/combinatorics/enumerative_combinatorics/binomial_theorem/) |
 | Pascal's rule: C(n, k) = C(n−1, k−1) + C(n−1, k) | `pascal_rule` | `enumerative_combinatorics` | related `card_powerset` | [done](theorems/combinatorics/enumerative_combinatorics/pascal_rule/) |
 | The pigeonhole principle | `pigeonhole_principle` | `enumerative_combinatorics` | | planned |
 | sin²x + cos²x = 1 | `pythagorean_identity` | `trigonometry` | related `pythagorean_theorem` | planned |

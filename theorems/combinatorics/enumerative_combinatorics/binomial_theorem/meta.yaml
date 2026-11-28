@@ -1,0 +1,53 @@
+id: binomial_theorem
+title: The binomial theorem
+aliases: ["binomial expansion", "binomial formula", "Newton's binomial", "expansion of (x + y)^n", "(x + y)^n = sum of C(n, k) x^k y^(n-k)"]
+status: proven
+
+statement:
+  informal: >-
+    For all real numbers x and y and every natural number n,
+    (x + y)ⁿ = Σ_{k=0}^{n} C(n, k) xᵏ y^(n−k), where C(n, k) is the number of
+    k-element subsets of a set with n elements.
+  lean_reading: >-
+    For all real numbers x and y and every natural number n: (x + y)^n equals
+    the sum, over k = 0, 1, ..., n (the numbers in range (n + 1)), of
+    C(n, k) · x^k · y^(n − k), where C(n, k) is Nat.choose n k turned into a
+    real number. The subtraction n − k is between natural numbers, and k ≤ n
+    for every k in the sum, so it is ordinary subtraction.
+
+categories: [enumerative_combinatorics, elementary_algebra]
+level: 3
+
+primary_proof: induction
+proofs:
+  - id: induction
+    title: Proof by induction
+    style: explanatory
+    techniques: [induction, algebraic_manipulation]
+    difficulty: 3
+
+relations:
+  uses: [pascal_rule]
+  generalizes: [square_of_sum]
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Sum of binomial coefficients: C(n, 0) + C(n, 1) + ⋯ + C(n, n) = 2ⁿ (put x = y = 1)"
+  - "The binomial theorem in any commutative ring"
+  - "Newton's generalized binomial theorem: (1 + x)^α as an infinite series for |x| < 1"
+  - "The multinomial theorem"
+
+mathlib: [add_pow, Commute.add_pow, Finset.card_powersetCard, Finset.sum_range_succ']
+
+sources:
+  - url: https://proofwiki.org/wiki/Binomial_Theorem
+    supports: statement for x, y in the standard number systems and every n ≥ 0, (x + y)^n = Σ C(n, k) x^(n−k) y^k, with C(n, k) as "n choose k"
+  - url: https://en.wikipedia.org/wiki/Binomial_theorem
+    supports: statement, the combinatorial meaning of the coefficients (choosing x or y from each factor), the inductive proof, Pascal's triangle, and history
+
+review:
+  statement: pending
+  explanation: pending

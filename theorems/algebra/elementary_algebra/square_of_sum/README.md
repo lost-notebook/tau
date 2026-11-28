@@ -53,6 +53,7 @@ Read in plain English:
 ## Connections
 
 - **Used by:** [The quadratic formula](../quadratic_formula/README.md)
+- **Generalized by:** [The binomial theorem](../../../combinatorics/enumerative_combinatorics/binomial_theorem/README.md)
 - **Related:** [AM–GM inequality for two numbers](../../../analysis/inequalities/am_gm_two/README.md) · [Difference of two squares](../difference_of_squares/README.md) · [Pythagorean theorem](../../../geometry/euclidean_geometry/pythagorean_theorem/README.md)
 - **Wanted (not in the library yet):** Square of a difference: (a − b)² = a² − 2ab + b²
 - **Wanted (not in the library yet):** The binomial theorem: (a + b)ⁿ expanded with binomial coefficients (generalizes this theorem)

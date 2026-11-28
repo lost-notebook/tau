@@ -62,6 +62,7 @@ The textbook form $\binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k}$ for $1 \leq
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
+- **Used by:** [The binomial theorem](../binomial_theorem/README.md)
 - **Related:** [A set with n elements has 2ⁿ subsets](../../../foundations/set_theory/card_powerset/README.md)
 - **Wanted (not in the library yet):** Formula for binomial coefficients: C(n, k) = n! / (k! (n − k)!)
 - **Wanted (not in the library yet):** Symmetry of binomial coefficients: C(n, k) = C(n, n − k)

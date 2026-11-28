@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the binomial theorem (Level 3)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/combinatorics/enumerative_combinatorics/binomial_theorem/`; generated pages (including the connections sections of `pascal_rule` and `square_of_sum`); `ROADMAP.md`; `README.md`
+- **What:** Added `binomial_theorem`: for real x, y and natural n, (x + y)ⁿ = Σ_{k=0}^{n} C(n, k) xᵏ y^(n−k). The `explanatory` proof is by induction on n: split off the k = 0 term, apply Pascal's rule, and recognise x·(x + y)ⁿ and y·(x + y)ⁿ. Pascal's rule comes from the library through a real Lean import of `pascal_rule` (translated from subset counts to `Nat.choose` with `Finset.card_powersetCard`). A diagram shows the eight choices behind (x + y)³; two allowlisted sources.
+- **Why:** Next Level 3 theorem; links counting to algebra and is needed by Fermat's little theorem.
+- **Impact:** No id change. Statement choice: terms are written C(n, k) xᵏ y^(n−k) (ProofWiki writes x^(n−k) yᵏ; the same sum with x and y swapped); n − k is natural-number subtraction but k ≤ n throughout. Connections as planned: `uses` `pascal_rule`, `generalizes` `square_of_sum`. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Pascal's rule (Level 3)
 
 - **Type:** theorem

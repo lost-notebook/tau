@@ -27,6 +27,20 @@
       ]
     },
     {
+      "id": "binomial_theorem",
+      "title": "The binomial theorem",
+      "level": 3,
+      "categories": [
+        "enumerative_combinatorics",
+        "elementary_algebra"
+      ],
+      "path": "theorems/combinatorics/enumerative_combinatorics/binomial_theorem",
+      "status": "proven",
+      "proofs": [
+        "induction"
+      ]
+    },
+    {
       "id": "card_powerset",
       "title": "A set with n elements has 2ⁿ subsets",
       "level": 0,
@@ -323,6 +337,16 @@
       "source": "am_gm_two",
       "target": "square_of_sum",
       "type": "related"
+    },
+    {
+      "source": "binomial_theorem",
+      "target": "pascal_rule",
+      "type": "uses"
+    },
+    {
+      "source": "binomial_theorem",
+      "target": "square_of_sum",
+      "type": "generalizes"
     },
     {
       "source": "contrapositive_equivalence",

@@ -11,6 +11,7 @@ Permutations, combinations, binomial coefficients, generating functions.
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
 | [Pascal's rule](../theorems/combinatorics/enumerative_combinatorics/pascal_rule/README.md) | 3 | Counting | For all natural numbers n and k, C(n + 1, k + 1) = C(n, k) + C(n, k + 1), where C(m, j) is the number of j-element subsets of a set with m elements. In words: the (k+1)-element subsets of a set with n + 1 elements are as many as the k-element subsets plus the (k+1)-element subsets of a set with n elements. |
+| [The binomial theorem](../theorems/combinatorics/enumerative_combinatorics/binomial_theorem/README.md) | 3 | Counting, Elementary algebra | For all real numbers x and y and every natural number n, (x + y)ⁿ = Σ_{k=0}^{n} C(n, k) xᵏ y^(n−k), where C(n, k) is the number of k-element subsets of a set with n elements. |
 
 ## Also related to this area
 
