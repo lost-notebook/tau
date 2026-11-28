@@ -8,6 +8,7 @@ Abstract algebra, real analysis, topology, number theory courses.
 
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
+| [Bolzano–Weierstrass theorem](../theorems/analysis/real_analysis/bolzano_weierstrass/README.md) | 5 | Real analysis and calculus, Sequences and series | Every bounded sequence of real numbers has a convergent subsequence. |
 | [Cantor's theorem](../theorems/foundations/set_theory/cantor_theorem/README.md) | 5 | Set theory | For every set A, there is no function from A onto its power set (the set of all subsets of A): whatever function f from A to subsets of A we take, some subset of A is not equal to f(x) for any x in A. |
 | [Cayley's theorem](../theorems/algebra/group_theory/cayley_theorem/README.md) | 5 | Group theory | Every group G is isomorphic to a group of permutations: to a subgroup of the symmetric group Sym(G) of all bijections from G to itself. |
 | [Chinese remainder theorem](../theorems/number_theory/elementary_number_theory/chinese_remainder_theorem/README.md) | 5 | Elementary number theory, Rings and modules | If m and n are coprime, then for all integers a and b the congruences x ≡ a (mod m) and x ≡ b (mod n) have a common solution x, and the solution is unique modulo mn. |

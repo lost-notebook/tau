@@ -10,8 +10,8 @@ Every proof, by the method it uses.
 - [Induction](induction.md) (7): Prove a base case and that each case implies the next.
 - [Strong induction](strong_induction.md) (4): Use all smaller cases to prove the next one.
 - Infinite descent (0): Show a solution would give a smaller one forever, which is impossible.
-- [Case analysis](case_analysis.md) (5): Split into cases and prove each.
-- [Construction](construction.md) (6): Prove existence by building the object explicitly.
+- [Case analysis](case_analysis.md) (6): Split into cases and prove each.
+- [Construction](construction.md) (7): Prove existence by building the object explicitly.
 - Counterexample (0): Disprove a claim with one specific example.
 - [Algebraic manipulation](algebraic_manipulation.md) (18): The proof is mainly a calculation or rearrangement of expressions.
 - [Double counting](double_counting.md) (3): Count the same set in two ways.

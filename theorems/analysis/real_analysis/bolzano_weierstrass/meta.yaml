@@ -1,0 +1,52 @@
+id: bolzano_weierstrass
+title: Bolzano–Weierstrass theorem
+aliases: ["Bolzano-Weierstrass theorem", "Weierstrass–Bolzano theorem", "every bounded sequence has a convergent subsequence", "sequential compactness theorem"]
+status: proven
+
+statement:
+  informal: >-
+    Every bounded sequence of real numbers has a convergent subsequence.
+  lean_reading: >-
+    For every sequence u of real numbers (a function from the natural numbers
+    to the real numbers): if there is a real number M with |u n| ≤ M for every
+    natural number n, then there is a function φ from the natural numbers to
+    the natural numbers that is strictly increasing (m < n implies
+    φ m < φ n), and a real number L, such that the sequence
+    u(φ 0), u(φ 1), u(φ 2), … tends to L as the index tends to infinity.
+
+categories: [real_analysis, sequences_and_series]
+level: 5
+
+primary_proof: peak_points
+proofs:
+  - id: peak_points
+    title: Peak point proof
+    style: explanatory
+    techniques: [case_analysis, construction]
+    difficulty: 3
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Monotone convergence theorem: a bounded monotone sequence of real numbers converges"
+  - "Every sequence of real numbers has a monotone subsequence (the peak point lemma)"
+  - "Bolzano–Weierstrass theorem in ℝⁿ: every bounded sequence of points has a convergent subsequence"
+  - "Every Cauchy sequence of real numbers converges"
+
+mathlib: [tendsto_subseq_of_bounded, Filter.extraction_of_frequently_atTop, tendsto_atTop_ciSup, tendsto_atTop_ciInf, strictMono_nat_of_lt_succ]
+
+sources:
+  - url: https://proofwiki.org/wiki/Bolzano-Weierstrass_Theorem
+    supports: statement (every bounded sequence of real numbers has a convergent subsequence), the proof by the peak point lemma and the monotone convergence theorem, a second proof by halving intervals, and the names Bolzano and Weierstrass
+  - url: https://en.wikipedia.org/wiki/Bolzano%E2%80%93Weierstrass_theorem
+    supports: statement, the peak index proof (infinitely many peaks give a non-increasing subsequence; after the last peak each term is followed by a bigger one, giving an increasing subsequence), the monotone convergence step, the nested intervals proof, and the history (Bolzano 1817 as a lemma for the intermediate value theorem, Weierstrass about fifty years later)
+
+review:
+  statement: pending
+  explanation: pending

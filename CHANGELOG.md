@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the Bolzano–Weierstrass theorem (Level 5)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/analysis/real_analysis/bolzano_weierstrass/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** Added `bolzano_weierstrass`: every sequence u : ℕ → ℝ with |u n| ≤ M for all n has a strictly increasing φ : ℕ → ℕ and a limit L with u ∘ φ → L. The explanatory Lean proof is the peak point argument: if infinitely many indices are peaks (no later term is bigger), they give a subsequence that never goes up; otherwise, after the last peak, jumping to a later bigger term gives an increasing subsequence; a bounded monotone subsequence converges (Mathlib's `tendsto_atTop_ciInf` / `tendsto_atTop_ciSup`). It does not use Mathlib's `tendsto_subseq_of_bounded`. Includes a plot of the peaks of (−1)ⁿ(1 + 1/(n + 1)).
+- **Why:** Next Level 5 theorem of the roadmap, and the first link of the "Completeness of the reals" chain. Built on the `level-5` branch.
+- **Impact:** No id change; no connections yet (none were planned for this theorem itself; `extreme_value_theorem` is planned to use it). Statement choice: boundedness is written as |u n| ≤ M for one real M. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the intermediate value theorem (Level 5)
 
 - **Type:** theorem

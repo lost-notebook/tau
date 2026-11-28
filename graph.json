@@ -41,6 +41,20 @@
       ]
     },
     {
+      "id": "bolzano_weierstrass",
+      "title": "Bolzano–Weierstrass theorem",
+      "level": 5,
+      "categories": [
+        "real_analysis",
+        "sequences_and_series"
+      ],
+      "path": "theorems/analysis/real_analysis/bolzano_weierstrass",
+      "status": "proven",
+      "proofs": [
+        "peak_points"
+      ]
+    },
+    {
       "id": "cantor_theorem",
       "title": "Cantor's theorem",
       "level": 5,
