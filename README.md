@@ -23,3 +23,4 @@ Contributions are made with an AI coding agent (Claude Code, Codex, …). Clone 
 | [`sources.yaml`](sources.yaml) | Websites agents may use and cite |
 | [`docs/`](docs/) | Categorization, Lean conventions, writing guide, review checklist |
 | [`BACKLOG.md`](BACKLOG.md) | Theorems planned next |
+| [`CHANGELOG.md`](CHANGELOG.md) | Every change, with what and why |

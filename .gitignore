@@ -1,0 +1,13 @@
+# Lean / Lake build output
+.lake/
+build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
