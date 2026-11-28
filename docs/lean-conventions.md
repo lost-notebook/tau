@@ -1,0 +1,106 @@
+# Lean conventions
+
+## Toolchain
+
+- **Lean 4** with **Mathlib**, both pinned in `lean-toolchain` and `lake-manifest.json`.
+- Don't change the pinned versions in a theorem PR. Mathlib upgrades happen in dedicated PRs that fix every proof they break.
+
+> The code examples below show the conventions. They haven't been compiled yet; that happens when the Lake project is set up in Phase 1.
+
+## Files per theorem
+
+```
+theorems/<theorem_id>/
+  Statement.lean            ← the statement, once
+  proofs/<proof_id>/Proof.lean   ← one per proof
+```
+
+Lean module names follow the path, e.g. `theorems.pythagorean_theorem.Statement`. This is why ids are `snake_case`: hyphens aren't valid in Lean module names.
+
+### `Statement.lean`
+
+Defines the statement as a proposition. Every proof proves exactly this, so the statement is reviewed once and all proofs are guaranteed to prove the same thing.
+
+```lean
+import Mathlib
+
+namespace LeanBook.sum_first_n_naturals
+
+/-- For every natural number `n`, `0 + 1 + ⋯ + n = n(n+1)/2`,
+stated without division as `2 · (0 + 1 + ⋯ + n) = n(n+1)`. -/
+abbrev statement : Prop :=
+  ∀ n : ℕ, 2 * (∑ i ∈ Finset.range (n + 1), i) = n * (n + 1)
+
+end LeanBook.sum_first_n_naturals
+```
+
+Rules:
+- Namespace: `LeanBook.<theorem_id>`.
+- Name the proposition `statement`, and define it with `abbrev` so proofs and users can apply it directly.
+- **Use Mathlib's definitions** (`Nat.Prime`, `Real.sqrt`, `EuclideanGeometry.angle`, …). Define your own only when Mathlib has nothing suitable, and put such definitions above `statement` with a docstring.
+- Add a docstring giving the plain-English statement.
+- **Watch for the classic formalization traps:**
+  - Natural-number subtraction truncates (`2 - 5 = 0` in `ℕ`) and division rounds down. Prefer stating results without them, as in the example, or use `ℤ`, `ℚ` or `ℝ`.
+  - Division by zero is `0` in Lean, which can make a statement accidentally true.
+  - Missing hypotheses (`n ≥ 1`, `p` prime, `x > 0`).
+  - The wrong number system (`ℕ` vs `ℤ` vs `ℝ`).
+- When the statement is complete, Lean must be able to check it: `lake build theorems.<theorem_id>.Statement`.
+
+### `Proof.lean`
+
+```lean
+import theorems.sum_first_n_naturals.Statement
+
+namespace LeanBook.sum_first_n_naturals
+
+/-- Proof by induction on `n`. -/
+theorem induction : statement := by
+  intro n
+  induction n with
+  | zero => simp
+  | succ k ih =>
+    rw [Finset.sum_range_succ, mul_add, ih]
+    ring
+
+end LeanBook.sum_first_n_naturals
+```
+
+Rules:
+- Same namespace as the statement.
+- The main theorem is named after the **proof id** and has type exactly `statement`.
+- Helper lemmas are allowed: give them clear names and a docstring each, and prefer `private` unless another theorem may want them.
+- Use comments to mark which README step each part carries out, e.g. `-- Step 2: rearrange the four triangles`.
+- Formatting follows Mathlib style: 2-space indentation, lines of at most 100 characters.
+
+## Using other LeanBook theorems
+
+When a proof needs another theorem from the library:
+
+```lean
+import theorems.area_of_square.proofs.direct.Proof
+```
+
+and use `LeanBook.area_of_square.direct`. Import the proof listed as `primary_proof` in that theorem's `meta.yaml`. Then add the theorem to `relations.uses`; CI checks that imports and `uses` match.
+
+## Forbidden
+
+| Not allowed | Why |
+|---|---|
+| `sorry`, `admit` | Unfinished proof |
+| `axiom` declarations | Can prove anything |
+| `native_decide` | Trusts compiled code instead of the kernel |
+| `set_option maxHeartbeats 0` | Hides runaway proofs. A raised finite limit is allowed with a comment explaining why. |
+| `@[implemented_by]`, `unsafe` | Bypass the kernel |
+
+The axiom check allows only `propext`, `Classical.choice` and `Quot.sound`. These are the standard axioms Mathlib itself uses.
+
+## Proof styles
+
+Each proof in `meta.yaml` has a `style`:
+
+| Style | Meaning | When |
+|---|---|---|
+| `explanatory` | The Lean proof follows the same steps as the README's human proof, using Mathlib only for building blocks | Preferred |
+| `mathlib` | The Lean proof mostly applies Mathlib's existing proof of the same theorem | Allowed as a verified link to Mathlib, but the README must still explain a human proof and say the Lean part reuses Mathlib |
+
+A theorem should eventually have at least one `explanatory` proof.

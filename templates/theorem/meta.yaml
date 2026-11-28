@@ -1,0 +1,45 @@
+# Theorem metadata. Rules: docs/categorization.md. Allowed values: taxonomy.yaml.
+# Replace every <...> placeholder. Comments may stay.
+
+id: <theorem_id>                    # snake_case, permanent, same as the folder name
+title: <Theorem name>
+aliases: []                         # other common names, used for duplicate search
+status: proven                      # proven | statement_only
+
+statement:
+  informal: >-
+    <The statement in one plain-English sentence, with every condition.>
+  lean_reading: >-
+    <Back-translation: what Statement.lean literally says, written WITHOUT
+    looking at the sources. Every variable with its type, every hypothesis.>
+
+categories: [<primary_area>]        # 1-3 area ids; first = primary
+level: <0-7>
+
+primary_proof: <proof_id>           # the proof other theorems import
+proofs:
+  - id: <proof_id>
+    title: <Method name> proof
+    style: explanatory              # explanatory | mathlib
+    techniques: [<technique>]       # 1-3, main first
+    difficulty: <1-5>               # optional: how hard this proof is to find/follow
+
+relations:                          # ids of EXISTING theorems only
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted: []                          # related results not in the library yet (free text)
+
+mathlib: []                         # Mathlib declarations: the same theorem, or key building blocks
+
+sources:                            # allowlisted URLs only (sources.yaml)
+  - url: <https://...>
+    supports: <what this source was used for, e.g. "statement", "proof idea">
+
+review:                             # maintainers only; leave as pending
+  statement: pending
+  explanation: pending
