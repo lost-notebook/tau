@@ -239,6 +239,19 @@
       ]
     },
     {
+      "id": "handshake_lemma",
+      "title": "Handshake lemma",
+      "level": 4,
+      "categories": [
+        "graph_theory"
+      ],
+      "path": "theorems/combinatorics/graph_theory/handshake_lemma",
+      "status": "proven",
+      "proofs": [
+        "double_counting"
+      ]
+    },
+    {
       "id": "harmonic_series_diverges",
       "title": "The harmonic series diverges",
       "level": 4,

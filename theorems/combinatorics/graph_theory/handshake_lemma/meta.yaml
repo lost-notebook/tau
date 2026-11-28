@@ -1,0 +1,50 @@
+id: handshake_lemma
+title: Handshake lemma
+aliases: ["handshaking lemma", "degree sum formula", "sum of degrees is twice the number of edges", "the sum of all vertex degrees is even"]
+status: proven
+
+statement:
+  informal: >-
+    In every finite simple graph, the degrees of all vertices add up to twice
+    the number of edges; in particular, the sum of the degrees is even.
+  lean_reading: >-
+    For every type V with finitely many elements and every simple graph G on V
+    (with a way to decide whether two vertices are adjacent): the sum over all
+    vertices v of the degree of v equals 2 times the number of edges of G, and
+    this sum of degrees is an even number.
+
+categories: [graph_theory]
+level: 4
+
+primary_proof: double_counting
+proofs:
+  - id: double_counting
+    title: Double counting proof
+    style: explanatory
+    techniques: [double_counting]
+    difficulty: 2
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Every finite graph has an even number of vertices of odd degree"
+  - "Euler's theorem: a connected graph has a closed walk using every edge exactly once if and only if every vertex has even degree"
+  - "The degree sum formula for multigraphs with loops"
+
+mathlib: [SimpleGraph.sum_degrees_eq_twice_card_edges, SimpleGraph.dart_card_eq_sum_degrees, SimpleGraph.dart_card_eq_twice_card_edges, Finset.card_eq_sum_card_fiberwise]
+
+sources:
+  - url: https://proofwiki.org/wiki/Handshake_Lemma
+    supports: statement (the degrees add up to twice the number of edges) and the proof that adding up the degrees counts every edge twice, because each edge has two end vertices
+  - url: https://en.wikipedia.org/wiki/Handshaking_lemma
+    supports: statement as the degree sum formula, the consequence that the number of odd-degree vertices is even, the handshake interpretation, and Euler's first proof in the Königsberg bridges work
+
+review:
+  statement: pending
+  explanation: pending

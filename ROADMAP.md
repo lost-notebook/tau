@@ -86,7 +86,7 @@ Calculus, discrete mathematics.
 | Fundamental theorem of calculus | `fundamental_theorem_of_calculus` | `real_analysis` | uses `mean_value_theorem` | [done](theorems/analysis/real_analysis/fundamental_theorem_of_calculus/) |
 | The harmonic series 1 + ½ + ⅓ + … diverges | `harmonic_series_diverges` | `sequences_and_series` | | [done](theorems/analysis/sequences_and_series/harmonic_series_diverges/) |
 | e is irrational | `e_irrational` | `elementary_number_theory`, `real_analysis` | related `sqrt_two_irrational` | [done](theorems/number_theory/elementary_number_theory/e_irrational/) |
-| Handshake lemma: the sum of all vertex degrees in a graph is even | `handshake_lemma` | `graph_theory` | | planned |
+| Handshake lemma: the sum of all vertex degrees in a graph is even | `handshake_lemma` | `graph_theory` | | [done](theorems/combinatorics/graph_theory/handshake_lemma/) |
 | The real numbers are uncountable (Cantor's diagonal argument) | `reals_uncountable` | `set_theory` | | planned |
 
 The "Connects to" column shows the planned links. They will be confirmed when each theorem is written, because the actual proof decides what it uses.

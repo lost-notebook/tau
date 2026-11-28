@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the handshake lemma (Level 4)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/combinatorics/graph_theory/handshake_lemma/` (the first theorem in the `combinatorics` domain); generated pages; `ROADMAP.md`; `README.md`
+- **What:** Added `handshake_lemma`: for every finite simple graph G (`SimpleGraph V`, `Fintype V`, decidable adjacency), the sum of the degrees equals 2 × the number of edges, and that sum is even. The explanatory Lean proof is a hand-written double count of the ordered pairs (v, w) of adjacent vertices: grouped by v they give the degrees, grouped by the edge {v, w} they give exactly two pairs per edge. Includes a diagram of a five-vertex graph with its degrees.
+- **Why:** Next Level 4 theorem of the roadmap. Built on the separate `level-4` branch while Level 3 is written elsewhere.
+- **Impact:** No id change. Statement choice: both "sum of degrees = 2·|E|" and "the sum is even" are stated (the roadmap's title names the second); only simple graphs are covered, not multigraphs or graphs with loops (listed under `wanted`). Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add e is irrational (Level 4)
 
 - **Type:** theorem
