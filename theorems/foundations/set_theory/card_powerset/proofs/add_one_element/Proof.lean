@@ -4,7 +4,7 @@ public import theorems.foundations.set_theory.card_powerset.Statement
 
 public section
 
-namespace LeanBook.card_powerset
+namespace Tau.card_powerset
 
 /-- Proof by induction on the set: adding one new element doubles the
 number of subsets. -/
@@ -40,4 +40,4 @@ theorem add_one_element : statement := by
       Finset.card_insert_of_notMem ha, pow_succ]
     ring
 
-end LeanBook.card_powerset
+end Tau.card_powerset

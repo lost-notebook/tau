@@ -4,7 +4,7 @@ public import theorems.foundations.logic.de_morgan_laws.Statement
 
 public section
 
-namespace LeanBook.de_morgan_laws
+namespace Tau.de_morgan_laws
 
 /-- Proof of both laws by checking what follows from each assumption,
 splitting into the cases "p is true" and "p is false" where needed. -/
@@ -37,4 +37,4 @@ theorem case_analysis : statement := by
       · exact hnp hp
       · exact hnq hq
 
-end LeanBook.de_morgan_laws
+end Tau.de_morgan_laws

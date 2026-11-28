@@ -4,7 +4,7 @@
 Usage: python3 scripts/check_axioms.py   (after `lake build`)
 
 For each theorems/**/proofs/<proof_id>/Proof.lean, runs `#print axioms` on
-LeanBook.<theorem_id>.<proof_id> and fails if it depends on anything other
+Tau.<theorem_id>.<proof_id> and fails if it depends on anything other
 than propext, Classical.choice and Quot.sound (e.g. sorryAx, or
 Lean.ofReduceBool from native_decide).
 """
@@ -27,7 +27,7 @@ def main() -> int:
         for pf in t.proof_files():
             pid = pf.parent.name
             module = ".".join(pf.with_suffix("").relative_to(ROOT).parts)
-            targets.append((module, f"LeanBook.{t.id}.{pid}"))
+            targets.append((module, f"Tau.{t.id}.{pid}"))
     if not targets:
         print("OK: no proofs to check.")
         return 0

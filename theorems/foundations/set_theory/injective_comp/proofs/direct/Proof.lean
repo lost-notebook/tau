@@ -4,7 +4,7 @@ public import theorems.foundations.set_theory.injective_comp.Statement
 
 public section
 
-namespace LeanBook.injective_comp
+namespace Tau.injective_comp
 
 /-- Direct proof: two inputs with the same output must be equal. -/
 theorem direct : statement := by
@@ -16,4 +16,4 @@ theorem direct : statement := by
   -- Step 3: f is one-to-one, so x = y.
   exact hf h1
 
-end LeanBook.injective_comp
+end Tau.injective_comp

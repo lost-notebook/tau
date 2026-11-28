@@ -1,5 +1,5 @@
-name = "leanbook"
-defaultTargets = ["LeanBook"]
+name = "tau"
+defaultTargets = ["Tau"]
 
 [leanOptions]
 autoImplicit = false
@@ -11,7 +11,7 @@ rev = "v4.36.0"
 
 # Every Lean file under theorems/ is part of the library.
 [[lean_lib]]
-name = "LeanBook"
+name = "Tau"
 srcDir = "."
 roots = ["theorems"]
 globs = ["theorems.+"]

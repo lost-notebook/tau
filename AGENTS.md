@@ -1,6 +1,6 @@
 # AGENTS.md: Instructions for AI agents
 
-You are working in **LeanBook**, a library of theorems. Each theorem has a human explanation and a Lean 4 proof verified by the compiler. Read this file fully before making any change.
+You are working in **Tau**, a library of theorems. Each theorem has a human explanation and a Lean 4 proof verified by the compiler. Read this file fully before making any change.
 
 > **Setup:** install Lean with [elan](https://github.com/leanprover/elan), then run `lake exe cache get` once in the repo to download Mathlib's prebuilt files (several GB). The scripts need Python 3 with `pyyaml`.
 
@@ -70,7 +70,7 @@ Read these before adding or editing a theorem:
 ### Step 6: Categorize and connect it
 - Fill in `meta.yaml` following `docs/categorization.md`: categories, techniques, level, relations, Mathlib references, sources.
 - Every theorem id you put in `relations` must already exist in `theorems/`. Relations to theorems that don't exist yet go under `wanted:`.
-- If your Lean proof imports another LeanBook theorem, that theorem **must** be listed under `relations.uses`, and vice versa.
+- If your Lean proof imports another Tau theorem, that theorem **must** be listed under `relations.uses`, and vice versa.
 
 ### Step 7: Validate and generate
 ```

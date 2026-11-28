@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check every theorem in theorems/ against the LeanBook conventions.
+"""Check every theorem in theorems/ against the Tau conventions.
 
 Usage: python3 scripts/validate.py
 Exits with status 1 and lists every problem found, or prints "OK".
@@ -153,15 +153,15 @@ def check_theorem(t: Theorem, tax: Taxonomy, ids: set[str], prefixes: list[str],
         for pattern, label in FORBIDDEN_LEAN:
             if pattern.search(code):
                 err(f"`{lf.relative_to(t.path).as_posix()}` contains {label}")
-        if f"namespace LeanBook.{tid}" not in code:
-            err(f"`{lf.relative_to(t.path).as_posix()}` must use `namespace LeanBook.{tid}`")
+        if f"namespace Tau.{tid}" not in code:
+            err(f"`{lf.relative_to(t.path).as_posix()}` must use `namespace Tau.{tid}`")
     for pf in t.proof_files():
         pid = pf.parent.name
         code = strip_lean_comments(pf.read_text(encoding="utf-8"))
         if not re.search(rf"theorem\s+(«{pid}»|{pid})\s*:\s*statement\b", code):
             err(f"`proofs/{pid}/Proof.lean` must contain `theorem {pid} : statement`")
 
-    # `uses` must match imports of other LeanBook theorems.
+    # `uses` must match imports of other Tau theorems.
     imported = set()
     for pf in t.proof_files():
         for mod in lean_imports(pf):

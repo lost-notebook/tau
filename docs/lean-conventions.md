@@ -27,19 +27,19 @@ public import Mathlib
 
 @[expose] public section
 
-namespace LeanBook.sum_first_n_naturals
+namespace Tau.sum_first_n_naturals
 
 /-- For every natural number `n`, `0 + 1 + ⋯ + n = n(n+1)/2`,
 stated without division as `2 · (0 + 1 + ⋯ + n) = n(n+1)`. -/
 abbrev statement : Prop :=
   ∀ n : ℕ, 2 * (∑ i ∈ Finset.range (n + 1), i) = n * (n + 1)
 
-end LeanBook.sum_first_n_naturals
+end Tau.sum_first_n_naturals
 ```
 
 Rules:
 - **Header:** the first lines are always `module`, `public import Mathlib` and `@[expose] public section`, exactly as above. They use Lean's module system, which Mathlib is built for; `@[expose]` lets proofs see what `statement` means.
-- Namespace: `LeanBook.<theorem_id>`.
+- Namespace: `Tau.<theorem_id>`.
 - Name the proposition `statement`, and define it with `abbrev` so proofs and users can apply it directly.
 - **Use Mathlib's definitions** (`Nat.Prime`, `Real.sqrt`, `EuclideanGeometry.angle`, …). Define your own only when Mathlib has nothing suitable, and put such definitions above `statement` with a docstring.
 - Add a docstring giving the plain-English statement.
@@ -59,7 +59,7 @@ public import theorems.analysis.sequences_and_series.sum_first_n_naturals.Statem
 
 public section
 
-namespace LeanBook.sum_first_n_naturals
+namespace Tau.sum_first_n_naturals
 
 /-- Proof by induction on `n`. -/
 theorem induction : statement := by
@@ -70,18 +70,18 @@ theorem induction : statement := by
     rw [Finset.sum_range_succ, mul_add, ih]
     ring
 
-end LeanBook.sum_first_n_naturals
+end Tau.sum_first_n_naturals
 ```
 
 Rules:
-- **Header:** `module`, then `public import` of the theorem's `Statement` (and any other LeanBook theorems used), then `public section`.
+- **Header:** `module`, then `public import` of the theorem's `Statement` (and any other Tau theorems used), then `public section`.
 - Same namespace as the statement.
 - The main theorem is named after the **proof id** and has type exactly `statement`.
 - Helper lemmas are allowed: give them clear names and a docstring each, and prefer `private` unless another theorem may want them.
 - Use comments to mark which README step each part carries out, e.g. `-- Step 2: rearrange the four triangles`.
 - Formatting follows Mathlib style: 2-space indentation, lines of at most 100 characters.
 
-## Using other LeanBook theorems
+## Using other Tau theorems
 
 When a proof needs another theorem from the library:
 
@@ -89,7 +89,7 @@ When a proof needs another theorem from the library:
 public import theorems.geometry.euclidean_geometry.area_of_square.proofs.direct.Proof
 ```
 
-and use `LeanBook.area_of_square.direct`. Import the proof listed as `primary_proof` in that theorem's `meta.yaml`. Then add the theorem to `relations.uses`; CI checks that imports and `uses` match.
+and use `Tau.area_of_square.direct`. Import the proof listed as `primary_proof` in that theorem's `meta.yaml`. Then add the theorem to `relations.uses`; CI checks that imports and `uses` match.
 
 ## Forbidden
 

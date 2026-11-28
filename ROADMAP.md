@@ -1,6 +1,6 @@
 # Roadmap
 
-The topics and theorems LeanBook plans to cover, from easy to hard, grouped by [level](docs/categorization.md#4-levels).
+The topics and theorems Tau plans to cover, from easy to hard, grouped by [level](docs/categorization.md#4-levels).
 
 This list will change. New ideas can be added at any time: place each one under the level it belongs to (see the rules below), not at the end of the list. The level describes how much background a reader needs; it does not force an order of work.
 

@@ -1,4 +1,4 @@
-"""Shared loading code for LeanBook scripts.
+"""Shared loading code for Tau scripts.
 
 Reads taxonomy.yaml, sources.yaml and every theorems/**/meta.yaml.
 """

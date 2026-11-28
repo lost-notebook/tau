@@ -1,4 +1,4 @@
-# LeanBook source allowlist, version 1
+# Tau source allowlist, version 1
 #
 # Agents may research and cite ONLY these sites. CI rejects any other URL in
 # `sources` fields. To add a site, open a PR changing this file and explain why

@@ -1,8 +1,8 @@
-# LeanBook: Project Plan
+# Tau: Project Plan
 
 ## Vision
 
-LeanBook is an open library of mathematical theorems. Each theorem comes with:
+Tau is an open library of mathematical theorems. Each theorem comes with:
 
 - a **human-readable explanation** (intuition, step-by-step proof, diagrams),
 - a **machine-verified proof** in [Lean 4](https://lean-lang.org/), checked by the Lean compiler,
@@ -18,7 +18,7 @@ Contributions are made mostly through AI coding agents (Claude Code, Codex, …)
 
 ## What makes it different
 
-Existing Lean datasets (Mathlib, Lean Workbook, miniF2F, PutnamBench, Compfiles, …) are mostly bare Lean code built for AI benchmarks or as reusable libraries. LeanBook adds:
+Existing Lean datasets (Mathlib, Lean Workbook, miniF2F, PutnamBench, Compfiles, …) are mostly bare Lean code built for AI benchmarks or as reusable libraries. Tau adds:
 
 1. Human explanations on top of every verified proof.
 2. Consistent categorization against a fixed taxonomy mapped to MSC 2020.

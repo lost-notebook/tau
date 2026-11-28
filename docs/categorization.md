@@ -74,7 +74,7 @@ Relations connect theorems. Write each relation **once**, on the theorem you are
 
 ### Rules
 1. **Every id in `relations` must already exist** in `theorems/`. Results the library doesn't have yet go under `wanted:` with a short description. This becomes a public to-do list of missing theorems.
-2. **`uses` must match the Lean imports.** If a proof imports another LeanBook theorem, list it under `uses`. If you list something under `uses`, a proof must import it. CI checks this. Building blocks from Mathlib are not `uses`; list them under `mathlib`.
+2. **`uses` must match the Lean imports.** If a proof imports another Tau theorem, list it under `uses`. If you list something under `uses`, a proof must import it. CI checks this. Building blocks from Mathlib are not `uses`; list them under `mathlib`.
 3. Don't record both `generalizes` and `special_case_of` for the same pair. Pick the one that fits the theorem you are editing.
 4. Use `related` sparingly: only when a reader of one would clearly benefit from the other.
 

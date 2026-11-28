@@ -1,4 +1,4 @@
-# LeanBook
+# Tau
 
 An open library of mathematical theorems. Each one is **explained for people** and **proven in Lean**, so every proof is checked by a computer.
 

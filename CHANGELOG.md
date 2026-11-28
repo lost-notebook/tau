@@ -1,6 +1,15 @@
 # Changelog
 
-Every change to LeanBook, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
+Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
+
+## 2026-11-28: Rename the project from LeanBook to Tau
+
+- **Type:** docs
+- **Changed:** every document, `taxonomy.yaml`, `sources.yaml`, `lakefile.toml`, `lake-manifest.json`, `scripts/`, `templates/`, and every Lean file under `theorems/`
+- **What:** The project is now called Tau, matching its repository (`lost-notebook/tau`). The Lean package is `tau`, the library `Tau`, and every theorem's namespace changed from `LeanBook.<theorem_id>` to `Tau.<theorem_id>`. Older changelog entries keep the old name, because past entries are never edited.
+- **Why:** The owner chose Tau as the project's name; "LeanBook" was a working title.
+- **Impact:** Lean code referring to a theorem now uses `Tau.<theorem_id>.<proof_id>`. All four Level 0 theorems were rebuilt and pass every check.
+- **By:** Owner, via Claude Code
 
 ## 2026-11-28: Add a set with n elements has 2ⁿ subsets; Level 0 complete
 

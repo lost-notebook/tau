@@ -4,7 +4,7 @@ public import theorems.DOMAIN.AREA.THEOREM_ID.Statement
 
 public section
 
-namespace LeanBook.THEOREM_ID
+namespace Tau.THEOREM_ID
 
 /-- ONE-LINE DESCRIPTION OF THE METHOD. -/
 theorem PROOF_ID : statement := by
@@ -12,4 +12,4 @@ theorem PROOF_ID : statement := by
   -- Step 2: ...
   sorry -- replace with the proof; `sorry` is not allowed in a submitted proof
 
-end LeanBook.THEOREM_ID
+end Tau.THEOREM_ID

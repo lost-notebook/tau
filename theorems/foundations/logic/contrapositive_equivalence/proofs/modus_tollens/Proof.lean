@@ -4,7 +4,7 @@ public import theorems.foundations.logic.contrapositive_equivalence.Statement
 
 public section
 
-namespace LeanBook.contrapositive_equivalence
+namespace Tau.contrapositive_equivalence
 
 /-- Step 1 as its own lemma (modus tollens): if `p → q` and `q` is false,
 then `p` is false. -/
@@ -26,4 +26,4 @@ theorem modus_tollens : statement := by
     -- hence "not not q" holds, hence q is true.
     exact not_not.mp (h2 (not_not.mpr hp))
 
-end LeanBook.contrapositive_equivalence
+end Tau.contrapositive_equivalence

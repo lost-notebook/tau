@@ -1,4 +1,4 @@
-# Contributing to LeanBook
+# Contributing to Tau
 
 You don't need to know Lean to contribute, but your AI agent does the Lean work and you remain responsible for what you submit.
 
