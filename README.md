@@ -1,0 +1,25 @@
+# LeanBook
+
+An open library of mathematical theorems. Each one is **explained for people** and **proven in Lean**, so every proof is checked by a computer.
+
+- **Read** a theorem: plain-English statement, intuition, diagrams, a step-by-step proof.
+- **Trust** it: the Lean proof compiles, and maintainers review the statement and the explanation.
+- **Find** it: browse by subject, proof technique or level.
+- **Follow** it: every theorem links to what it builds on and what builds on it.
+
+> **Status:** design phase. The conventions are written; the Lean project and tooling come next. See [`PLAN.md`](PLAN.md).
+
+## Contributing
+
+Contributions are made with an AI coding agent (Claude Code, Codex, …). Clone the repo, ask your agent to add a theorem, and it will follow [`AGENTS.md`](AGENTS.md). See [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
+## Key files
+
+| File | Purpose |
+|---|---|
+| [`PLAN.md`](PLAN.md) | Vision, design decisions, roadmap |
+| [`AGENTS.md`](AGENTS.md) | Step-by-step rules for agents adding theorems |
+| [`taxonomy.yaml`](taxonomy.yaml) | Allowed categories, techniques, levels, relations |
+| [`sources.yaml`](sources.yaml) | Websites agents may use and cite |
+| [`docs/`](docs/) | Categorization, Lean conventions, writing guide, review checklist |
+| [`BACKLOG.md`](BACKLOG.md) | Theorems planned next |
