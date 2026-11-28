@@ -53,10 +53,9 @@ Read in plain English:
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
-- **Related:** [Extreme value theorem](../../real_analysis/extreme_value_theorem/README.md) · [Hilbert's Nullstellensatz](../../../geometry/algebraic_geometry/hilbert_nullstellensatz/README.md) · [The quadratic formula](../../../algebra/elementary_algebra/quadratic_formula/README.md)
+- **Related:** [Extreme value theorem](../../real_analysis/extreme_value_theorem/README.md) · [Hilbert's Nullstellensatz](../../../geometry/algebraic_geometry/hilbert_nullstellensatz/README.md) · [Liouville's theorem](../liouville_theorem/README.md) · [The quadratic formula](../../../algebra/elementary_algebra/quadratic_formula/README.md)
 - **Wanted (not in the library yet):** Every complex polynomial of degree n is a constant times a product of n factors z − zᵢ
 - **Wanted (not in the library yet):** Every polynomial with real coefficients factors into real polynomials of degree 1 and 2
-- **Wanted (not in the library yet):** Liouville's theorem: a bounded function that is complex differentiable on the whole plane is constant
 - **Wanted (not in the library yet):** A polynomial of degree n has at most n roots
 <!-- END GENERATED: connections -->
 

@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Liouville's theorem (Level 6)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/analysis/complex_analysis/liouville_theorem/`; generated pages; `cauchy_integral_formula/README.md` and `fundamental_theorem_of_algebra/README.md` (generated connections only); `fundamental_theorem_of_algebra/meta.yaml` (`wanted` line for Liouville's theorem removed); `ROADMAP.md` (its row, with the actual connections); `README.md`
+- **What:** Added `liouville_theorem`: a function f : ℂ → ℂ that is complex differentiable everywhere and satisfies ‖f z‖ ≤ M for all z has f a = f b for all a, b. The explanatory Lean proof imports the library's Cauchy integral formula: on a circle |z| = R with |a|, |b| ≤ R/2, subtracting the formulas at a and b gives 2πi (f a − f b) = ∮ f(z)(a − b)/((z − a)(z − b)) dz, whose size is at most 2πR · M|a − b|/(R/2)², so |f a − f b| ≤ 4M|a − b|/R for every large R. It does not use Mathlib's `Differentiable.apply_eq_apply_of_bounded`. Includes a figure of the two points and the large circle.
+- **Why:** Next Level 6 theorem of the roadmap (group 2). Built on the `level-5` branch.
+- **Impact:** No id change. The planned connection `related: [cauchy_integral_formula]` becomes `uses: [cauchy_integral_formula]` (a real import); `related: [fundamental_theorem_of_algebra]` is kept. `ROADMAP.md` records this. Removed the now satisfied `wanted` entry for Liouville's theorem from `fundamental_theorem_of_algebra` (owner's rule: a theorem's commit removes the `wanted` lines it fulfils). Statement choice: values in ℂ with an explicit bound M, the textbook form; Mathlib's version for values in any complex normed space is mentioned in the README. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Cauchy's integral formula (Level 6)
 
 - **Type:** theorem

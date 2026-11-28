@@ -1,0 +1,53 @@
+id: liouville_theorem
+title: Liouville's theorem
+aliases: ["Liouville's theorem (complex analysis)", "Liouville theorem", "a bounded entire function is constant", "Liouville's boundedness theorem"]
+status: proven
+
+statement:
+  informal: >-
+    Every bounded entire function is constant: if f : ℂ → ℂ is complex
+    differentiable at every point of the complex plane and there is a real
+    number M with |f(z)| ≤ M for all z, then f takes the same value at all
+    points.
+  lean_reading: >-
+    For every function f from the complex numbers to the complex numbers: if
+    f is complex differentiable at every complex number (Mathlib's
+    Differentiable ℂ f), and there is a real number M such that the norm
+    (absolute value) of f z is at most M for every complex number z, then for
+    all complex numbers a and b, f a = f b.
+
+categories: [complex_analysis]
+level: 6
+
+primary_proof: cauchy_formula_two_points
+proofs:
+  - id: cauchy_formula_two_points
+    title: Proof with Cauchy's integral formula at two points
+    style: explanatory
+    techniques: [contradiction, direct]
+    difficulty: 3
+
+relations:
+  uses: [cauchy_integral_formula]
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [fundamental_theorem_of_algebra]
+
+wanted:
+  - "Cauchy's estimates: |f⁽ⁿ⁾(c)| ≤ n! M / Rⁿ when |f| ≤ M on the circle |z − c| = R"
+  - "Little Picard theorem: a non-constant entire function takes every complex value with at most one exception"
+  - "The image of a non-constant entire function is dense in ℂ"
+
+mathlib: [Differentiable.apply_eq_apply_of_bounded, Differentiable.exists_const_forall_eq_of_bounded, circleIntegral.norm_integral_le_of_norm_le_const, circleIntegral.integral_sub, ContinuousOn.circleIntegrable]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Liouville%27s_theorem_(complex_analysis)
+    supports: statement (every holomorphic function f from ℂ to ℂ with |f(z)| ≤ M for all z is constant), the proof with Cauchy's integral formula and an estimate on a circle of radius r that tends to infinity, the short proof of the fundamental theorem of algebra (1/p would be a bounded entire function), the density of the image of a non-constant entire function, Picard's little theorem, and the history (first proved by Cauchy in 1844; Liouville proved the case of elliptic functions in 1847)
+  - url: https://proofwiki.org/wiki/Liouville%27s_Theorem_(Complex_Analysis)
+    supports: statement (a bounded entire function from ℂ to ℂ is constant), and two proofs that use the Cauchy integral formula on circles of radius r around a point and the bound M on f to get |f'(z)| ≤ M/r → 0 as r → ∞
+
+review:
+  statement: pending
+  explanation: pending

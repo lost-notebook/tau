@@ -615,6 +615,19 @@
       ]
     },
     {
+      "id": "liouville_theorem",
+      "title": "Liouville's theorem",
+      "level": 6,
+      "categories": [
+        "complex_analysis"
+      ],
+      "path": "theorems/analysis/complex_analysis/liouville_theorem",
+      "status": "proven",
+      "proofs": [
+        "cauchy_formula_two_points"
+      ]
+    },
+    {
       "id": "mean_value_theorem",
       "title": "Mean value theorem",
       "level": 4,
@@ -1101,6 +1114,16 @@
     {
       "source": "law_of_cosines",
       "target": "pythagorean_identity",
+      "type": "related"
+    },
+    {
+      "source": "liouville_theorem",
+      "target": "cauchy_integral_formula",
+      "type": "uses"
+    },
+    {
+      "source": "liouville_theorem",
+      "target": "fundamental_theorem_of_algebra",
       "type": "related"
     },
     {

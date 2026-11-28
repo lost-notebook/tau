@@ -37,7 +37,6 @@ relations:
 wanted:
   - "Every complex polynomial of degree n is a constant times a product of n factors z − zᵢ"
   - "Every polynomial with real coefficients factors into real polynomials of degree 1 and 2"
-  - "Liouville's theorem: a bounded function that is complex differentiable on the whole plane is constant"
   - "A polynomial of degree n has at most n roots"
 
 mathlib: [Complex.exists_root, Complex.isAlgClosed, Polynomial.tendsto_norm_atTop, Continuous.exists_forall_le, Polynomial.exists_eq_pow_rootMultiplicity_mul_and_not_dvd, Complex.cpow_nat_inv_pow, Metric.continuousAt_iff]

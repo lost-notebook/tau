@@ -73,6 +73,7 @@ The hypotheses are the usual ones for a disc: differentiable inside, continuous 
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
+- **Used by:** [Liouville's theorem](../liouville_theorem/README.md)
 - **Wanted (not in the library yet):** Cauchy's integral theorem: the integral of a holomorphic function around a closed curve in a simply connected domain is 0
 - **Wanted (not in the library yet):** Cauchy's integral formula for derivatives: f⁽ⁿ⁾(w) = n!/(2πi) ∮ f(z)/(z − w)ⁿ⁺¹ dz
 - **Wanted (not in the library yet):** A complex differentiable function on an open disc is given by a convergent power series there
