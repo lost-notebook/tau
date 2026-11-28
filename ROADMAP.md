@@ -72,7 +72,7 @@ Series, counting, trigonometry.
 | sin²x + cos²x = 1 | `pythagorean_identity` | `trigonometry` | related `pythagorean_theorem` | [done](theorems/geometry/trigonometry/pythagorean_identity/) |
 | Law of cosines | `law_of_cosines` | `euclidean_geometry`, `trigonometry` | generalizes `pythagorean_theorem`; related `pythagorean_identity` | [done](theorems/geometry/euclidean_geometry/law_of_cosines/) |
 | Cauchy–Schwarz inequality | `cauchy_schwarz_inequality` | `inequalities`, `linear_algebra` | related `am_gm_two` | [done](theorems/analysis/inequalities/cauchy_schwarz_inequality/) |
-| Fermat's little theorem | `fermat_little_theorem` | `elementary_number_theory` | uses `euclid_lemma` | planned |
+| Fermat's little theorem | `fermat_little_theorem` | `elementary_number_theory` | uses `binomial_theorem`, `euclid_lemma` | [done](theorems/number_theory/elementary_number_theory/fermat_little_theorem/) |
 
 ## Level 4: Undergraduate core
 
@@ -96,9 +96,9 @@ The "Connects to" column shows the planned links. They will be confirmed when ea
 Some of these form natural chains. They will be used later to test that the connections between theorems work:
 
 - **Primes:** `exists_prime_factor` → `infinitely_many_primes`, and `bezout_identity` → `euclid_lemma` → `fundamental_theorem_of_arithmetic` (which also uses `exists_prime_factor`). Also `euclid_lemma` → `sqrt_two_irrational`. ✅ Built and verified in Level 1.
-- **Algebra into geometry:** `square_of_sum` → `pythagorean_theorem` → `law_of_cosines`. In Level 2, `square_of_sum` → `quadratic_formula` was built and verified; `pythagorean_theorem` is only *related* to `square_of_sum`, because its Lean proof uses vectors and doesn't need it.
-- **Sums into series:** `sum_first_n_naturals` → `geometric_series_sum`
-- **Algebra into counting into calculus:** `square_of_sum` → `binomial_theorem` → `derivative_of_power`
+- **Algebra into geometry:** `square_of_sum` → `pythagorean_theorem` → `law_of_cosines`. In Level 2, `square_of_sum` → `quadratic_formula` was built and verified; `pythagorean_theorem` is only *related* to `square_of_sum`, because its Lean proof uses vectors and doesn't need it. In Level 3, `law_of_cosines` *generalizes* `pythagorean_theorem` but doesn't import it: its vector proof is the Pythagoras proof with the dot product kept.
+- **Sums into series:** `sum_first_n_naturals` → `geometric_series_sum`. In Level 3 this is only a *related* link: the telescoping proof of `geometric_series_sum` doesn't need the earlier sum.
+- **Algebra into counting into calculus:** `square_of_sum` → `binomial_theorem` → `derivative_of_power`. In Level 3, `binomial_theorem` *generalizes* `square_of_sum` (n = 2) and *uses* `pascal_rule` through a real import; `fermat_little_theorem` uses `binomial_theorem` and `euclid_lemma`. ✅ `pascal_rule` → `binomial_theorem` → `fermat_little_theorem` built and verified.
 
 ## Levels 5 to 7
 

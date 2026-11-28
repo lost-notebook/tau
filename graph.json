@@ -160,6 +160,19 @@
       ]
     },
     {
+      "id": "fermat_little_theorem",
+      "title": "Fermat's little theorem",
+      "level": 3,
+      "categories": [
+        "elementary_number_theory"
+      ],
+      "path": "theorems/number_theory/elementary_number_theory/fermat_little_theorem",
+      "status": "proven",
+      "proofs": [
+        "binomial_induction"
+      ]
+    },
+    {
       "id": "fundamental_theorem_of_arithmetic",
       "title": "Fundamental theorem of arithmetic",
       "level": 1,
@@ -426,6 +439,16 @@
       "source": "exists_prime_factor",
       "target": "divisibility_transitive",
       "type": "related"
+    },
+    {
+      "source": "fermat_little_theorem",
+      "target": "binomial_theorem",
+      "type": "uses"
+    },
+    {
+      "source": "fermat_little_theorem",
+      "target": "euclid_lemma",
+      "type": "uses"
     },
     {
       "source": "fundamental_theorem_of_arithmetic",

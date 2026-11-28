@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Fermat's little theorem; Level 3 complete
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/elementary_number_theory/fermat_little_theorem/`; generated pages (including the connections sections of `binomial_theorem` and `euclid_lemma`); `ROADMAP.md`; `README.md`
+- **What:** Added `fermat_little_theorem`: for every prime p and natural number a, aᵖ ≡ a (mod p). The `explanatory` proof is Euler's induction on a: by the library's binomial theorem, (a + 1)ᵖ ≡ aᵖ + 1 (mod p), because p divides C(p, k) for 0 < k < p; that lemma is proved from p! = C(p, k)·k!·(p − k)! with the library's Euclid's lemma (used twice). Both are real Lean imports. A table of a⁵ mod 5 instead of a diagram; three allowlisted sources. This is the eighth and last Level 3 theorem from the roadmap, so Level 3 is complete (30 theorems in total).
+- **Why:** Last Level 3 theorem on the roadmap.
+- **Impact:** No id change. Statement choice: the form aᵖ ≡ a for natural a, which needs no coprimality condition; the textbook form a^(p−1) ≡ 1 (mod p) for p ∤ a is listed under `wanted:`. Connections: `uses` `binomial_theorem` and `euclid_lemma` (the roadmap planned only `euclid_lemma`); the binomial theorem over ℝ is transferred to ℕ with `exact_mod_cast`. The roadmap's "Chains to test" notes now record which Level 3 links are real imports and which are only `related` or `generalizes`. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the Cauchy–Schwarz inequality (Level 3)
 
 - **Type:** theorem

@@ -1,0 +1,51 @@
+id: fermat_little_theorem
+title: Fermat's little theorem
+aliases: ["Fermat's theorem (little)", "a^p ≡ a (mod p)", "a^(p-1) ≡ 1 (mod p)", "FLT (little)"]
+status: proven
+
+statement:
+  informal: >-
+    For every prime p and every natural number a, aᵖ ≡ a (mod p): the
+    difference aᵖ − a is a multiple of p.
+  lean_reading: >-
+    For all natural numbers p and a: if p is prime, then a^p and a leave the
+    same remainder when divided by p (a^p ≡ a [MOD p], Mathlib's Nat.ModEq).
+
+categories: [elementary_number_theory]
+level: 3
+
+primary_proof: binomial_induction
+proofs:
+  - id: binomial_induction
+    title: Induction with the binomial theorem proof
+    style: explanatory
+    techniques: [induction, algebraic_manipulation]
+    difficulty: 3
+
+relations:
+  uses: [binomial_theorem, euclid_lemma]
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Fermat's little theorem in the form a^(p−1) ≡ 1 (mod p) when p does not divide a"
+  - "Euler's theorem: a^φ(n) ≡ 1 (mod n) when gcd(a, n) = 1"
+  - "Wilson's theorem: (p − 1)! ≡ −1 (mod p) for every prime p"
+  - "Freshman's dream: (a + b)^p ≡ a^p + b^p (mod p) for every prime p"
+
+mathlib: [ZMod.pow_card, Nat.ModEq.pow_card_sub_one_eq_one, Nat.Prime.dvd_choose_self, Nat.choose_mul_factorial_mul_factorial, Nat.Prime.dvd_factorial]
+
+sources:
+  - url: https://proofwiki.org/wiki/Fermat%27s_Little_Theorem
+    supports: statement (n^(p−1) ≡ 1 mod p when p does not divide n) and its corollary n^p ≡ n (mod p) for every prime p
+  - url: https://en.wikipedia.org/wiki/Fermat%27s_little_theorem
+    supports: statement a^p ≡ a (mod p) for every integer a, the equivalent form a^(p−1) ≡ 1 when p does not divide a, the example 2⁷ = 128, history and applications
+  - url: https://en.wikipedia.org/wiki/Proofs_of_Fermat%27s_little_theorem
+    supports: the proof by induction on a with the binomial theorem, using that p divides C(p, i) for 0 < i < p because p divides p! but not i! (p − i)!
+
+review:
+  statement: pending
+  explanation: pending

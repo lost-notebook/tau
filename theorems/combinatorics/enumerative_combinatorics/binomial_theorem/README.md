@@ -72,6 +72,7 @@ Some sources write the sum the other way round, as $\sum_k \binom{n}{k} x^{n-k} 
 ## Connections
 
 - **Builds on:** [Pascal's rule](../pascal_rule/README.md)
+- **Used by:** [Fermat's little theorem](../../../number_theory/elementary_number_theory/fermat_little_theorem/README.md)
 - **Generalizes:** [Square of a sum](../../../algebra/elementary_algebra/square_of_sum/README.md)
 - **Wanted (not in the library yet):** Sum of binomial coefficients: C(n, 0) + C(n, 1) + ⋯ + C(n, n) = 2ⁿ (put x = y = 1)
 - **Wanted (not in the library yet):** The binomial theorem in any commutative ring
