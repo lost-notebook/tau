@@ -11,4 +11,4 @@ How much background a reader needs. See docs/categorization.md.
 - [Level 4: Undergraduate core](level-4.md) (8): Calculus, linear algebra, discrete mathematics, basic probability.
 - [Level 5: Upper undergraduate](level-5.md) (16): Abstract algebra, real analysis, topology, number theory courses.
 - [Level 6: Graduate](level-6.md) (19): Graduate courses in any area.
-- [Level 7: Research](level-7.md) (4): Recent research results and major theorems.
+- [Level 7: Research](level-7.md) (5): Recent research results and major theorems.

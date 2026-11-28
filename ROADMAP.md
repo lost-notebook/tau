@@ -169,7 +169,7 @@ Each of these has a full proof in Mathlib, so it can be added with a verified pr
 | Fermat's Last Theorem for n = 3 | `fermat_last_theorem_three` | `diophantine_equations` | related `fermat_last_theorem_four` | [done](theorems/number_theory/diophantine_equations/fermat_last_theorem_three/) |
 | Ax–Grothendieck theorem: a one-to-one polynomial map ℂⁿ → ℂⁿ is onto | `ax_grothendieck` | `algebraic_geometry`, `logic` | | [done](theorems/geometry/algebraic_geometry/ax_grothendieck/) |
 | Erdős–Ginzburg–Ziv theorem: any 2n − 1 integers include n whose sum is divisible by n | `erdos_ginzburg_ziv` | `combinatorial_structures`, `elementary_number_theory` | related `pigeonhole_principle`, `fermat_little_theorem` | [done](theorems/combinatorics/combinatorial_structures/erdos_ginzburg_ziv/) |
-| Cauchy–Davenport theorem: \|A + B\| ≥ min(p, \|A\| + \|B\| − 1) in ℤ/pℤ | `cauchy_davenport` | `combinatorial_structures` | related `erdos_ginzburg_ziv` | planned |
+| Cauchy–Davenport theorem: \|A + B\| ≥ min(p, \|A\| + \|B\| − 1) in ℤ/pℤ | `cauchy_davenport` | `combinatorial_structures` | related `erdos_ginzburg_ziv` | [done](theorems/combinatorics/combinatorial_structures/cauchy_davenport/) |
 | Szemerédi's regularity lemma | `szemeredi_regularity_lemma` | `graph_theory`, `combinatorial_structures` | | planned |
 | Corners theorem: dense sets in a grid contain a corner (x, y), (x + d, y), (x, y + d) | `corners_theorem` | `combinatorial_structures` | related `szemeredi_regularity_lemma` | planned |
 | Roth's theorem: dense sets of integers contain three-term arithmetic progressions | `roth_theorem_3ap` | `combinatorial_structures` | special case of `corners_theorem` | planned |

@@ -1,0 +1,56 @@
+id: cauchy_davenport
+title: Cauchy–Davenport theorem
+aliases: ["Cauchy-Davenport theorem", "Cauchy–Davenport inequality", "|A + B| ≥ min(p, |A| + |B| − 1)", "sumsets modulo a prime"]
+status: proven
+
+statement:
+  informal: >-
+    Let p be a prime and let A and B be nonempty sets of integers modulo p.
+    Then the sumset A + B = {a + b : a ∈ A, b ∈ B} has at least
+    min(p, |A| + |B| − 1) elements.
+  lean_reading: >-
+    For every natural number p that is prime, and all finite sets A and B of
+    elements of ZMod p (the integers modulo p) that are nonempty: the minimum
+    of p and |A| + |B| − 1 (natural-number subtraction) is at most the number
+    of elements of the pointwise sum A + B, the set of all a + b with a in A and
+    b in B.
+
+categories: [combinatorial_structures]
+level: 7
+
+primary_proof: davenport_transform
+proofs:
+  - id: davenport_transform
+    title: Davenport's proof with the Davenport transform
+    style: explanatory
+    techniques: [strong_induction, case_analysis]
+    difficulty: 3
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [erdos_ginzburg_ziv]
+
+wanted:
+  - "Kneser's theorem: a lower bound for |A + B| in any abelian group, in terms of the stabilizer of A + B"
+  - "Erdős–Heilbronn conjecture (Dias da Silva–Hamidoune theorem): the sums a + a′ of two different elements of A ⊆ ℤ/pℤ take at least min(p, 2|A| − 3) values"
+  - "Cauchy–Davenport theorem in torsion-free groups and in ℤ: |A + B| ≥ |A| + |B| − 1"
+
+mathlib: [ZMod.cauchy_davenport, cauchy_davenport_minOrder_add, Finset.card_union_add_card_inter, Finset.card_add_singleton, Finset.add_mem_add, ZMod.natCast_zmod_val]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Cauchy%E2%80%93Davenport_theorem
+    supports: statement (for any prime p and nonempty A, B ⊆ ℤ/pℤ, |A + B| ≥ min{p, |A| + |B| − 1}), the generalization to arbitrary groups with the smallest nontrivial subgroup, that it implies the Erdős–Ginzburg–Ziv theorem, and Kneser's theorem as a generalization
+  - url: https://planetmath.org/cauchydavenporttheorem
+    supports: statement (|A + B| ≥ min(|A| + |B| − 1, p) for non-empty A, B ⊆ ℤ_p)
+  - url: https://arxiv.org/abs/1202.1816
+    supports: the history (first proved by Cauchy in 1813, reproved independently by Davenport in 1935, who noted Cauchy's priority in 1947) and Cauchy's use of it for the solvability of Ax² + By² + C ≡ 0 (mod p)
+  - url: https://github.com/leanprover-community/mathlib4/blob/master/Mathlib/Combinatorics/Additive/CauchyDavenport.lean
+    supports: the transform proof (replace the pair of sets by a pair with the same total size and a smaller or equal sumset, and induct), the example of intervals showing that the bound is sharp, and Mathlib's general version for groups
+
+review:
+  statement: pending
+  explanation: pending

@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the Cauchy–Davenport theorem (Level 7)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/combinatorics/combinatorial_structures/cauchy_davenport/`; generated pages; `erdos_ginzburg_ziv/README.md` (generated connections only); `ROADMAP.md` (its row); `README.md` (78 theorems)
+- **What:** Added `cauchy_davenport`: for every prime p and nonempty finite sets A, B ⊆ ZMod p, min p (|A| + |B| − 1) ≤ |A + B| (pointwise sum). The explanatory Lean proof is Davenport's: strong induction on |B|; the cases A + B = everything and |B| = 1; a shift c = e − b₀ with some b + c ∉ A, which exists because otherwise A would be closed under adding a nonzero d and so be everything (p prime); the transform A′ = A ∪ (B + c), B′ = {b ∈ B | b + c ∈ A}, with |A′| + |B′| = |A| + |B|, |B′| < |B| and A′ + B′ ⊆ A + B. Includes a figure of the sets and one transform modulo 7.
+- **Why:** Next Level 7A theorem of the roadmap. Built on the `level-5` branch.
+- **Impact:** No id change. Planned connection `related: [erdos_ginzburg_ziv]` kept (Wikipedia notes that Cauchy–Davenport implies Erdős–Ginzburg–Ziv; the library's EGZ proof does not use it). Mathlib's `ZMod.cauchy_davenport` (DeVos's general proof) is not used. Sources include an arXiv preprint (history) and the Mathlib source file (the transform method), both on the allowlist. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the Erdős–Ginzburg–Ziv theorem (Level 7)
 
 - **Type:** theorem

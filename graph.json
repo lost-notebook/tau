@@ -136,6 +136,19 @@
       ]
     },
     {
+      "id": "cauchy_davenport",
+      "title": "Cauchy–Davenport theorem",
+      "level": 7,
+      "categories": [
+        "combinatorial_structures"
+      ],
+      "path": "theorems/combinatorics/combinatorial_structures/cauchy_davenport",
+      "status": "proven",
+      "proofs": [
+        "davenport_transform"
+      ]
+    },
+    {
       "id": "cauchy_integral_formula",
       "title": "Cauchy's integral formula",
       "level": 6,
@@ -1060,6 +1073,11 @@
     {
       "source": "cantor_theorem",
       "target": "reals_uncountable",
+      "type": "related"
+    },
+    {
+      "source": "cauchy_davenport",
+      "target": "erdos_ginzburg_ziv",
       "type": "related"
     },
     {

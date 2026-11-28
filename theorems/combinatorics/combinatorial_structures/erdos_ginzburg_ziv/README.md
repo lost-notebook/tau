@@ -63,7 +63,7 @@ Choosing a set of **positions** is what makes repeated values count separately: 
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
-- **Related:** [Fermat's little theorem](../../../number_theory/elementary_number_theory/fermat_little_theorem/README.md) · [The pigeonhole principle](../../enumerative_combinatorics/pigeonhole_principle/README.md)
+- **Related:** [Cauchy–Davenport theorem](../cauchy_davenport/README.md) · [Fermat's little theorem](../../../number_theory/elementary_number_theory/fermat_little_theorem/README.md) · [The pigeonhole principle](../../enumerative_combinatorics/pigeonhole_principle/README.md)
 - **Wanted (not in the library yet):** Chevalley–Warning theorem: if polynomials over a finite field of characteristic p have total degrees adding up to less than the number of variables, the number of common zeros is divisible by p
 - **Wanted (not in the library yet):** Among any n integers there are some (at least one) whose sum is divisible by n
 - **Wanted (not in the library yet):** Kemnitz's conjecture (Reiher's theorem): any 4n − 3 points of the integer lattice ℤ² contain n whose centroid is a lattice point
