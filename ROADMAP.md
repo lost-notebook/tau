@@ -103,7 +103,7 @@ Abstract algebra, number theory, real analysis, topology.
 | Chinese remainder theorem | `chinese_remainder_theorem` | `elementary_number_theory`, `ring_theory` | uses `bezout_identity` | [done](theorems/number_theory/elementary_number_theory/chinese_remainder_theorem/) |
 | There are infinitely many primes of the form 4k + 3 | `infinitely_many_primes_3_mod_4` | `elementary_number_theory` | uses `exists_prime_factor`; related `infinitely_many_primes` | [done](theorems/number_theory/elementary_number_theory/infinitely_many_primes_3_mod_4/) |
 | Quadratic reciprocity | `quadratic_reciprocity` | `elementary_number_theory` | related `fermat_little_theorem` | [done](theorems/number_theory/elementary_number_theory/quadratic_reciprocity/) |
-| Cantor's theorem: no set maps onto its own power set | `cantor_theorem` | `set_theory` | related `card_powerset`, `reals_uncountable` | planned |
+| Cantor's theorem: no set maps onto its own power set | `cantor_theorem` | `set_theory` | related `card_powerset`, `reals_uncountable` | [done](theorems/foundations/set_theory/cantor_theorem/) |
 | Intermediate value theorem | `intermediate_value_theorem` | `real_analysis` | | planned |
 | Bolzano–Weierstrass: every bounded sequence of reals has a convergent subsequence | `bolzano_weierstrass` | `real_analysis`, `sequences_and_series` | | planned |
 | Extreme value theorem: a continuous function on [a, b] attains a maximum and a minimum | `extreme_value_theorem` | `real_analysis`, `general_topology` | uses `bolzano_weierstrass`; related `mean_value_theorem` | planned |

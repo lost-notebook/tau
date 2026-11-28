@@ -41,6 +41,19 @@
       ]
     },
     {
+      "id": "cantor_theorem",
+      "title": "Cantor's theorem",
+      "level": 5,
+      "categories": [
+        "set_theory"
+      ],
+      "path": "theorems/foundations/set_theory/cantor_theorem",
+      "status": "proven",
+      "proofs": [
+        "diagonal_set"
+      ]
+    },
+    {
       "id": "card_powerset",
       "title": "A set with n elements has 2ⁿ subsets",
       "level": 0,
@@ -625,6 +638,16 @@
       "source": "binomial_theorem",
       "target": "square_of_sum",
       "type": "generalizes"
+    },
+    {
+      "source": "cantor_theorem",
+      "target": "card_powerset",
+      "type": "related"
+    },
+    {
+      "source": "cantor_theorem",
+      "target": "reals_uncountable",
+      "type": "related"
     },
     {
       "source": "cauchy_schwarz_inequality",

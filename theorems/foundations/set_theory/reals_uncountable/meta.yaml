@@ -33,7 +33,6 @@ relations:
   related: []
 
 wanted:
-  - "Cantor's theorem: no set can be mapped onto the set of all its subsets"
   - "The rational numbers are countable"
   - "The real numbers have the same size as the set of all subsets of the natural numbers"
   - "Cantor's first uncountability proof, with nested intervals"

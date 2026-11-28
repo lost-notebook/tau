@@ -1,0 +1,51 @@
+id: cantor_theorem
+title: Cantor's theorem
+aliases: ["Cantor's power set theorem", "no surjection onto the power set", "a set is smaller than its power set", "Cantor's diagonal set"]
+status: proven
+
+statement:
+  informal: >-
+    For every set A, there is no function from A onto its power set (the set of
+    all subsets of A): whatever function f from A to subsets of A we take, some
+    subset of A is not equal to f(x) for any x in A.
+  lean_reading: >-
+    For every type α (a collection of objects, in Lean's lowest universe Type)
+    and every function f that sends each element of α to a set of elements of
+    α, it is not the case that f is surjective; that is, it is not true that
+    every set of elements of α equals f(x) for some x in α.
+
+categories: [set_theory]
+level: 5
+
+primary_proof: diagonal_set
+proofs:
+  - id: diagonal_set
+    title: Diagonal set proof
+    style: explanatory
+    techniques: [diagonalization, contradiction]
+    difficulty: 2
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [card_powerset, reals_uncountable]
+
+wanted:
+  - "Every set is strictly smaller than its power set: x ↦ {x} is one-to-one, but no map is a bijection"
+  - "Russell's paradox: there is no set of all sets that are not members of themselves"
+  - "Schröder–Bernstein theorem: one-to-one maps A → B and B → A give a bijection between A and B"
+
+mathlib: [Function.cantor_surjective, Function.cantor_injective, Cardinal.cantor, iff_not_self]
+
+sources:
+  - url: https://proofwiki.org/wiki/Cantor%27s_Theorem
+    supports: statement (there is no surjection from a set to its power set) and the proof with the set T of all x with x ∉ f(x), which cannot equal any f(a)
+  - url: https://en.wikipedia.org/wiki/Cantor%27s_theorem
+    supports: statement, the proof with the diagonal set B = {x ∈ A | x ∉ f(x)}, the table picture of the diagonal, the consequence card(A) < card(P(A)) using the injection x ↦ {x}, the link to Russell's paradox, and the history (Cantor, 1891, the same paper as the diagonal argument for the reals)
+
+review:
+  statement: pending
+  explanation: pending

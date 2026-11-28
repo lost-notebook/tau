@@ -9,3 +9,4 @@ Build an object that differs from every item in a list.
 | Theorem | Proof | Level |
 |---|---|---|
 | [The real numbers are uncountable](../theorems/foundations/set_theory/reals_uncountable/README.md) | [Cantor's diagonal argument](../theorems/foundations/set_theory/reals_uncountable/proofs/diagonal_argument/README.md) | 4 |
+| [Cantor's theorem](../theorems/foundations/set_theory/cantor_theorem/README.md) | [Diagonal set proof](../theorems/foundations/set_theory/cantor_theorem/proofs/diagonal_set/README.md) | 5 |

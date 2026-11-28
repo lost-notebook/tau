@@ -7,7 +7,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 ## Foundations
 
 - [Logic](logic.md) (2)
-- [Set theory](set_theory.md) (3)
+- [Set theory](set_theory.md) (4)
 - Category theory (0)
 
 ## Number theory

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 470" width="680" height="470" font-family="Helvetica, Arial, sans-serif">
+  <title>Cantor's diagonal set for a function from {1, 2, 3, 4} to its subsets</title>
+  <desc>A table with one row for each element x = 1, 2, 3, 4 of the set A, showing the subset f(x): f(1) = {1, 2}, f(2) = {3, 4}, f(3) = {1, 3}, f(4) is empty. The columns ask whether 1, 2, 3, 4 belong to f(x); a check mark means yes, a dash means no. The diagonal entries (is x in f(x)?) are highlighted in orange: yes, no, yes, no. Below the table, the blue row is the diagonal set D = {2, 4}, built by flipping the diagonal: x is in D exactly when x is not in f(x). D differs from row x in column x, so D is none of the sets f(x).</desc>
+  <rect width="680" height="470" fill="#ffffff"/>
+  <text x="340.0" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#000">The diagonal set D = {x : x ∉ f(x)} is not in the list</text>
+  <text x="350.0" y="60" text-anchor="middle" font-size="13" fill="#000">1 in it?</text>
+  <text x="410.0" y="60" text-anchor="middle" font-size="13" fill="#000">2 in it?</text>
+  <text x="470.0" y="60" text-anchor="middle" font-size="13" fill="#000">3 in it?</text>
+  <text x="530.0" y="60" text-anchor="middle" font-size="13" fill="#000">4 in it?</text>
+  <text x="304" y="105.0" text-anchor="end" font-size="16" fill="#000">f(1) = {1, 2}</text>
+  <rect x="320" y="70" width="60" height="60" fill="#f2b880" fill-opacity="0.7" stroke="#000" stroke-width="1"/>
+  <text x="350.0" y="107.0" text-anchor="middle" font-size="20" fill="#000">✓</text>
+  <rect x="380" y="70" width="60" height="60" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="410.0" y="107.0" text-anchor="middle" font-size="20" fill="#000">✓</text>
+  <rect x="440" y="70" width="60" height="60" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="470.0" y="107.0" text-anchor="middle" font-size="20" fill="#000">–</text>
+  <rect x="500" y="70" width="60" height="60" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="530.0" y="107.0" text-anchor="middle" font-size="20" fill="#000">–</text>
+  <text x="304" y="165.0" text-anchor="end" font-size="16" fill="#000">f(2) = {3, 4}</text>
+  <rect x="320" y="130" width="60" height="60" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="350.0" y="167.0" text-anchor="middle" font-size="20" fill="#000">–</text>
+  <rect x="380" y="130" width="60" height="60" fill="#f2b880" fill-opacity="0.7" stroke="#000" stroke-width="1"/>
+  <text x="410.0" y="167.0" text-anchor="middle" font-size="20" fill="#000">–</text>
+  <rect x="440" y="130" width="60" height="60" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="470.0" y="167.0" text-anchor="middle" font-size="20" fill="#000">✓</text>
+  <rect x="500" y="130" width="60" height="60" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="530.0" y="167.0" text-anchor="middle" font-size="20" fill="#000">✓</text>
+  <text x="304" y="225.0" text-anchor="end" font-size="16" fill="#000">f(3) = {1, 3}</text>
+  <rect x="320" y="190" width="60" height="60" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="350.0" y="227.0" text-anchor="middle" font-size="20" fill="#000">✓</text>
+  <rect x="380" y="190" width="60" height="60" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="410.0" y="227.0" text-anchor="middle" font-size="20" fill="#000">–</text>
+  <rect x="440" y="190" width="60" height="60" fill="#f2b880" fill-opacity="0.7" stroke="#000" stroke-width="1"/>
+  <text x="470.0" y="227.0" text-anchor="middle" font-size="20" fill="#000">✓</text>
+  <rect x="500" y="190" width="60" height="60" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="530.0" y="227.0" text-anchor="middle" font-size="20" fill="#000">–</text>
+  <text x="304" y="285.0" text-anchor="end" font-size="16" fill="#000">f(4) = { }</text>
+  <rect x="320" y="250" width="60" height="60" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="350.0" y="287.0" text-anchor="middle" font-size="20" fill="#000">–</text>
+  <rect x="380" y="250" width="60" height="60" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="410.0" y="287.0" text-anchor="middle" font-size="20" fill="#000">–</text>
+  <rect x="440" y="250" width="60" height="60" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="470.0" y="287.0" text-anchor="middle" font-size="20" fill="#000">–</text>
+  <rect x="500" y="250" width="60" height="60" fill="#f2b880" fill-opacity="0.7" stroke="#000" stroke-width="1"/>
+  <text x="530.0" y="287.0" text-anchor="middle" font-size="20" fill="#000">–</text>
+  <text x="304" y="385.0" text-anchor="end" font-size="16" font-weight="bold" fill="#000">D = {2, 4}</text>
+  <rect x="320" y="350" width="60" height="60" fill="#7fb3e0" fill-opacity="0.6" stroke="#000" stroke-width="1.5"/>
+  <text x="350.0" y="387.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#000">–</text>
+  <rect x="380" y="350" width="60" height="60" fill="#7fb3e0" fill-opacity="0.6" stroke="#000" stroke-width="1.5"/>
+  <text x="410.0" y="387.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#000">✓</text>
+  <rect x="440" y="350" width="60" height="60" fill="#7fb3e0" fill-opacity="0.6" stroke="#000" stroke-width="1.5"/>
+  <text x="470.0" y="387.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#000">–</text>
+  <rect x="500" y="350" width="60" height="60" fill="#7fb3e0" fill-opacity="0.6" stroke="#000" stroke-width="1.5"/>
+  <text x="530.0" y="387.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#000">✓</text>
+  <text x="340.0" y="440" text-anchor="middle" font-size="13" fill="#000">Flip the orange diagonal to get D: it differs from row x in column x, so D ≠ f(x) for every x.</text>
+</svg>

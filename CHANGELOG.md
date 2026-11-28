@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Cantor's theorem (Level 5)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/foundations/set_theory/cantor_theorem/`; generated pages; `card_powerset` and `reals_uncountable` (`meta.yaml`: stale `wanted` line removed; `README.md`: generated connections only); `ROADMAP.md`; `README.md`
+- **What:** Added `cantor_theorem`: for every type α and every function f : α → Set α, f is not surjective. The explanatory Lean proof is Cantor's diagonal set: D = {x | x ∉ f x}; if D = f a, then a ∈ D ↔ a ∉ D, which `iff_not_self` rules out. It does not use Mathlib's `Function.cantor_surjective`. Includes a table diagram of the diagonal set for a function from {1, 2, 3, 4} to its subsets.
+- **Why:** First Level 5 theorem of group 2 (analysis, topology and the rest). Built on the `level-5` branch.
+- **Impact:** No id change. Confirms the planned connections `related: [card_powerset, reals_uncountable]`. Removed the now stale `wanted` entries for Cantor's theorem from `card_powerset` and `reals_uncountable` (owner's rule: a theorem's commit removes the `wanted` lines it fulfils). Statement choice: α ranges over `Type` (Lean's lowest universe), as in the other set-theory statements; the README explains this. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Remove wanted entries added by Level 5
 
 - **Type:** fix

@@ -33,7 +33,6 @@ relations:
 
 wanted:
   - "Sum of binomial coefficients: C(n,0) + C(n,1) + ... + C(n,n) = 2ⁿ (counts the same subsets by size)"
-  - "Cantor's theorem: every set has more subsets than elements"
 
 mathlib: [Finset.card_powerset, Finset.powerset_insert]
 
