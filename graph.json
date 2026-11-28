@@ -184,6 +184,20 @@
       ]
     },
     {
+      "id": "pythagorean_theorem",
+      "title": "Pythagorean theorem",
+      "level": 2,
+      "categories": [
+        "euclidean_geometry",
+        "elementary_algebra"
+      ],
+      "path": "theorems/geometry/euclidean_geometry/pythagorean_theorem",
+      "status": "proven",
+      "proofs": [
+        "vectors"
+      ]
+    },
+    {
       "id": "quadratic_formula",
       "title": "The quadratic formula",
       "level": 2,
@@ -322,6 +336,11 @@
     {
       "source": "odd_add_odd",
       "target": "even_add_even",
+      "type": "related"
+    },
+    {
+      "source": "pythagorean_theorem",
+      "target": "square_of_sum",
       "type": "related"
     },
     {

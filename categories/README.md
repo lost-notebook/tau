@@ -19,7 +19,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 
 ## Algebra
 
-- [Elementary algebra](elementary_algebra.md) (5)
+- [Elementary algebra](elementary_algebra.md) (6)
 - [Polynomials](polynomials.md) (1)
 - Linear algebra (0)
 - Group theory (0)
@@ -29,7 +29,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 
 ## Geometry
 
-- [Euclidean geometry](euclidean_geometry.md) (1)
+- [Euclidean geometry](euclidean_geometry.md) (2)
 - Trigonometry (0)
 - Coordinate geometry (0)
 - Convex and discrete geometry (0)

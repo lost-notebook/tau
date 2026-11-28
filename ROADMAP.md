@@ -57,7 +57,7 @@ Algebra, geometry, inequalities.
 | AM–GM for two numbers: (a + b)/2 ≥ √(ab) | `am_gm_two` | `inequalities` | related `square_of_sum` | [done](theorems/analysis/inequalities/am_gm_two/) |
 | Triangle inequality: \|a + b\| ≤ \|a\| + \|b\| | `triangle_inequality_real` | `inequalities` | | [done](theorems/analysis/inequalities/triangle_inequality_real/) |
 | The angles of a triangle add up to 180° | `triangle_angle_sum` | `euclidean_geometry` | | [done](theorems/geometry/euclidean_geometry/triangle_angle_sum/) |
-| The Pythagorean theorem | `pythagorean_theorem` | `euclidean_geometry`, `elementary_algebra` | uses `square_of_sum` | planned |
+| The Pythagorean theorem | `pythagorean_theorem` | `euclidean_geometry`, `elementary_algebra` | related `square_of_sum` | [done](theorems/geometry/euclidean_geometry/pythagorean_theorem/) |
 
 ## Level 3: Pre-university
 
@@ -96,7 +96,7 @@ The "Connects to" column shows the planned links. They will be confirmed when ea
 Some of these form natural chains. They will be used later to test that the connections between theorems work:
 
 - **Primes:** `exists_prime_factor` → `infinitely_many_primes`, and `bezout_identity` → `euclid_lemma` → `fundamental_theorem_of_arithmetic` (which also uses `exists_prime_factor`). Also `euclid_lemma` → `sqrt_two_irrational`. ✅ Built and verified in Level 1.
-- **Algebra into geometry:** `square_of_sum` → `pythagorean_theorem` → `law_of_cosines`
+- **Algebra into geometry:** `square_of_sum` → `pythagorean_theorem` → `law_of_cosines`. In Level 2, `square_of_sum` → `quadratic_formula` was built and verified; `pythagorean_theorem` is only *related* to `square_of_sum`, because its Lean proof uses vectors and doesn't need it.
 - **Sums into series:** `sum_first_n_naturals` → `geometric_series_sum`
 - **Algebra into counting into calculus:** `square_of_sum` → `binomial_theorem` → `derivative_of_power`
 

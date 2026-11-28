@@ -13,7 +13,7 @@ Every proof, by the method it uses.
 - [Case analysis](case_analysis.md) (3): Split into cases and prove each.
 - [Construction](construction.md) (1): Prove existence by building the object explicitly.
 - Counterexample (0): Disprove a claim with one specific example.
-- [Algebraic manipulation](algebraic_manipulation.md) (9): The proof is mainly a calculation or rearrangement of expressions.
+- [Algebraic manipulation](algebraic_manipulation.md) (10): The proof is mainly a calculation or rearrangement of expressions.
 - Double counting (0): Count the same set in two ways.
 - [Bijection](bijection.md) (1): Match two sets one-to-one to show they have the same size.
 - Pigeonhole principle (0): More objects than boxes forces two objects into one box.
@@ -23,7 +23,7 @@ Every proof, by the method it uses.
 - [Rearrangement / dissection](rearrangement.md) (1): Cut and rearrange figures to compare them.
 - Similar triangles (0): Use equal angle and side ratios of similar triangles.
 - Coordinates (0): Place the figure in coordinates and compute.
-- Vectors (0): Represent objects as vectors and use vector algebra.
+- [Vectors](vectors.md) (1): Represent objects as vectors and use vector algebra.
 - Epsilon-delta (0): Direct use of the limit definition.
 - Compactness (0): Use compactness to extract finite or convergent pieces.
 - Diagonalization (0): Build an object that differs from every item in a list.

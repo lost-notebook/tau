@@ -10,6 +10,7 @@ School algebra, geometry, simple inequalities.
 |---|---|---|---|
 | [AM–GM inequality for two numbers](../theorems/analysis/inequalities/am_gm_two/README.md) | 2 | Inequalities | For all real numbers a ≥ 0 and b ≥ 0, the geometric mean √(ab) is at most the arithmetic mean (a + b)/2. |
 | [Difference of two squares](../theorems/algebra/elementary_algebra/difference_of_squares/README.md) | 2 | Elementary algebra | For all real numbers a and b, a² − b² = (a + b)(a − b). |
+| [Pythagorean theorem](../theorems/geometry/euclidean_geometry/pythagorean_theorem/README.md) | 2 | Euclidean geometry, Elementary algebra | In a right triangle, the square of the hypotenuse equals the sum of the squares of the other two sides: a² + b² = c², where c is the side opposite the right angle. |
 | [Square of a sum](../theorems/algebra/elementary_algebra/square_of_sum/README.md) | 2 | Elementary algebra | For all real numbers a and b, (a + b)² = a² + 2ab + b². |
 | [Sum of the first n natural numbers](../theorems/analysis/sequences_and_series/sum_first_n_naturals/README.md) | 2 | Sequences and series, Elementary algebra | For every natural number n, 1 + 2 + ⋯ + n = n(n + 1)/2. |
 | [Sum of the first n odd numbers](../theorems/analysis/sequences_and_series/sum_first_n_odds/README.md) | 2 | Sequences and series, Elementary algebra | For every natural number n, the sum of the first n odd numbers is n²: 1 + 3 + 5 + ⋯ + (2n − 1) = n². |

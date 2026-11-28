@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the Pythagorean theorem; Level 2 complete
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/geometry/euclidean_geometry/pythagorean_theorem/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** For points A, B, C of the Euclidean plane with a right angle at C, BC^2 + AC^2 = AB^2. Degenerate cases (coinciding points, where Lean's angle is pi/2 by convention) are included and still true. Explanatory vector proof: with u = A - C and v = B - C the hypotenuse is u - v, a right angle means <u, v> = 0, and |u - v|^2 = |u|^2 - 2<u, v> + |v|^2. The theorem README also explains the classic rearrangement proof with four triangles (not formalized), and says plainly that Lean checks the vector proof. square_of_sum is related (it appears in the rearrangement calculation) but not imported. Includes three diagrams: squares on the sides of a 3-4-5 triangle, the rearrangement, and the vectors.
+- **Why:** Level 2 of the roadmap, easy to hard. Last Level 2 theorem.
+- **Impact:** The right angle is at C; degenerate cases with coinciding points are included and stay true. Only `related` to `square_of_sum`, although the roadmap planned `uses`: the Lean proof uses vectors. Last Level 2 theorem, so Level 2 is complete, and the roadmap's "algebra into geometry" chain records what was built. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the angles of a triangle add up to 180 degrees (Level 2)
 
 - **Type:** theorem

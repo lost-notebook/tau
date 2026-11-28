@@ -1,0 +1,51 @@
+id: pythagorean_theorem
+title: Pythagorean theorem
+aliases: ["Pythagoras' theorem", "Pythagoras's theorem", "Pythagoras theorem", "a^2 + b^2 = c^2"]
+status: proven
+
+statement:
+  informal: >-
+    In a right triangle, the square of the hypotenuse equals the sum of the
+    squares of the other two sides: a² + b² = c², where c is the side opposite
+    the right angle.
+  lean_reading: >-
+    For all points A, B and C of the Euclidean plane (EuclideanSpace ℝ (Fin 2)):
+    if the angle at C between A and B equals π/2, then the distance from B to C
+    squared plus the distance from A to C squared equals the distance from A to B
+    squared.
+
+categories: [euclidean_geometry, elementary_algebra]
+level: 2
+
+primary_proof: vectors
+proofs:
+  - id: vectors
+    title: Vector proof
+    style: explanatory
+    techniques: [vectors, algebraic_manipulation]
+    difficulty: 2
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [square_of_sum]
+
+wanted:
+  - "Converse of the Pythagorean theorem: if a² + b² = c², the angle opposite c is a right angle"
+  - "Law of cosines: c² = a² + b² − 2ab·cos γ (generalizes this theorem)"
+  - "Pythagorean triples: all whole-number solutions of a² + b² = c²"
+
+mathlib: [EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_iff_angle_eq_pi_div_two, norm_sub_sq_real, InnerProductGeometry.inner_eq_zero_iff_angle_eq_pi_div_two, dist_eq_norm_vsub]
+
+sources:
+  - url: https://proofwiki.org/wiki/Pythagoras%27s_Theorem
+    supports: statement (right triangle with hypotenuse c, a² + b² = c²) and the proof with four copies of the triangle in a square of side a + b
+  - url: https://en.wikipedia.org/wiki/Pythagorean_theorem
+    supports: statement, rearrangement proofs, and the inner product space version (‖v + w‖² = ‖v‖² + ‖w‖² for orthogonal v and w)
+
+review:
+  statement: pending
+  explanation: pending

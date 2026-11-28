@@ -10,4 +10,5 @@ Triangles, circles, polygons, angles, lengths and areas in the plane and space.
 
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
+| [Pythagorean theorem](../theorems/geometry/euclidean_geometry/pythagorean_theorem/README.md) | 2 | Euclidean geometry, Elementary algebra | In a right triangle, the square of the hypotenuse equals the sum of the squares of the other two sides: a² + b² = c², where c is the side opposite the right angle. |
 | [The angles of a triangle add up to 180°](../theorems/geometry/euclidean_geometry/triangle_angle_sum/README.md) | 2 | Euclidean geometry | In any triangle in the Euclidean plane, the three interior angles add up to 180° (π radians, two right angles). |

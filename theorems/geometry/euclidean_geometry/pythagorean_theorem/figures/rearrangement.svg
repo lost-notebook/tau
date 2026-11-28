@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 340" width="580" height="340" font-family="Helvetica, Arial, sans-serif">
+  <title>Two ways to fill a square of side a + b</title>
+  <desc>Two equal squares of side a + b. Left: four copies of the right triangle with legs a and b sit in the corners, leaving a tilted square of side c in the middle, area c squared. Right: the same four triangles are paired into two a by b rectangles, leaving a square of side a and a square of side b, areas a squared and b squared. Removing the four triangles from both squares shows a squared plus b squared equals c squared.</desc>
+  <rect width="580" height="340" fill="#ffffff"/>
+  <text x="290.0" y="30.0" text-anchor="middle" font-size="15" fill="#000" font-weight="bold">Two ways to fill a square of side a + b</text>
+  <polygon points="40.0,270.0 130.0,270.0 40.0,150.0" fill="#f2b880" fill-opacity="0.6" stroke="#000" stroke-width="1.5"/>
+  <polygon points="250.0,270.0 250.0,180.0 130.0,270.0" fill="#f2b880" fill-opacity="0.6" stroke="#000" stroke-width="1.5"/>
+  <polygon points="250.0,60.0 160.0,60.0 250.0,180.0" fill="#f2b880" fill-opacity="0.6" stroke="#000" stroke-width="1.5"/>
+  <polygon points="40.0,60.0 40.0,150.0 160.0,60.0" fill="#f2b880" fill-opacity="0.6" stroke="#000" stroke-width="1.5"/>
+  <polygon points="130.0,270.0 250.0,180.0 160.0,60.0 40.0,150.0" fill="#7fb3e0" fill-opacity="0.45" stroke="#000" stroke-width="1.5"/>
+  <text x="145.0" y="171.0" text-anchor="middle" font-size="22" fill="#000">c²</text>
+  <polygon points="330.0,270.0 420.0,270.0 420.0,180.0 330.0,180.0" fill="#7fb3e0" fill-opacity="0.45" stroke="#000" stroke-width="1.5"/>
+  <polygon points="420.0,180.0 540.0,180.0 540.0,60.0 420.0,60.0" fill="#7fb3e0" fill-opacity="0.45" stroke="#000" stroke-width="1.5"/>
+  <polygon points="420.0,270.0 540.0,270.0 540.0,180.0" fill="#f2b880" fill-opacity="0.6" stroke="#000" stroke-width="1.5"/>
+  <polygon points="420.0,270.0 540.0,180.0 420.0,180.0" fill="#f2b880" fill-opacity="0.6" stroke="#000" stroke-width="1.5"/>
+  <polygon points="330.0,180.0 420.0,180.0 420.0,60.0" fill="#f2b880" fill-opacity="0.6" stroke="#000" stroke-width="1.5"/>
+  <polygon points="330.0,180.0 420.0,60.0 330.0,60.0" fill="#f2b880" fill-opacity="0.6" stroke="#000" stroke-width="1.5"/>
+  <text x="375.0" y="232.0" text-anchor="middle" font-size="20" fill="#000">a²</text>
+  <text x="480.0" y="127.0" text-anchor="middle" font-size="22" fill="#000">b²</text>
+  <text x="85.0" y="290.0" text-anchor="middle" font-size="15" fill="#000" font-style="italic">a</text>
+  <text x="190.0" y="290.0" text-anchor="middle" font-size="15" fill="#000" font-style="italic">b</text>
+  <text x="375.0" y="290.0" text-anchor="middle" font-size="15" fill="#000" font-style="italic">a</text>
+  <text x="480.0" y="290.0" text-anchor="middle" font-size="15" fill="#000" font-style="italic">b</text>
+  <text x="153.0" y="235.0" text-anchor="middle" font-size="15" fill="#000" font-style="italic">c</text>
+  <text x="145.0" y="325.0" text-anchor="middle" font-size="14" fill="#000">4 triangles + c²</text>
+  <text x="435.0" y="325.0" text-anchor="middle" font-size="14" fill="#000">4 triangles + a² + b²</text>
+</svg>
