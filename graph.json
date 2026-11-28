@@ -720,6 +720,19 @@
       ]
     },
     {
+      "id": "picard_lindelof",
+      "title": "Picard–Lindelöf theorem",
+      "level": 6,
+      "categories": [
+        "differential_equations"
+      ],
+      "path": "theorems/analysis/differential_equations/picard_lindelof",
+      "status": "proven",
+      "proofs": [
+        "picard_iteration"
+      ]
+    },
+    {
       "id": "pigeonhole_principle",
       "title": "The pigeonhole principle",
       "level": 3,
@@ -1219,6 +1232,11 @@
       "source": "pascal_rule",
       "target": "card_powerset",
       "type": "related"
+    },
+    {
+      "source": "picard_lindelof",
+      "target": "banach_fixed_point_theorem",
+      "type": "uses"
     },
     {
       "source": "pythagorean_identity",

@@ -64,6 +64,7 @@ Mathlib states the theorem for its structure `ContractingWith K T` (with `K` a n
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
+- **Used by:** [Picard–Lindelöf theorem](../../../analysis/differential_equations/picard_lindelof/README.md)
 - **Wanted (not in the library yet):** Error estimate for the iteration: d(xₙ, p) ≤ Kⁿ / (1 − K) · d(x₀, x₁)
 - **Wanted (not in the library yet):** If some iterate Tⁿ of a map T on a complete metric space is a contraction, then T has a unique fixed point
 - **Wanted (not in the library yet):** Brouwer fixed-point theorem: every continuous map of a closed ball in ℝⁿ to itself has a fixed point

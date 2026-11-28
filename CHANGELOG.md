@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the Picard–Lindelöf theorem (Level 6); Level 6 complete
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/analysis/differential_equations/picard_lindelof/` (the first theorem under `differential_equations`); generated pages (including the new `categories/differential_equations.md`); `banach_fixed_point_theorem/README.md` (generated connections only); `ROADMAP.md` (its row, with the actual connection, and the "Fixed points" chain marked as built); `README.md` (status: Levels 0–6 complete, 73 theorems); `BACKLOG.md` (Level 6 done; the current batch is now Level 7A, and 7B still waits for the owner's approval)
+- **What:** Added `picard_lindelof`: for a Banach space E and f : ℝ → E → E that is K-Lipschitz in x, continuous in t and bounded by L on [t₀ − ε, t₀ + ε] × closedBall x₀ a with L · ε ≤ a, there is a curve α with α t₀ = x₀ that stays in the ball and has derivative f t (α t) within the interval, and every other such curve equals α on the interval. The explanatory Lean proof packages the hypotheses as Mathlib's `IsPicardLindelof`, takes Mathlib's complete space of L-Lipschitz curves and Picard map (`ODE.FunSpace.next`) with the estimate that some iterate Tⁿ is a contraction, gets the fixed point of Tⁿ from the library's Banach fixed-point theorem, shows that it is fixed by T, checks the derivative with the fundamental theorem of calculus, and proves uniqueness on each side of t₀ with Mathlib's Grönwall-based `ODE_solution_unique_of_mem_Icc_right`/`_left`. Includes a figure of the box with the cone of slopes ±L, and of the Picard iterates for x′ = 1 + x² approaching tan t.
+- **Why:** Last theorem of group 2 of the Level 6 roadmap; it completes Level 6 (19 of 19). Built on the `level-5` branch.
+- **Impact:** No id change. The planned connection `related: [banach_fixed_point_theorem]` becomes `uses: [banach_fixed_point_theorem]` (a real import), so the "Fixed points (Level 6)" chain `banach_fixed_point_theorem` → `picard_lindelof` is built and verified; `ROADMAP.md` records this. Statement choice: the local theorem on a time interval of length 2ε fixed in advance through L · ε ≤ a (as in the rectangle form with Mh ≤ k), in a Banach space; uniqueness is stated among solutions that stay in the ball (that solutions cannot leave it is listed under `wanted`). The complete space of curves, the contraction estimate, the fundamental theorem of calculus and Grönwall's inequality are Mathlib building blocks; the README's table says so. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the strong law of large numbers (Level 6)
 
 - **Type:** theorem

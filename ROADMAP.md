@@ -125,7 +125,7 @@ Some of these form natural chains. They will be used later to test that the conn
 - **Calculus:** `product_rule` → `derivative_of_power`, and `mean_value_theorem` → `fundamental_theorem_of_calculus`. ✅ Built and verified in Level 4.
 - **Groups into number theory (Level 5):** `lagrange_theorem` → `euler_totient_theorem`, which generalizes `fermat_little_theorem`. ✅ Built and verified: the Euler's theorem proof imports the library's Lagrange's theorem.
 - **Completeness of the reals (Level 5):** `bolzano_weierstrass` → `extreme_value_theorem`, the fact behind Rolle's theorem and so behind `mean_value_theorem`; `heine_borel` gives the same compactness in topological form. ✅ Built and verified: the extreme value theorem proof imports the library's Bolzano–Weierstrass theorem. `extreme_value_theorem` is *related* to `mean_value_theorem` (the mean value theorem proof takes Rolle's theorem from Mathlib), and `heine_borel` is *related* to `bolzano_weierstrass`: it is proved directly with open covers.
-- **Fixed points (Level 6):** `banach_fixed_point_theorem` → `picard_lindelof`.
+- **Fixed points (Level 6):** `banach_fixed_point_theorem` → `picard_lindelof`. ✅ Built and verified: the Picard–Lindelöf proof imports the library's Banach fixed-point theorem and applies it to an iterate of the Picard map.
 - **Additive combinatorics (Level 7A):** `szemeredi_regularity_lemma` → `corners_theorem` → `roth_theorem_3ap`.
 - **Fermat (Levels 2 → 7):** `pythagorean_theorem` → `fermat_last_theorem_four` → `fermat_last_theorem_three` → `fermat_last_theorem` (7B).
 
@@ -148,7 +148,7 @@ Graduate algebra, analysis, topology, probability, combinatorics and number theo
 | Baire category theorem | `baire_category_theorem` | `general_topology` | related `reals_uncountable` | [done](theorems/topology/general_topology/baire_category_theorem/) |
 | Tychonoff's theorem: a product of compact spaces is compact | `tychonoff_theorem` | `general_topology` | related `heine_borel` | [done](theorems/topology/general_topology/tychonoff_theorem/) |
 | Hahn–Banach theorem | `hahn_banach_theorem` | `functional_analysis` | | [done](theorems/analysis/functional_analysis/hahn_banach_theorem/) |
-| Picard–Lindelöf theorem: existence and uniqueness of solutions of ODEs | `picard_lindelof` | `differential_equations` | related `banach_fixed_point_theorem` | planned |
+| Picard–Lindelöf theorem: existence and uniqueness of solutions of ODEs | `picard_lindelof` | `differential_equations` | uses `banach_fixed_point_theorem` | [done](theorems/analysis/differential_equations/picard_lindelof/) |
 | Strong law of large numbers | `strong_law_of_large_numbers` | `probability` | | [done](theorems/probability_statistics/probability/strong_law_of_large_numbers/) |
 | Hall's marriage theorem | `hall_marriage_theorem` | `combinatorial_structures`, `graph_theory` | related `pigeonhole_principle` | [done](theorems/combinatorics/combinatorial_structures/hall_marriage_theorem/) |
 | Fermat's theorem on sums of two squares: a prime p ≢ 3 (mod 4) is a sum of two squares | `fermat_two_squares` | `diophantine_equations`, `elementary_number_theory` | uses `wilson_theorem`, `pigeonhole_principle`; related `infinitely_many_primes_3_mod_4` | [done](theorems/number_theory/diophantine_equations/fermat_two_squares/) |

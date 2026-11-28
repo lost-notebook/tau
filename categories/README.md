@@ -50,7 +50,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 - [Complex analysis](complex_analysis.md) (3)
 - [Measure and integration](measure_theory.md) (1)
 - [Functional analysis](functional_analysis.md) (3)
-- Differential equations (0)
+- [Differential equations](differential_equations.md) (1)
 - Special functions (0)
 
 ## Combinatorics

@@ -1,0 +1,63 @@
+id: picard_lindelof
+title: Picard–Lindelöf theorem
+aliases: ["Picard-Lindelöf theorem", "Picard–Lindelof theorem", "Cauchy–Lipschitz theorem", "Picard's existence theorem", "existence and uniqueness theorem for ODEs"]
+status: proven
+
+statement:
+  informal: >-
+    Let f(t, x) be continuous in t, Lipschitz in x with a constant K, and
+    bounded by L on the box |t − t₀| ≤ ε, ‖x − x₀‖ ≤ a, where L·ε ≤ a. Then
+    the initial value problem x′(t) = f(t, x(t)), x(t₀) = x₀ has a solution
+    on [t₀ − ε, t₀ + ε] that stays in the ball ‖x − x₀‖ ≤ a, and any two such
+    solutions are equal.
+  lean_reading: >-
+    For every type E that is a complete normed vector space over the real
+    numbers (a Banach space), every function f from ℝ × E to E (written
+    f t x), every real t₀, every point x₀ of E, and all real numbers ε, a, L,
+    K with 0 < ε, 0 ≤ a and 0 ≤ K: suppose that for every t in the closed
+    interval [t₀ − ε, t₀ + ε] and all x, y in the closed ball of radius a
+    around x₀, ‖f t x − f t y‖ ≤ K · ‖x − y‖; that for every x in that ball,
+    t ↦ f t x is continuous on the interval; that ‖f t x‖ ≤ L for t in the
+    interval and x in the ball; and that L · ε ≤ a. Then there is a function
+    α from ℝ to E with α t₀ = x₀ such that for every t in the interval, α t
+    lies in the ball and α has derivative f t (α t) at t within the interval
+    (one-sided at the two endpoints); and every function β from ℝ to E with
+    β t₀ = x₀ that has the same two properties on the interval equals α at
+    every t of the interval.
+
+categories: [differential_equations]
+level: 6
+
+primary_proof: picard_iteration
+proofs:
+  - id: picard_iteration
+    title: Proof by Picard iteration and the contraction mapping theorem
+    style: explanatory
+    techniques: [construction]
+    difficulty: 4
+
+relations:
+  uses: [banach_fixed_point_theorem]
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Peano existence theorem: if f is only continuous, the initial value problem has a solution (not necessarily unique)"
+  - "Grönwall's inequality: if u(t) ≤ C + K ∫ u, then u(t) ≤ C e^{K(t − t₀)}"
+  - "A solution of x′ = f(t, x) with |f| ≤ L stays within distance L|t − t₀| of x₀"
+  - "Existence of a unique maximal solution of an initial value problem with a locally Lipschitz vector field"
+
+mathlib: [IsPicardLindelof, IsPicardLindelof.exists_eq_forall_mem_Icc_hasDerivWithinAt, ODE.FunSpace, ODE.FunSpace.next, ODE.FunSpace.exists_contractingWith_iterate_next, ODE.FunSpace.dist_iterate_next_apply_le, ODE.hasDerivWithinAt_picard_Icc, ODE_solution_unique_of_mem_Icc_right, ODE_solution_unique_of_mem_Icc_left]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Picard%E2%80%93Lindel%C3%B6f_theorem
+    supports: statement (f continuous in t and Lipschitz in y with a constant independent of t gives a unique solution on [t₀ − ε, t₀ + ε]), the proof by the integral equation and the Banach fixed-point theorem with the uniform norm, the estimate ‖Γᵐφ₁(t) − Γᵐφ₂(t)‖ ≤ Lᵐ|t − t₀|ᵐ/m! ‖φ₁ − φ₂‖ making an iterate a contraction, the interval min{a, b/M}, the Picard iterates for y′ = 1 + y² converging to tan t, the non-uniqueness example y′ = y^(2/3), the comparison with Peano's theorem, and the names (Picard, Lindelöf, Lipschitz, Cauchy; Picard iteration; Lindelöf 1894 generalizing an earlier approach of Picard)
+  - url: https://proofwiki.org/wiki/Picard%27s_Existence_Theorem
+    supports: statement on a rectangle |x − a| ≤ h, |y − b| ≤ k with |f| < M, a Lipschitz condition in y and Mh ≤ k (one and only one solution with y(a) = b), the proof with the successive approximations y₀ = b, yₙ₊₁ = b + ∫ f(t, yₙ(t)) dt, the uniqueness argument, and the other names (Picard–Lindelöf theorem, Cauchy–Lipschitz theorem)
+
+review:
+  statement: pending
+  explanation: pending
