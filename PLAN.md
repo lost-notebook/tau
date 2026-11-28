@@ -46,6 +46,7 @@ Existing Lean datasets (Mathlib, Lean Workbook, miniF2F, PutnamBench, Compfiles,
 ```
 AGENTS.md                ← rules every agent follows (CLAUDE.md points here)
 PLAN.md                  ← this file
+ROADMAP.md               ← every planned topic and theorem, by level
 BACKLOG.md               ← theorems planned next
 CHANGELOG.md             ← every change, explained (newest first)
 CONTRIBUTING.md          ← short human guide

@@ -1,0 +1,105 @@
+# Roadmap
+
+The topics and theorems LeanBook plans to cover, from easy to hard, grouped by [level](docs/categorization.md#4-levels).
+
+This list will change. New ideas can be added at any time: place each one under the level it belongs to (see the rules below), not at the end of the list. The level describes how much background a reader needs; it does not force an order of work.
+
+## How to add or change an entry
+
+1. **Pick its level** using the level table in [`docs/categorization.md`](docs/categorization.md#4-levels). If unsure between two levels, pick the higher one.
+2. **Add a row to that level's table**, in the position that makes sense next to related theorems.
+3. **Give it a planned id** following the id rules in `docs/categorization.md`. This becomes its permanent id when it is added to the library. Entries have no running numbers, so inserting a new one never renumbers the others.
+4. **Fill in its areas** using area ids from [`taxonomy.yaml`](taxonomy.yaml), the main area first.
+5. **Record the change** in [`CHANGELOG.md`](CHANGELOG.md).
+
+One row is one theorem. If an idea contains two results (e.g. "even + even and odd + odd"), give each its own row.
+
+**Status values:** `planned` → `in progress` → `done` (link to the theorem folder).
+
+## Level 0: Foundations
+
+Logic and sets.
+
+| Theorem | Planned id | Areas | Connects to | Status |
+|---|---|---|---|---|
+| De Morgan's laws: "not (A and B)" = "not A or not B" | `de_morgan_laws` | `logic` | | planned |
+| A statement is equivalent to its contrapositive | `contrapositive_equivalence` | `logic` | | planned |
+| The composition of two one-to-one functions is one-to-one | `injective_comp` | `set_theory` | | planned |
+| A set with n elements has 2ⁿ subsets | `card_powerset` | `set_theory`, `enumerative_combinatorics` | | planned |
+
+## Level 1: Arithmetic
+
+Elementary number theory.
+
+| Theorem | Planned id | Areas | Connects to | Status |
+|---|---|---|---|---|
+| The sum of two even numbers is even | `even_add_even` | `elementary_number_theory` | | planned |
+| The sum of two odd numbers is even | `odd_add_odd` | `elementary_number_theory` | | planned |
+| If a divides b and b divides c, then a divides c | `dvd_trans` | `elementary_number_theory` | | planned |
+| Every number greater than 1 has a prime factor | `exists_prime_factor` | `elementary_number_theory` | | planned |
+| There are infinitely many primes | `infinitely_many_primes` | `elementary_number_theory` | uses `exists_prime_factor` | planned |
+| √2 is irrational | `sqrt_two_irrational` | `elementary_number_theory` | | planned |
+| Euclid's lemma: if a prime divides ab, it divides a or b | `euclid_lemma` | `elementary_number_theory` | uses `bezout_identity` | planned |
+| Bézout's identity: gcd(a, b) = ax + by for some integers x, y | `bezout_identity` | `elementary_number_theory` | | planned |
+| Fundamental theorem of arithmetic: every number factors uniquely into primes | `fundamental_theorem_of_arithmetic` | `elementary_number_theory` | uses `exists_prime_factor`, `euclid_lemma` | planned |
+
+## Level 2: School mathematics
+
+Algebra, geometry, inequalities.
+
+| Theorem | Planned id | Areas | Connects to | Status |
+|---|---|---|---|---|
+| (a + b)² = a² + 2ab + b² | `square_of_sum` | `elementary_algebra` | | planned |
+| a² − b² = (a + b)(a − b) | `difference_of_squares` | `elementary_algebra` | | planned |
+| 1 + 2 + … + n = n(n + 1)/2 | `sum_first_n_naturals` | `sequences_and_series`, `elementary_algebra` | | planned |
+| 1 + 3 + 5 + … + (2n − 1) = n² | `sum_first_n_odds` | `sequences_and_series`, `elementary_algebra` | related `sum_first_n_naturals` | planned |
+| The quadratic formula | `quadratic_formula` | `elementary_algebra`, `polynomials` | uses `square_of_sum` | planned |
+| AM–GM for two numbers: (a + b)/2 ≥ √(ab) | `am_gm_two` | `inequalities` | uses `square_of_sum` | planned |
+| Triangle inequality: \|a + b\| ≤ \|a\| + \|b\| | `triangle_inequality_real` | `inequalities` | | planned |
+| The angles of a triangle add up to 180° | `triangle_angle_sum` | `euclidean_geometry` | | planned |
+| The Pythagorean theorem | `pythagorean_theorem` | `euclidean_geometry`, `elementary_algebra` | uses `square_of_sum` | planned |
+
+## Level 3: Pre-university
+
+Series, counting, trigonometry.
+
+| Theorem | Planned id | Areas | Connects to | Status |
+|---|---|---|---|---|
+| Sum of a geometric series | `geometric_series_sum` | `sequences_and_series` | related `sum_first_n_naturals` | planned |
+| The binomial theorem | `binomial_theorem` | `enumerative_combinatorics`, `elementary_algebra` | generalizes `square_of_sum`; uses `pascal_rule` | planned |
+| Pascal's rule: C(n, k) = C(n−1, k−1) + C(n−1, k) | `pascal_rule` | `enumerative_combinatorics` | | planned |
+| The pigeonhole principle | `pigeonhole_principle` | `enumerative_combinatorics` | | planned |
+| sin²x + cos²x = 1 | `pythagorean_identity` | `trigonometry` | related `pythagorean_theorem` | planned |
+| Law of cosines | `law_of_cosines` | `euclidean_geometry`, `trigonometry` | generalizes `pythagorean_theorem` | planned |
+| Cauchy–Schwarz inequality | `cauchy_schwarz_inequality` | `inequalities`, `linear_algebra` | related `am_gm_two` | planned |
+| Fermat's little theorem | `fermat_little_theorem` | `elementary_number_theory` | uses `euclid_lemma` | planned |
+
+## Level 4: Undergraduate core
+
+Calculus, discrete mathematics.
+
+| Theorem | Planned id | Areas | Connects to | Status |
+|---|---|---|---|---|
+| The derivative of xⁿ is nxⁿ⁻¹ | `derivative_of_power` | `real_analysis` | uses `binomial_theorem` | planned |
+| The product rule for derivatives | `product_rule` | `real_analysis` | | planned |
+| Mean value theorem | `mean_value_theorem` | `real_analysis` | | planned |
+| Fundamental theorem of calculus | `fundamental_theorem_of_calculus` | `real_analysis` | uses `mean_value_theorem` | planned |
+| The harmonic series 1 + ½ + ⅓ + … diverges | `harmonic_series_diverges` | `sequences_and_series` | | planned |
+| e is irrational | `e_irrational` | `elementary_number_theory`, `real_analysis` | related `sqrt_two_irrational` | planned |
+| Handshake lemma: the sum of all vertex degrees in a graph is even | `handshake_lemma` | `graph_theory` | | planned |
+| The real numbers are uncountable (Cantor's diagonal argument) | `reals_uncountable` | `set_theory` | | planned |
+
+The "Connects to" column shows the planned links. They will be confirmed when each theorem is written, because the actual proof decides what it uses.
+
+## Chains to test
+
+Some of these form natural chains. They will be used later to test that the connections between theorems work:
+
+- **Primes:** `exists_prime_factor` → `infinitely_many_primes`, and `bezout_identity` → `euclid_lemma` → `fundamental_theorem_of_arithmetic` (which also uses `exists_prime_factor`)
+- **Algebra into geometry:** `square_of_sum` → `pythagorean_theorem` → `law_of_cosines`
+- **Sums into series:** `sum_first_n_naturals` → `geometric_series_sum`
+- **Algebra into counting into calculus:** `square_of_sum` → `binomial_theorem` → `derivative_of_power`
+
+## Levels 5 to 7
+
+Levels 5 to 7 (upper undergraduate, graduate and research) will be added later, once the format has been tested on the easier material above.

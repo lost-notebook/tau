@@ -22,5 +22,6 @@ Contributions are made with an AI coding agent (Claude Code, Codex, …). Clone 
 | [`taxonomy.yaml`](taxonomy.yaml) | Allowed categories, techniques, levels, relations |
 | [`sources.yaml`](sources.yaml) | Websites agents may use and cite |
 | [`docs/`](docs/) | Categorization, Lean conventions, writing guide, review checklist |
+| [`ROADMAP.md`](ROADMAP.md) | Every topic and theorem planned, easy to hard, by level |
 | [`BACKLOG.md`](BACKLOG.md) | Theorems planned next |
 | [`CHANGELOG.md`](CHANGELOG.md) | Every change, with what and why |

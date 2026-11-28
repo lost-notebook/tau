@@ -2,6 +2,15 @@
 
 Every change to LeanBook, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add roadmap for levels 0–4
+
+- **Type:** docs
+- **Changed:** `ROADMAP.md`, `README.md`, `PLAN.md`, `BACKLOG.md`
+- **What:** Added `ROADMAP.md` listing 38 planned theorems across levels 0–4, each with a planned id, areas, planned connections and status, plus rules for adding new entries at the right level and the chains to test. Linked it from `README.md`, `PLAN.md` and `BACKLOG.md`.
+- **Why:** The owner wants one place listing the topics to cover, easy to hard, which can grow as new ideas come up.
+- **Impact:** `BACKLOG.md`'s first batch will be chosen from this roadmap. Levels 5–7 are still to be added.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add change-tracking rule
 
 - **Type:** docs
