@@ -1,0 +1,21 @@
+# Changelog
+
+Every change to LeanBook, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
+
+## 2026-11-28: Add change-tracking rule
+
+- **Type:** docs
+- **Changed:** `AGENTS.md`, `CHANGELOG.md`, `PLAN.md`
+- **What:** Added hard rule 11 and a "Recording changes" section to `AGENTS.md`, with an entry format. Created this changelog and added it to the layout in `PLAN.md`.
+- **Why:** The owner wants every change explained so the project's history can be tracked properly.
+- **Impact:** All future changes must include a changelog entry.
+- **By:** Owner, via Claude Code
+
+## 2026-11-28: Initial design documents
+
+- **Type:** docs
+- **Changed:** `PLAN.md`, `AGENTS.md`, `CLAUDE.md`, `README.md`, `CONTRIBUTING.md`, `BACKLOG.md`, `taxonomy.yaml`, `sources.yaml`, `docs/`, `templates/`, `.gitignore`
+- **What:** Created the project plan, agent rules, categorization rules, Lean conventions, writing guide, review checklist, taxonomy (v1), source allowlist (v1), and templates for theorems and proofs.
+- **Why:** Phase 0 of the plan: agree on structure and conventions before any theorems are added.
+- **Impact:** None (first version).
+- **By:** Owner, via Claude Code
