@@ -12,7 +12,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 
 ## Number theory
 
-- [Elementary number theory](elementary_number_theory.md) (11)
+- [Elementary number theory](elementary_number_theory.md) (12)
 - Diophantine equations (0)
 - Analytic number theory (0)
 - Algebraic number theory (0)
@@ -22,7 +22,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 - [Elementary algebra](elementary_algebra.md) (7)
 - [Polynomials](polynomials.md) (1)
 - [Linear algebra](linear_algebra.md) (1)
-- [Group theory](group_theory.md) (1)
+- [Group theory](group_theory.md) (2)
 - Rings and modules (0)
 - Field theory (0)
 - Order and lattices (0)

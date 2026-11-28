@@ -11,3 +11,9 @@ Groups, subgroups, homomorphisms, actions.
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
 | [Lagrange's theorem](../theorems/algebra/group_theory/lagrange_theorem/README.md) | 5 | Group theory | If H is a subgroup of a finite group G, then the number of elements of H divides the number of elements of G. |
+
+## Also related to this area
+
+| Theorem | Level | Areas | Statement |
+|---|---|---|---|
+| [Euler's theorem](../theorems/number_theory/elementary_number_theory/euler_totient_theorem/README.md) | 5 | Elementary number theory, Group theory | If a and n are coprime positive integers, then a^φ(n) ≡ 1 (mod n), where φ(n), Euler's totient, is the number of integers from 1 to n that are coprime to n. |

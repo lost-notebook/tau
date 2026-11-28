@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Euler's theorem (Level 5)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/elementary_number_theory/euler_totient_theorem/`; generated pages; `lagrange_theorem/README.md` and `fermat_little_theorem/README.md` (generated connections only); `ROADMAP.md` (its row, and the "groups into number theory" chain marked built); `README.md`
+- **What:** Added `euler_totient_theorem`: for all natural numbers n and a with gcd(a, n) = 1, `a ^ Nat.totient n ≡ 1 [MOD n]`. The explanatory Lean proof works in the group of units `(ZMod n)ˣ`, which has φ(n) elements: the powers of a form a subgroup with `orderOf a` elements, so the library's Lagrange's theorem (imported) gives orderOf a ∣ φ(n), hence a^φ(n) = 1. Explained with a table of a⁴ mod 10 instead of a diagram.
+- **Why:** Next Level 5 theorem of the roadmap. Built on the `level-5` branch.
+- **Impact:** No id change. Confirms both planned connections: `uses: [lagrange_theorem]` (a real import, the first Level 5 chain "groups into number theory") and `generalizes: [fermat_little_theorem]`. Statement choice: no hypothesis n ≥ 1 is needed (n = 0 gives a⁰ = 1, n = 1 makes every congruence true); explained in the README. `fermat_little_theorem`'s `wanted` list still names Euler's theorem; that hand-written entry is left for the maintainers to remove. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Lagrange's theorem (Level 5)
 
 - **Type:** theorem

@@ -161,6 +161,20 @@
       ]
     },
     {
+      "id": "euler_totient_theorem",
+      "title": "Euler's theorem",
+      "level": 5,
+      "categories": [
+        "elementary_number_theory",
+        "group_theory"
+      ],
+      "path": "theorems/number_theory/elementary_number_theory/euler_totient_theorem",
+      "status": "proven",
+      "proofs": [
+        "lagrange_units"
+      ]
+    },
+    {
       "id": "even_add_even",
       "title": "The sum of two even numbers is even",
       "level": 1,
@@ -567,6 +581,16 @@
       "source": "euclid_lemma",
       "target": "bezout_identity",
       "type": "uses"
+    },
+    {
+      "source": "euler_totient_theorem",
+      "target": "lagrange_theorem",
+      "type": "uses"
+    },
+    {
+      "source": "euler_totient_theorem",
+      "target": "fermat_little_theorem",
+      "type": "generalizes"
     },
     {
       "source": "exists_prime_factor",

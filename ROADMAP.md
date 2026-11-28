@@ -98,7 +98,7 @@ Abstract algebra, number theory, real analysis, topology.
 | Lagrange's theorem: the order of a subgroup divides the order of the group | `lagrange_theorem` | `group_theory` | related `fermat_little_theorem` | [done](theorems/algebra/group_theory/lagrange_theorem/) |
 | Cayley's theorem: every group is a group of permutations | `cayley_theorem` | `group_theory` | | planned |
 | First isomorphism theorem for groups | `first_isomorphism_theorem` | `group_theory` | | planned |
-| Euler's theorem: a^φ(n) ≡ 1 (mod n) when gcd(a, n) = 1 | `euler_totient_theorem` | `elementary_number_theory`, `group_theory` | generalizes `fermat_little_theorem`; uses `lagrange_theorem` | planned |
+| Euler's theorem: a^φ(n) ≡ 1 (mod n) when gcd(a, n) = 1 | `euler_totient_theorem` | `elementary_number_theory`, `group_theory` | generalizes `fermat_little_theorem`; uses `lagrange_theorem` | [done](theorems/number_theory/elementary_number_theory/euler_totient_theorem/) |
 | Wilson's theorem: (p − 1)! ≡ −1 (mod p) for every prime p | `wilson_theorem` | `elementary_number_theory` | related `fermat_little_theorem` | planned |
 | Chinese remainder theorem | `chinese_remainder_theorem` | `elementary_number_theory`, `ring_theory` | uses `bezout_identity` | planned |
 | There are infinitely many primes of the form 4k + 3 | `infinitely_many_primes_3_mod_4` | `elementary_number_theory` | related `infinitely_many_primes` | planned |
@@ -123,7 +123,7 @@ Some of these form natural chains. They will be used later to test that the conn
 - **Sums into series:** `sum_first_n_naturals` → `geometric_series_sum`. In Level 3 this is only a *related* link: the telescoping proof of `geometric_series_sum` doesn't need the earlier sum.
 - **Algebra into counting into calculus:** `square_of_sum` → `binomial_theorem` → `derivative_of_power`. In Level 3, `binomial_theorem` *generalizes* `square_of_sum` (n = 2) and *uses* `pascal_rule` through a real import; `fermat_little_theorem` uses `binomial_theorem` and `euclid_lemma`. ✅ `pascal_rule` → `binomial_theorem` → `fermat_little_theorem` built and verified. In Level 4, `derivative_of_power` was proved by induction with `product_rule` instead, so the link from `binomial_theorem` is recorded under `wanted`.
 - **Calculus:** `product_rule` → `derivative_of_power`, and `mean_value_theorem` → `fundamental_theorem_of_calculus`. ✅ Built and verified in Level 4.
-- **Groups into number theory (Level 5):** `lagrange_theorem` → `euler_totient_theorem`, which generalizes `fermat_little_theorem`.
+- **Groups into number theory (Level 5):** `lagrange_theorem` → `euler_totient_theorem`, which generalizes `fermat_little_theorem`. ✅ Built and verified: the Euler's theorem proof imports the library's Lagrange's theorem.
 - **Completeness of the reals (Level 5):** `bolzano_weierstrass` → `extreme_value_theorem`, the fact behind Rolle's theorem and so behind `mean_value_theorem`; `heine_borel` gives the same compactness in topological form.
 
 ## Levels 6 and 7

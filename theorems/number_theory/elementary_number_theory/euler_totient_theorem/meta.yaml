@@ -1,0 +1,51 @@
+id: euler_totient_theorem
+title: Euler's theorem
+aliases: ["Euler's totient theorem", "Fermat–Euler theorem", "Euler–Fermat theorem", "a^φ(n) ≡ 1 (mod n)"]
+status: proven
+
+statement:
+  informal: >-
+    If a and n are coprime positive integers, then a^φ(n) ≡ 1 (mod n), where
+    φ(n), Euler's totient, is the number of integers from 1 to n that are
+    coprime to n.
+  lean_reading: >-
+    For all natural numbers n and a: if gcd(a, n) = 1 (Nat.Coprime a n), then
+    a raised to the power Nat.totient n leaves the same remainder as 1 when
+    divided by n (a ^ φ(n) ≡ 1 [MOD n], Mathlib's Nat.ModEq). Nat.totient n is
+    the number of natural numbers less than n that are coprime to n.
+
+categories: [elementary_number_theory, group_theory]
+level: 5
+
+primary_proof: lagrange_units
+proofs:
+  - id: lagrange_units
+    title: Lagrange's theorem in the group of units proof
+    style: explanatory
+    techniques: [direct]
+    difficulty: 3
+
+relations:
+  uses: [lagrange_theorem]
+  generalizes: [fermat_little_theorem]
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "The group of units of the integers modulo n has φ(n) elements"
+  - "Carmichael's theorem: a^λ(n) ≡ 1 (mod n), with the Carmichael function λ"
+  - "Correctness of RSA encryption"
+
+mathlib: [Nat.ModEq.pow_totient, ZMod.pow_totient, ZMod.card_units_eq_totient, ZMod.unitOfCoprime, Nat.card_zpowers, orderOf_dvd_iff_pow_eq_one, ZMod.natCast_eq_natCast_iff]
+
+sources:
+  - url: https://proofwiki.org/wiki/Euler%27s_Theorem_(Number_Theory)
+    supports: statement (for coprime a and m, a^φ(m) ≡ 1 mod m) and the proof that the order of the residue class of a divides φ(m), the order of the group of reduced residues
+  - url: https://en.wikipedia.org/wiki/Euler%27s_theorem
+    supports: statement, the group-theory proof with Lagrange's theorem (the powers of a form a subgroup whose order divides φ(n)), Fermat's little theorem as the case of a prime n, Euler's 1763 paper, use for reducing large powers and in RSA
+
+review:
+  statement: pending
+  explanation: pending
