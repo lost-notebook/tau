@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the spectral theorem (Level 6)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/algebra/linear_algebra/spectral_theorem/` (the first theorem listed under `functional_analysis`); generated pages (including the new `categories/functional_analysis.md`); `cayley_hamilton/README.md` (generated connections only); `ROADMAP.md`; `README.md`
+- **What:** Added `spectral_theorem`: for 𝕜 = ℝ or ℂ (`RCLike`), a finite-dimensional inner product space E over 𝕜 and a symmetric linear map T : E → E, there are an orthonormal basis b of E indexed by `Fin (finrank 𝕜 E)` and real numbers μ with T (b i) = μ i • b i. The README explains the proof with orthogonal eigenspaces: eigenvalues are real, eigenspaces are perpendicular, an eigenvector exists at the maximum of ⟨Tx, x⟩ on the unit sphere, so the perpendicular complement of all eigenspaces is invariant and must be zero. The Lean proof applies Mathlib's `LinearMap.IsSymmetric.eigenvectorBasis`. Includes a figure of the symmetric matrix (2 1; 1 2) turning the unit circle into an ellipse along its eigenvectors.
+- **Why:** Next Level 6 theorem of the roadmap (group 1). Built on the `level-5` branch.
+- **Impact:** No id change. Confirms the planned connection `related: [cayley_hamilton]`. Style is `mathlib`, stated at the top of the proof README (for the existence of an eigenvector Mathlib uses Lagrange multipliers instead of the Cauchy–Schwarz argument in the README; the table says so). Statement choice: linear maps on an abstract inner product space over ℝ or ℂ, with real eigenvalues built into the statement; the matrix form is explained in the README. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Hilbert's Nullstellensatz (Level 6)
 
 - **Type:** theorem

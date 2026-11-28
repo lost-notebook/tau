@@ -11,6 +11,7 @@ Vectors, matrices, determinants, eigenvalues.
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
 | [Cayley–Hamilton theorem](../theorems/algebra/linear_algebra/cayley_hamilton/README.md) | 5 | Linear algebra | Every square matrix A over a commutative ring satisfies its own characteristic equation: if p(t) = det(t·I − A) is the characteristic polynomial of A, then p(A) is the zero matrix. |
+| [Spectral theorem](../theorems/algebra/linear_algebra/spectral_theorem/README.md) | 6 | Linear algebra, Functional analysis | A self-adjoint (symmetric) linear map T on a finite-dimensional real or complex inner product space has an orthonormal basis of eigenvectors, and all its eigenvalues are real. For matrices, a real symmetric matrix can be written as Q D Qᵀ with Q orthogonal and D real diagonal. |
 
 ## Also related to this area
 

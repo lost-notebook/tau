@@ -64,6 +64,7 @@ The case $n = 0$ is allowed and harmless: there is only one $0 \times 0$ matrix,
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
+- **Related:** [Spectral theorem](../spectral_theorem/README.md)
 - **Wanted (not in the library yet):** The adjugate identity: adj(M) · M = M · adj(M) = det(M) · I for every square matrix M over a commutative ring
 - **Wanted (not in the library yet):** The characteristic polynomial of an n × n matrix has degree n, with coefficients −trace(A) at tⁿ⁻¹ and (−1)ⁿ det(A) at t⁰
 - **Wanted (not in the library yet):** Over a field, the minimal polynomial of a matrix divides its characteristic polynomial

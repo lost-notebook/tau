@@ -680,6 +680,20 @@
       ]
     },
     {
+      "id": "spectral_theorem",
+      "title": "Spectral theorem",
+      "level": 6,
+      "categories": [
+        "linear_algebra",
+        "functional_analysis"
+      ],
+      "path": "theorems/algebra/linear_algebra/spectral_theorem",
+      "status": "proven",
+      "proofs": [
+        "eigenspaces"
+      ]
+    },
+    {
       "id": "sqrt_two_irrational",
       "title": "√2 is irrational",
       "level": 1,
@@ -1015,6 +1029,11 @@
     {
       "source": "quadratic_reciprocity",
       "target": "fermat_little_theorem",
+      "type": "related"
+    },
+    {
+      "source": "spectral_theorem",
+      "target": "cayley_hamilton",
       "type": "related"
     },
     {

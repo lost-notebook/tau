@@ -1,0 +1,56 @@
+id: spectral_theorem
+title: Spectral theorem
+aliases: ["spectral theorem for self-adjoint operators", "spectral theorem for symmetric matrices", "spectral theorem for Hermitian matrices", "principal axis theorem", "symmetric matrices are orthogonally diagonalizable"]
+status: proven
+
+statement:
+  informal: >-
+    A self-adjoint (symmetric) linear map T on a finite-dimensional real or
+    complex inner product space has an orthonormal basis of eigenvectors, and
+    all its eigenvalues are real. For matrices, a real symmetric matrix can be
+    written as Q D Qᵀ with Q orthogonal and D real diagonal.
+  lean_reading: >-
+    For all types 𝕜 and E (in the lowest universe), where 𝕜 is ℝ or ℂ (an
+    RCLike field) and E is a normed vector space over 𝕜 whose norm comes from
+    an inner product and which is finite-dimensional, and for every 𝕜-linear
+    map T from E to E that is symmetric (⟪T x, y⟫ = ⟪x, T y⟫ for all x and y):
+    there exist an orthonormal basis b of E indexed by Fin n, where n is the
+    dimension of E over 𝕜, and a list μ of n real numbers, such that for every
+    index i, T (b i) equals the real number μ i (viewed in 𝕜) times b i.
+
+categories: [linear_algebra, functional_analysis]
+level: 6
+
+primary_proof: eigenspaces
+proofs:
+  - id: eigenspaces
+    title: Proof with orthogonal eigenspaces
+    style: mathlib
+    techniques: [extremal_principle, contradiction]
+    difficulty: 4
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [cayley_hamilton]
+
+wanted:
+  - "Spectral theorem for normal operators: a complex linear map that commutes with its adjoint has an orthonormal basis of eigenvectors"
+  - "Spectral theorem for compact self-adjoint operators on Hilbert spaces"
+  - "Courant–Fischer min-max theorem for the eigenvalues of a symmetric matrix"
+  - "A real symmetric matrix is positive definite exactly when all its eigenvalues are positive"
+
+mathlib: [LinearMap.IsSymmetric.eigenvectorBasis, LinearMap.IsSymmetric.eigenvalues, LinearMap.IsSymmetric.apply_eigenvectorBasis, LinearMap.IsSymmetric.conj_eigenvalue_eq_self, LinearMap.IsSymmetric.orthogonalFamily_eigenspaces, LinearMap.IsSymmetric.orthogonalComplement_iSup_eigenspaces_invariant, LinearMap.IsSymmetric.orthogonalComplement_iSup_eigenspaces_eq_bot, LinearMap.IsSymmetric.hasEigenvalue_iSup_of_finiteDimensional, IsSelfAdjoint.hasEigenvector_of_isMaxOn, Matrix.IsHermitian.spectral_theorem]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Spectral_theorem
+    supports: statement (a Hermitian map on a finite-dimensional inner product space has an orthonormal basis of eigenvectors, and its eigenvalues are real), the proof (eigenvalues real; the orthogonal complement of an eigenvector is invariant; induction), the maximization argument for the existence of an eigenvector, the generalizations to compact and bounded self-adjoint operators, and the history (Cauchy for symmetric matrices, von Neumann's generalization)
+  - url: https://proofwiki.org/wiki/Spectral_Theorem_for_Real_Symmetric_Matrices
+    supports: the matrix form (a real square matrix is symmetric exactly when it can be written U D Uᵀ with U orthogonal and D real diagonal)
+
+review:
+  statement: pending
+  explanation: pending
