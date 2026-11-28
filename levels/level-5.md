@@ -8,6 +8,7 @@ Abstract algebra, real analysis, topology, number theory courses.
 
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
+| [Basel problem](../theorems/analysis/sequences_and_series/basel_problem/README.md) | 5 | Sequences and series | The series 1 + 1/2² + 1/3² + 1/4² + ⋯ of the reciprocals of the squares of the positive integers converges, and its sum is π²/6. |
 | [Bolzano–Weierstrass theorem](../theorems/analysis/real_analysis/bolzano_weierstrass/README.md) | 5 | Real analysis and calculus, Sequences and series | Every bounded sequence of real numbers has a convergent subsequence. |
 | [Cantor's theorem](../theorems/foundations/set_theory/cantor_theorem/README.md) | 5 | Set theory | For every set A, there is no function from A onto its power set (the set of all subsets of A): whatever function f from A to subsets of A we take, some subset of A is not equal to f(x) for any x in A. |
 | [Cayley's theorem](../theorems/algebra/group_theory/cayley_theorem/README.md) | 5 | Group theory | Every group G is isomorphic to a group of permutations: to a subgroup of the symmetric group Sym(G) of all bijections from G to itself. |

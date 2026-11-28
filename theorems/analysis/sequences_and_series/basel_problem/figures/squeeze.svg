@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" font-family="Helvetica, Arial, sans-serif">
+  <title>The partial sums of 1/k² squeezed towards π²/6</title>
+  <desc>For m = 1 to 20, three values are plotted above m. Black dots: the partial sums 1 + 1/4 + ... + 1/m², which increase from 1 towards about 1.6. Orange dots: the upper bound π² · 2m(m + 1) / (3(2m + 1)²), which increases from about 1.46 at m = 1. Blue dots: the lower bound π² · m(2m − 1) / (3(2m + 1)²), which increases from about 0.37. Both bounds approach the dashed line at height π²/6 ≈ 1.645, and the partial sums are always between them.</desc>
+  <rect width="680" height="400" fill="#ffffff"/>
+  <text x="340.0" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#000">The partial sums are squeezed between two bounds that tend to π²/6</text>
+  <line x1="80" y1="360" x2="630" y2="360" stroke="#000" stroke-width="1.2"/>
+  <line x1="80" y1="360" x2="80" y2="50" stroke="#000" stroke-width="1.2"/>
+  <line x1="75" y1="331.4" x2="80" y2="331.4" stroke="#000"/>
+  <text x="71" y="336.4" text-anchor="end" font-size="13" fill="#000">0.5</text>
+  <line x1="75" y1="260.0" x2="80" y2="260.0" stroke="#000"/>
+  <text x="71" y="265.0" text-anchor="end" font-size="13" fill="#000">1.0</text>
+  <line x1="75" y1="188.6" x2="80" y2="188.6" stroke="#000"/>
+  <text x="71" y="193.6" text-anchor="end" font-size="13" fill="#000">1.5</text>
+  <line x1="93.5" y1="360" x2="93.5" y2="365" stroke="#000"/>
+  <text x="93.5" y="380" text-anchor="middle" font-size="13" fill="#000">1</text>
+  <line x1="201.5" y1="360" x2="201.5" y2="365" stroke="#000"/>
+  <text x="201.5" y="380" text-anchor="middle" font-size="13" fill="#000">5</text>
+  <line x1="336.5" y1="360" x2="336.5" y2="365" stroke="#000"/>
+  <text x="336.5" y="380" text-anchor="middle" font-size="13" fill="#000">10</text>
+  <line x1="471.5" y1="360" x2="471.5" y2="365" stroke="#000"/>
+  <text x="471.5" y="380" text-anchor="middle" font-size="13" fill="#000">15</text>
+  <line x1="606.5" y1="360" x2="606.5" y2="365" stroke="#000"/>
+  <text x="606.5" y="380" text-anchor="middle" font-size="13" fill="#000">20</text>
+  <text x="632" y="380" text-anchor="end" font-size="14" font-style="italic" fill="#000">m</text>
+  <line x1="80" y1="167.9" x2="630" y2="167.9" stroke="#000" stroke-width="1.2" stroke-dasharray="7 5"/>
+  <text x="615" y="159.9" text-anchor="end" font-size="14" fill="#000">π²/6 ≈ 1.645</text>
+  <circle cx="93.5" cy="194.0" r="4.5" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <circle cx="93.5" cy="350.6" r="4.5" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <circle cx="93.5" cy="260.0" r="3.5" fill="#000"/>
+  <circle cx="120.5" cy="177.3" r="4.5" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <circle cx="120.5" cy="290.1" r="4.5" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <circle cx="120.5" cy="224.3" r="3.5" fill="#000"/>
+  <circle cx="147.5" cy="172.7" r="4.5" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <circle cx="147.5" cy="259.0" r="4.5" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <circle cx="147.5" cy="208.4" r="3.5" fill="#000"/>
+  <circle cx="174.5" cy="170.8" r="4.5" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <circle cx="174.5" cy="240.4" r="4.5" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <circle cx="174.5" cy="199.5" r="3.5" fill="#000"/>
+  <circle cx="201.5" cy="169.8" r="4.5" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <circle cx="201.5" cy="228.1" r="4.5" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <circle cx="201.5" cy="193.8" r="3.5" fill="#000"/>
+  <circle cx="228.5" cy="169.3" r="4.5" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <circle cx="228.5" cy="219.3" r="4.5" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <circle cx="228.5" cy="189.8" r="3.5" fill="#000"/>
+  <circle cx="255.5" cy="168.9" r="4.5" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <circle cx="255.5" cy="212.8" r="4.5" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <circle cx="255.5" cy="186.9" r="3.5" fill="#000"/>
+  <circle cx="282.5" cy="168.7" r="4.5" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <circle cx="282.5" cy="207.7" r="4.5" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <circle cx="282.5" cy="184.7" r="3.5" fill="#000"/>
+  <circle cx="309.5" cy="168.5" r="4.5" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <circle cx="309.5" cy="203.7" r="4.5" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <circle cx="309.5" cy="182.9" r="3.5" fill="#000"/>
+  <circle cx="336.5" cy="168.4" r="4.5" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <circle cx="336.5" cy="200.4" r="4.5" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <circle cx="336.5" cy="181.5" r="3.5" fill="#000"/>
+  <circle cx="363.5" cy="168.3" r="4.5" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <circle cx="363.5" cy="197.6" r="4.5" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <circle cx="363.5" cy="180.3" r="3.5" fill="#000"/>
+  <circle cx="390.5" cy="168.2" r="4.5" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <circle cx="390.5" cy="195.3" r="4.5" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <circle cx="390.5" cy="179.3" r="3.5" fill="#000"/>
+  <circle cx="417.5" cy="168.2" r="4.5" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <circle cx="417.5" cy="193.3" r="4.5" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <circle cx="417.5" cy="178.4" r="3.5" fill="#000"/>
+  <circle cx="444.5" cy="168.1" r="4.5" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <circle cx="444.5" cy="191.6" r="4.5" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <circle cx="444.5" cy="177.7" r="3.5" fill="#000"/>
+  <circle cx="471.5" cy="168.1" r="4.5" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <circle cx="471.5" cy="190.1" r="4.5" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <circle cx="471.5" cy="177.1" r="3.5" fill="#000"/>
+  <circle cx="498.5" cy="168.1" r="4.5" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <circle cx="498.5" cy="188.8" r="4.5" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <circle cx="498.5" cy="176.5" r="3.5" fill="#000"/>
+  <circle cx="525.5" cy="168.1" r="4.5" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <circle cx="525.5" cy="187.6" r="4.5" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <circle cx="525.5" cy="176.0" r="3.5" fill="#000"/>
+  <circle cx="552.5" cy="168.0" r="4.5" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <circle cx="552.5" cy="186.6" r="4.5" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <circle cx="552.5" cy="175.6" r="3.5" fill="#000"/>
+  <circle cx="579.5" cy="168.0" r="4.5" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <circle cx="579.5" cy="185.6" r="4.5" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <circle cx="579.5" cy="175.2" r="3.5" fill="#000"/>
+  <circle cx="606.5" cy="168.0" r="4.5" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <circle cx="606.5" cy="184.8" r="4.5" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <circle cx="606.5" cy="174.8" r="3.5" fill="#000"/>
+  <circle cx="100" cy="60" r="4.5" fill="#f2b880" stroke="#000" stroke-width="0.8"/>
+  <text x="112" y="65" font-size="13" fill="#000">upper bound  π² · 2m(m + 1) / (3(2m + 1)²)</text>
+  <circle cx="100" cy="77" r="4.5" fill="#000" stroke="#000" stroke-width="0.8"/>
+  <text x="112" y="82" font-size="13" fill="#000">partial sum  1 + 1/2² + ⋯ + 1/m²</text>
+  <circle cx="100" cy="94" r="4.5" fill="#7fb3e0" stroke="#000" stroke-width="0.8"/>
+  <text x="112" y="99" font-size="13" fill="#000">lower bound  π² · m(2m − 1) / (3(2m + 1)²)</text>
+</svg>

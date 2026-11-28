@@ -64,8 +64,8 @@ Read in plain English:
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
+- **Related:** [Basel problem](../basel_problem/README.md)
 - **Wanted (not in the library yet):** The partial sums of the harmonic series grow like ln n: 1 + 1/2 + ⋯ + 1/n − ln n tends to the Euler–Mascheroni constant
-- **Wanted (not in the library yet):** The series 1 + 1/2² + 1/3² + ⋯ converges (to π²/6)
 - **Wanted (not in the library yet):** The sum of the reciprocals of the primes diverges
 <!-- END GENERATED: connections -->
 

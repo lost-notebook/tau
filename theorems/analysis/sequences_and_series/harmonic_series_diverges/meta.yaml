@@ -34,7 +34,6 @@ relations:
 
 wanted:
   - "The partial sums of the harmonic series grow like ln n: 1 + 1/2 + ⋯ + 1/n − ln n tends to the Euler–Mascheroni constant"
-  - "The series 1 + 1/2² + 1/3² + ⋯ converges (to π²/6)"
   - "The sum of the reciprocals of the primes diverges"
 
 mathlib: [Real.tendsto_sum_range_one_div_nat_succ_atTop, Real.not_summable_natCast_inv, Filter.tendsto_atTop_atTop_of_monotone, Finset.sum_range_add]

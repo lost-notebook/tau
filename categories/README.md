@@ -46,7 +46,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 
 - [Inequalities](inequalities.md) (3)
 - [Real analysis and calculus](real_analysis.md) (9)
-- [Sequences and series](sequences_and_series.md) (5)
+- [Sequences and series](sequences_and_series.md) (6)
 - Complex analysis (0)
 - Measure and integration (0)
 - Functional analysis (0)

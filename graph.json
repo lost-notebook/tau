@@ -14,6 +14,19 @@
       ]
     },
     {
+      "id": "basel_problem",
+      "title": "Basel problem",
+      "level": 5,
+      "categories": [
+        "sequences_and_series"
+      ],
+      "path": "theorems/analysis/sequences_and_series/basel_problem",
+      "status": "proven",
+      "proofs": [
+        "cotangent_bounds"
+      ]
+    },
+    {
       "id": "bezout_identity",
       "title": "Bézout's identity",
       "level": 1,
@@ -682,6 +695,11 @@
     {
       "source": "am_gm_two",
       "target": "square_of_sum",
+      "type": "related"
+    },
+    {
+      "source": "basel_problem",
+      "target": "harmonic_series_diverges",
       "type": "related"
     },
     {

@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the Basel problem (Level 5)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/analysis/sequences_and_series/basel_problem/`; generated pages; `harmonic_series_diverges` (`meta.yaml`: stale `wanted` line removed; `README.md`: generated connections only); `ROADMAP.md`; `README.md`
+- **What:** Added `basel_problem`: `HasSum (fun n : ℕ => 1 / ((n : ℝ) + 1) ^ 2) (Real.pi ^ 2 / 6)`. The README explains Cauchy's elementary proof: the identity Σ cot²(kπ/(2m + 1)) = m(2m − 1)/3 from de Moivre's formula and the sum of the roots of a polynomial, and the bounds cot² x < 1/x² < 1 + cot² x, which squeeze the partial sums towards π²/6. The Lean proof applies Mathlib's `hasSum_zeta_two` (proved there with Fourier series of Bernoulli polynomials) and shifts the index by one. Includes a plot of the partial sums between the two bounds.
+- **Why:** Next Level 5 theorem of the roadmap. Built on the `level-5` branch.
+- **Impact:** No id change. Confirms the planned connection `related: [harmonic_series_diverges]`. Removed the now stale `wanted` entry "The series 1 + 1/2² + 1/3² + ⋯ converges (to π²/6)" from `harmonic_series_diverges` (owner's rule: a theorem's commit removes the `wanted` lines it fulfils). Style is `mathlib`, stated at the top of the proof README: formalizing Cauchy's proof (de Moivre, Vieta, squeeze) was judged too long for this entry. Statement choice: `HasSum` rather than a `tsum` equation, so that convergence is part of the statement (a `tsum` of a divergent series is 0 in Mathlib); terms indexed as 1/(n + 1)² to avoid Lean's 1/0 = 0. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the Heine–Borel theorem (Level 5)
 
 - **Type:** theorem
