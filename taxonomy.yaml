@@ -1,0 +1,285 @@
+# LeanBook taxonomy, version 1
+#
+# The only allowed values for categories, techniques, levels and relation types.
+# Rules for using and changing this file: docs/categorization.md
+#
+# Ids are permanent. To retire one, add `deprecated: true` and `replaced_by: <id>`.
+# `msc` is the matching Mathematics Subject Classification 2020 code
+# (https://zbmath.org/classification/). It may be a list if one area spans codes.
+
+version: 1
+
+# ---------------------------------------------------------------------------
+# Categories: domain -> area. Theorems use AREA ids in `categories`.
+# ---------------------------------------------------------------------------
+domains:
+
+  foundations:
+    name: Foundations
+    msc: "03"
+    areas:
+      logic:
+        name: Logic
+        msc: "03B"
+        description: Propositional and predicate logic, proof rules.
+      set_theory:
+        name: Set theory
+        msc: "03E"
+        description: Sets, functions, relations, cardinality, ordinals.
+      category_theory:
+        name: Category theory
+        msc: "18"
+        description: Categories, functors, natural transformations.
+
+  number_theory:
+    name: Number theory
+    msc: "11"
+    areas:
+      elementary_number_theory:
+        name: Elementary number theory
+        msc: "11A"
+        description: Divisibility, primes, GCD, congruences, irrationality.
+      diophantine_equations:
+        name: Diophantine equations
+        msc: "11D"
+        description: Integer solutions of equations.
+      analytic_number_theory:
+        name: Analytic number theory
+        msc: ["11M", "11N"]
+        description: Distribution of primes, zeta and L-functions.
+      algebraic_number_theory:
+        name: Algebraic number theory
+        msc: "11R"
+        description: Number fields, algebraic integers, ideals.
+
+  algebra:
+    name: Algebra
+    msc: ["08", "12", "13", "15", "16", "20"]
+    areas:
+      elementary_algebra:
+        name: Elementary algebra
+        msc: "97H"
+        description: School algebra, identities, equations, manipulation of expressions.
+      polynomials:
+        name: Polynomials
+        msc: ["12D", "12E"]
+        description: Roots, factorization, coefficients of polynomials.
+      linear_algebra:
+        name: Linear algebra
+        msc: "15"
+        description: Vectors, matrices, determinants, eigenvalues.
+      group_theory:
+        name: Group theory
+        msc: "20"
+        description: Groups, subgroups, homomorphisms, actions.
+      ring_theory:
+        name: Rings and modules
+        msc: ["13", "16"]
+        description: Rings, ideals, modules, commutative algebra.
+      field_theory:
+        name: Field theory
+        msc: "12F"
+        description: Field extensions, Galois theory.
+      order_theory:
+        name: Order and lattices
+        msc: "06"
+        description: Partial orders, lattices, ordered algebraic structures.
+
+  geometry:
+    name: Geometry
+    msc: "51"
+    areas:
+      euclidean_geometry:
+        name: Euclidean geometry
+        msc: "51M"
+        description: Triangles, circles, polygons, angles, lengths and areas in the plane and space.
+      trigonometry:
+        name: Trigonometry
+        msc: ["51M", "33B10"]
+        description: Trigonometric functions, identities, and their use in geometry.
+      analytic_geometry:
+        name: Coordinate geometry
+        msc: "51N"
+        description: Geometry using coordinates, lines, conics.
+      convex_discrete_geometry:
+        name: Convex and discrete geometry
+        msc: "52"
+        description: Convex sets, polytopes, packings, lattice points.
+      differential_geometry:
+        name: Differential geometry
+        msc: "53"
+        description: Curves, surfaces, curvature, manifolds with metrics.
+      algebraic_geometry:
+        name: Algebraic geometry
+        msc: "14"
+        description: Solution sets of polynomial equations, varieties, schemes.
+
+  topology:
+    name: Topology
+    msc: ["54", "55", "57"]
+    areas:
+      general_topology:
+        name: General topology
+        msc: "54"
+        description: Open sets, continuity, compactness, connectedness, metric spaces.
+      algebraic_topology:
+        name: Algebraic topology
+        msc: "55"
+        description: Fundamental group, homology, homotopy.
+      manifolds:
+        name: Manifolds
+        msc: "57"
+        description: Topological and smooth manifolds, knots.
+
+  analysis:
+    name: Analysis
+    msc: ["26", "28", "30", "34", "35", "40", "46"]
+    areas:
+      inequalities:
+        name: Inequalities
+        msc: "26D"
+        description: AM-GM, Cauchy-Schwarz and other classical inequalities.
+      real_analysis:
+        name: Real analysis and calculus
+        msc: ["26A", "26B"]
+        description: Limits, continuity, derivatives, integrals of real functions.
+      sequences_and_series:
+        name: Sequences and series
+        msc: "40"
+        description: Convergence, sums of series, summation formulas.
+      complex_analysis:
+        name: Complex analysis
+        msc: "30"
+        description: Holomorphic functions, contour integrals, residues.
+      measure_theory:
+        name: Measure and integration
+        msc: "28"
+        description: Measures, Lebesgue integration.
+      functional_analysis:
+        name: Functional analysis
+        msc: ["46", "47"]
+        description: Normed and Hilbert spaces, operators.
+      differential_equations:
+        name: Differential equations
+        msc: ["34", "35"]
+        description: Ordinary and partial differential equations.
+      special_functions:
+        name: Special functions
+        msc: "33"
+        description: Gamma, Bessel, hypergeometric and other named functions.
+
+  combinatorics:
+    name: Combinatorics
+    msc: "05"
+    areas:
+      enumerative_combinatorics:
+        name: Counting
+        msc: "05A"
+        description: Permutations, combinations, binomial coefficients, generating functions.
+      graph_theory:
+        name: Graph theory
+        msc: "05C"
+        description: Graphs, trees, colourings, paths.
+      combinatorial_structures:
+        name: Combinatorial structures
+        msc: ["05B", "05D", "05E"]
+        description: Designs, extremal and Ramsey-type results.
+
+  probability_statistics:
+    name: Probability and statistics
+    msc: ["60", "62"]
+    areas:
+      probability:
+        name: Probability
+        msc: "60"
+        description: Probability spaces, random variables, expectation, limit theorems.
+      statistics:
+        name: Statistics
+        msc: "62"
+        description: Estimation, hypothesis testing.
+
+  applied:
+    name: Applied mathematics and computation
+    msc: ["65", "68", "90", "91", "94"]
+    areas:
+      numerical_analysis:
+        name: Numerical analysis
+        msc: "65"
+        description: Algorithms for approximation and their error bounds.
+      theory_of_computation:
+        name: Theory of computation
+        msc: "68Q"
+        description: Computability, complexity, algorithms.
+      optimization:
+        name: Optimization
+        msc: "90"
+        description: Linear and convex optimization.
+      game_theory:
+        name: Game theory
+        msc: "91A"
+        description: Strategic and combinatorial games.
+      information_theory:
+        name: Information theory
+        msc: "94A"
+        description: Entropy, coding.
+
+# ---------------------------------------------------------------------------
+# Techniques: how a proof works. Used per proof in meta.yaml.
+# ---------------------------------------------------------------------------
+techniques:
+  direct:                 { name: Direct proof, description: "Assume the hypotheses and derive the conclusion step by step." }
+  contradiction:          { name: Proof by contradiction, description: "Assume the statement is false and derive an impossibility." }
+  contrapositive:         { name: Contrapositive, description: "Prove 'not B implies not A' instead of 'A implies B'." }
+  induction:              { name: Induction, description: "Prove a base case and that each case implies the next." }
+  strong_induction:       { name: Strong induction, description: "Use all smaller cases to prove the next one." }
+  infinite_descent:       { name: Infinite descent, description: "Show a solution would give a smaller one forever, which is impossible." }
+  case_analysis:          { name: Case analysis, description: "Split into cases and prove each." }
+  construction:           { name: Construction, description: "Prove existence by building the object explicitly." }
+  counterexample:         { name: Counterexample, description: "Disprove a claim with one specific example." }
+  algebraic_manipulation: { name: Algebraic manipulation, description: "The proof is mainly a calculation or rearrangement of expressions." }
+  double_counting:        { name: Double counting, description: "Count the same set in two ways." }
+  bijection:              { name: Bijection, description: "Match two sets one-to-one to show they have the same size." }
+  pigeonhole:             { name: Pigeonhole principle, description: "More objects than boxes forces two objects into one box." }
+  extremal_principle:     { name: Extremal principle, description: "Consider the smallest or largest object and derive a property." }
+  invariant:              { name: Invariant, description: "Find a quantity that never changes." }
+  area_argument:          { name: Area argument, description: "Compare areas of figures." }
+  rearrangement:          { name: Rearrangement / dissection, description: "Cut and rearrange figures to compare them." }
+  similar_triangles:      { name: Similar triangles, description: "Use equal angle and side ratios of similar triangles." }
+  coordinates:            { name: Coordinates, description: "Place the figure in coordinates and compute." }
+  vectors:                { name: Vectors, description: "Represent objects as vectors and use vector algebra." }
+  epsilon_delta:          { name: Epsilon-delta, description: "Direct use of the limit definition." }
+  compactness:            { name: Compactness, description: "Use compactness to extract finite or convergent pieces." }
+  diagonalization:        { name: Diagonalization, description: "Build an object that differs from every item in a list." }
+  probabilistic_method:   { name: Probabilistic method, description: "Show existence by proving a random object works with positive probability." }
+  generating_functions:   { name: Generating functions, description: "Encode a sequence as a power series." }
+
+# ---------------------------------------------------------------------------
+# Levels: background a reader needs. See docs/categorization.md.
+# ---------------------------------------------------------------------------
+levels:
+  0: { name: Foundations,          description: "Basic logic, sets, functions, induction." }
+  1: { name: Arithmetic,           description: "Integers, divisibility, primes." }
+  2: { name: School mathematics,   description: "School algebra, geometry, simple inequalities." }
+  3: { name: Pre-university,       description: "Sequences, series, trigonometry, basic combinatorics, olympiad-style problems." }
+  4: { name: Undergraduate core,   description: "Calculus, linear algebra, discrete mathematics, basic probability." }
+  5: { name: Upper undergraduate,  description: "Abstract algebra, real analysis, topology, number theory courses." }
+  6: { name: Graduate,             description: "Graduate courses in any area." }
+  7: { name: Research,             description: "Recent research results and major theorems." }
+
+# ---------------------------------------------------------------------------
+# Relation types between theorems. Write one direction; the reverse is generated.
+# ---------------------------------------------------------------------------
+relations:
+  uses:            { reverse: used_by,          description: "A proof of this theorem relies on that result. Must match Lean imports." }
+  generalizes:     { reverse: generalized_by,   description: "This theorem is a more general version of that one." }
+  special_case_of: { reverse: has_special_case, description: "This theorem is a special case of that one." }
+  converse_of:     { reverse: converse_of,      description: "This theorem is the converse of that one." }
+  equivalent_to:   { reverse: equivalent_to,    description: "The two statements imply each other." }
+  related:         { reverse: related,          description: "Connected, but not by dependency or generality." }
+
+# ---------------------------------------------------------------------------
+# Other controlled values used in meta.yaml.
+# ---------------------------------------------------------------------------
+status: [proven, statement_only]
+proof_styles: [explanatory, mathlib]
+review_values: [pending, approved, changes_requested]
