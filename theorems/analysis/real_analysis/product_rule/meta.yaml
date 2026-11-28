@@ -1,0 +1,50 @@
+id: product_rule
+title: The product rule for derivatives
+aliases: ["Leibniz rule", "Leibniz product rule", "derivative of a product", "(fg)' = f'g + fg'"]
+status: proven
+
+statement:
+  informal: >-
+    If two real functions f and g are differentiable at a point x, then their
+    product f·g is differentiable at x, and (f·g)'(x) = f'(x)·g(x) + f(x)·g'(x).
+  lean_reading: >-
+    For all functions f and g from the real numbers to the real numbers and all
+    real numbers f', g' and x: if f has derivative f' at x and g has derivative
+    g' at x, then the function y ↦ f(y)·g(y) has derivative f'·g(x) + f(x)·g'
+    at x.
+
+categories: [real_analysis]
+level: 4
+
+primary_proof: limit_of_difference_quotient
+proofs:
+  - id: limit_of_difference_quotient
+    title: Limit of difference quotients proof
+    style: explanatory
+    techniques: [direct, algebraic_manipulation]
+    difficulty: 2
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "A function that is differentiable at a point is continuous there"
+  - "The quotient rule: (f/g)' = (f'g − fg')/g² where g ≠ 0"
+  - "The general Leibniz rule for the n-th derivative of a product"
+
+mathlib: [HasDerivAt.mul, hasDerivAt_iff_tendsto_slope, HasDerivAt.continuousAt, deriv_mul]
+
+sources:
+  - url: https://proofwiki.org/wiki/Product_Rule_for_Derivatives
+    supports: statement for real functions differentiable at a point, and the proof from the definition of the derivative by adding and subtracting a middle term, using continuity of the differentiable factor
+  - url: https://en.wikipedia.org/wiki/Product_rule
+    supports: statement, the name Leibniz rule and its history, and the proof from the limit definition of the derivative
+
+review:
+  statement: pending
+  explanation: pending

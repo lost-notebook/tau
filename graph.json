@@ -278,6 +278,19 @@
       ]
     },
     {
+      "id": "product_rule",
+      "title": "The product rule for derivatives",
+      "level": 4,
+      "categories": [
+        "real_analysis"
+      ],
+      "path": "theorems/analysis/real_analysis/product_rule",
+      "status": "proven",
+      "proofs": [
+        "limit_of_difference_quotient"
+      ]
+    },
+    {
       "id": "pythagorean_identity",
       "title": "The Pythagorean identity",
       "level": 3,

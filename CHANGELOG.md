@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the product rule for derivatives (Level 4)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/analysis/real_analysis/product_rule/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** Added `product_rule`: if real functions f and g have derivatives f' and g' at x, then y ↦ f(y)·g(y) has derivative f'·g(x) + f(x)·g' at x (stated with Mathlib's `HasDerivAt`, so it also says the product is differentiable there). The explanatory Lean proof works from the limit of difference quotients: it splits the slope of f·g into slope(f)·g(y) + f(x)·slope(g) and takes limits, using Mathlib only for "differentiable implies continuous" and limits of sums and products. Includes an area-model diagram.
+- **Why:** First Level 4 theorem of the roadmap. Built on a separate branch (`level-4`) while Level 3 is written elsewhere.
+- **Impact:** No id change. The statement is pointwise (differentiable at one point x), matching ProofWiki; no Level 3 theorems are referenced. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Fermat's little theorem; Level 3 complete
 
 - **Type:** theorem
