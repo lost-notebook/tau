@@ -15,3 +15,4 @@ Prove a base case and that each case implies the next.
 | [The binomial theorem](../theorems/combinatorics/enumerative_combinatorics/binomial_theorem/README.md) | [Proof by induction](../theorems/combinatorics/enumerative_combinatorics/binomial_theorem/proofs/induction/README.md) | 3 |
 | [The derivative of xⁿ is nxⁿ⁻¹](../theorems/analysis/real_analysis/derivative_of_power/README.md) | [Induction with the product rule](../theorems/analysis/real_analysis/derivative_of_power/proofs/induction/README.md) | 4 |
 | [The harmonic series diverges](../theorems/analysis/sequences_and_series/harmonic_series_diverges/README.md) | [Oresme's grouping proof](../theorems/analysis/sequences_and_series/harmonic_series_diverges/proofs/oresme_grouping/README.md) | 4 |
+| [Sylow theorems](../theorems/algebra/group_theory/sylow_theorems/README.md) | [Proof with actions of p-groups](../theorems/algebra/group_theory/sylow_theorems/proofs/p_group_actions/README.md) | 6 |

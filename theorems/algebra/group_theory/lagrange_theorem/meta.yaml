@@ -35,7 +35,6 @@ wanted:
   - "The order of an element of a finite group divides the order of the group"
   - "Every group of prime order is cyclic"
   - "Cauchy's theorem: if a prime p divides |G|, then G has an element of order p"
-  - "Sylow theorems"
 
 mathlib: [Subgroup.card_subgroup_dvd_card, Subgroup.card_mul_index, Subgroup.groupEquivQuotientProdSubgroup, QuotientGroup.eq, Equiv.sigmaFiberEquiv, Nat.card_sigma]
 

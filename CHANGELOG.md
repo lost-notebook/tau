@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the Sylow theorems (Level 6)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/algebra/group_theory/sylow_theorems/` (the first Level 6 theorem); generated pages (including the new `levels/level-6.md`); `lagrange_theorem` (`meta.yaml`: `wanted` line "Sylow theorems" removed; `README.md`: generated connections only); `ROADMAP.md`; `README.md` (Level 6 in progress)
+- **What:** Added `sylow_theorems`: for a finite group G (in `Type`) and a prime p, with k the exponent of p in |G|: (1) for every n with pⁿ ∣ |G| there is a subgroup with pⁿ elements; (2) any two subgroups with p^k elements are conjugate (x ∈ Q ↔ g⁻¹xg ∈ P for some g); (3) the number of subgroups with p^k elements is ≡ 1 (mod p); (4) it divides |G| / p^k. The README explains the standard proof with actions of p-groups (|X| ≡ number of fixed points mod p): existence by growing subgroups inside normalizers with Cauchy's theorem, conjugacy by the action on cosets, the count by the action of P on the Sylow subgroups, divisibility by orbit–stabilizer. The Lean proof applies Mathlib's Sylow theorems and translates Mathlib's `Sylow p G` (maximal p-subgroups) into subgroups with p^k elements. Includes a diagram of the symmetries of a triangle and their Sylow subgroups.
+- **Why:** First theorem of the Level 6 roadmap (group 1, algebra and number theory). Built on the `level-5` branch.
+- **Impact:** No id change. Confirms the planned connection `related: [lagrange_theorem]`. Removed the now satisfied `wanted` entry "Sylow theorems" from `lagrange_theorem` (owner's rule: a theorem's commit removes the `wanted` lines it fulfils). Style is `mathlib`, stated at the top of the proof README. Statement choice: subgroups with p^k elements rather than Mathlib's `Sylow` structure, so the statement reads as in textbooks; Part 1 covers every pⁿ dividing |G|, not only p^k. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the Level 6 and Level 7 roadmaps
 
 - **Type:** docs

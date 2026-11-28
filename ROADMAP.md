@@ -135,7 +135,7 @@ Graduate algebra, analysis, topology, probability, combinatorics and number theo
 
 | Theorem | Planned id | Areas | Connects to | Status |
 |---|---|---|---|---|
-| Sylow theorems: a finite group has subgroups of every prime-power order dividing its order, and they are all conjugate | `sylow_theorems` | `group_theory` | related `lagrange_theorem` | planned |
+| Sylow theorems: a finite group has subgroups of every prime-power order dividing its order, and they are all conjugate | `sylow_theorems` | `group_theory` | related `lagrange_theorem` | [done](theorems/algebra/group_theory/sylow_theorems/) |
 | Fundamental theorem of Galois theory: intermediate fields correspond to subgroups of the Galois group | `fundamental_theorem_of_galois_theory` | `field_theory`, `group_theory` | related `first_isomorphism_theorem` | planned |
 | Galois's criterion: if a polynomial is solvable by radicals, its Galois group is solvable | `galois_solvability_criterion` | `field_theory`, `group_theory` | related `quadratic_formula`, `fundamental_theorem_of_galois_theory` | planned |
 | Hilbert's basis theorem: polynomials over a Noetherian ring form a Noetherian ring | `hilbert_basis_theorem` | `ring_theory` | | planned |

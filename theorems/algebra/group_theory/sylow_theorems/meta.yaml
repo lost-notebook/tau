@@ -1,0 +1,60 @@
+id: sylow_theorems
+title: Sylow theorems
+aliases: ["Sylow's theorems", "Sylow theorem", "first Sylow theorem", "second Sylow theorem", "third Sylow theorem", "Sylow p-subgroups"]
+status: proven
+
+statement:
+  informal: >-
+    Let G be a finite group and p a prime, and write |G| = p^k · m with p not
+    dividing m. Then G has a subgroup of order p^n for every p^n dividing |G|
+    (in particular a Sylow p-subgroup, of order p^k); any two Sylow
+    p-subgroups are conjugate; and the number of Sylow p-subgroups is
+    congruent to 1 modulo p and divides m.
+  lean_reading: >-
+    For every type G (in the lowest universe) with a group structure that is
+    finite, and every natural number p that is prime, four things hold, where
+    k is the exponent of p in the prime factorization of Nat.card G (the number
+    of elements of G). (1) For every natural number n such that p^n divides
+    Nat.card G, there is a subgroup H of G with Nat.card H = p^n. (2) For all
+    subgroups P and Q of G that both have p^k elements, there is an element g
+    of G such that, for every x in G, x lies in Q exactly when g⁻¹ · x · g lies
+    in P (that is, Q = g P g⁻¹). (3) The number of subgroups of G with p^k
+    elements is congruent to 1 modulo p (Nat.ModEq). (4) That number divides
+    Nat.card G / p^k, a natural-number division that is exact because p^k
+    divides Nat.card G.
+
+categories: [group_theory]
+level: 6
+
+primary_proof: p_group_actions
+proofs:
+  - id: p_group_actions
+    title: Proof with actions of p-groups
+    style: mathlib
+    techniques: [double_counting, induction]
+    difficulty: 4
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [lagrange_theorem]
+
+wanted:
+  - "Cauchy's theorem: if a prime p divides |G|, then G has an element of order p"
+  - "Fixed point congruence: if a group of order pⁿ acts on a finite set X, then |X| is congruent modulo p to the number of fixed points"
+  - "Every group of order 15 is cyclic"
+
+mathlib: [Sylow.exists_subgroup_card_pow_prime, Sylow.exists_subgroup_card_pow_succ, MulAction.exists_smul_eq, Sylow.isPretransitive_of_finite, card_sylow_modEq_one, Sylow.card_dvd_index, Sylow.card_eq_multiplicity, Sylow.ofCard, IsPGroup.card_modEq_card_fixedPoints, exists_prime_orderOf_dvd_card]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Sylow_theorems
+    supports: statement (a subgroup of order p^k for every prime power p^k dividing |G|; all Sylow p-subgroups conjugate; n_p ≡ 1 mod p and n_p divides |G|/p^n), the lemma |Ω| ≡ |Ω₀| (mod p) for a p-group acting on a finite set, the proofs of conjugacy (action on the cosets of P) and of the count (action of P by conjugation, n_p is the index of the normalizer of P), the example of the dihedral groups, and the history (Sylow 1872, Cauchy's theorem as the special case of order p)
+  - url: https://proofwiki.org/wiki/Sylow_Theorems
+    supports: statement split into the first to fifth Sylow theorems (existence; every p-subgroup lies in a conjugate of a Sylow p-subgroup; all Sylow p-subgroups conjugate; their number ≡ 1 mod p; their number divides their index), and the date of publication 1872
+
+review:
+  statement: pending
+  explanation: pending

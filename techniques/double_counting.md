@@ -11,3 +11,4 @@ Count the same set in two ways.
 | [Handshake lemma](../theorems/combinatorics/graph_theory/handshake_lemma/README.md) | [Double counting proof](../theorems/combinatorics/graph_theory/handshake_lemma/proofs/double_counting/README.md) | 4 |
 | [Lagrange's theorem](../theorems/algebra/group_theory/lagrange_theorem/README.md) | [Counting cosets proof](../theorems/algebra/group_theory/lagrange_theorem/proofs/cosets/README.md) | 5 |
 | [Law of quadratic reciprocity](../theorems/number_theory/elementary_number_theory/quadratic_reciprocity/README.md) | [Eisenstein's lattice point proof](../theorems/number_theory/elementary_number_theory/quadratic_reciprocity/proofs/eisenstein/README.md) | 5 |
+| [Sylow theorems](../theorems/algebra/group_theory/sylow_theorems/README.md) | [Proof with actions of p-groups](../theorems/algebra/group_theory/sylow_theorems/proofs/p_group_actions/README.md) | 6 |
