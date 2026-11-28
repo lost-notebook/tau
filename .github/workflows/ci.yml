@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check metadata, relations and sources
+        run: |
+          pip install pyyaml
+          python3 scripts/validate.py
+
+      - name: Check generated files are up to date
+        run: python3 scripts/generate.py --check
+
+      - name: Build all Lean files (downloads the Mathlib cache)
+        uses: leanprover/lean-action@v1
+
+      - name: Check proofs use only standard axioms
+        run: python3 scripts/check_axioms.py

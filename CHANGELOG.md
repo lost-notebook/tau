@@ -2,6 +2,15 @@
 
 Every change to LeanBook, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Build the infrastructure (Phase 1)
+
+- **Type:** tooling
+- **Changed:** `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`, `scripts/`, `.github/workflows/ci.yml`, `docs/lean-conventions.md`, `templates/`, `AGENTS.md`, `PLAN.md`
+- **What:** Created the Lake project with Lean and Mathlib pinned at `v4.36.0`. Added `scripts/validate.py` (metadata, taxonomy, folder location, relations, imports vs `uses`, sources, forbidden Lean constructs), `scripts/generate.py` (category, technique and level pages, README badges and connections, `graph.json`, with a `--check` mode), `scripts/check_axioms.py`, and a CI workflow running all of them. Lean files now start with the module-system header Mathlib recommends.
+- **Why:** Phase 1 of the plan, needed before any theorem can be checked.
+- **Impact:** Contributors need elan and `lake exe cache get` (see `AGENTS.md`). The validator was tested against a deliberately broken theorem and caught every planted mistake.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Organize theorem folders by main area
 
 - **Type:** docs

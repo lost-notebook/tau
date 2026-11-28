@@ -2,7 +2,7 @@
 
 You are working in **LeanBook**, a library of theorems. Each theorem has a human explanation and a Lean 4 proof verified by the compiler. Read this file fully before making any change.
 
-> **Status:** the infrastructure (Lake project, `scripts/`, CI) is planned for Phase 1 of [`PLAN.md`](PLAN.md) and does not exist yet. Until it does, follow the rules below by hand and say in your PR which checks you could not run.
+> **Setup:** install Lean with [elan](https://github.com/leanprover/elan), then run `lake exe cache get` once in the repo to download Mathlib's prebuilt files (several GB). The scripts need Python 3 with `pyyaml`.
 
 ## Required reading
 
@@ -77,8 +77,9 @@ Read these before adding or editing a theorem:
 python3 scripts/validate.py
 python3 scripts/generate.py
 lake build
+python3 scripts/check_axioms.py
 ```
-All three must pass. Commit the generated files together with your change.
+All four must pass. Commit the generated files together with your change.
 
 ### Step 8: Record the change
 Add an entry to `CHANGELOG.md` (see "Recording changes" below).

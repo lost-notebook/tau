@@ -1,0 +1,17 @@
+name = "leanbook"
+defaultTargets = ["LeanBook"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+
+# Every Lean file under theorems/ is part of the library.
+[[lean_lib]]
+name = "LeanBook"
+srcDir = "."
+roots = ["theorems"]
+globs = ["theorems.+"]

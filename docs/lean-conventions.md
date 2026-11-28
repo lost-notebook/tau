@@ -2,10 +2,9 @@
 
 ## Toolchain
 
-- **Lean 4** with **Mathlib**, both pinned in `lean-toolchain` and `lake-manifest.json`.
+- **Lean 4** (`v4.36.0`) with **Mathlib** (`v4.36.0`), pinned in `lean-toolchain`, `lakefile.toml` and `lake-manifest.json`.
+- Install Lean with [elan](https://github.com/leanprover/elan). In the repo, run `lake exe cache get` once to download Mathlib's prebuilt files, then `lake build`.
 - Don't change the pinned versions in a theorem PR. Mathlib upgrades happen in dedicated PRs that fix every proof they break.
-
-> The code examples below show the conventions. They haven't been compiled yet; that happens when the Lake project is set up in Phase 1.
 
 ## Files per theorem
 
@@ -22,7 +21,11 @@ Lean module names follow the path, e.g. `theorems.geometry.euclidean_geometry.py
 Defines the statement as a proposition. Every proof proves exactly this, so the statement is reviewed once and all proofs are guaranteed to prove the same thing.
 
 ```lean
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 namespace LeanBook.sum_first_n_naturals
 
@@ -35,6 +38,7 @@ end LeanBook.sum_first_n_naturals
 ```
 
 Rules:
+- **Header:** the first lines are always `module`, `public import Mathlib` and `@[expose] public section`, exactly as above. They use Lean's module system, which Mathlib is built for; `@[expose]` lets proofs see what `statement` means.
 - Namespace: `LeanBook.<theorem_id>`.
 - Name the proposition `statement`, and define it with `abbrev` so proofs and users can apply it directly.
 - **Use Mathlib's definitions** (`Nat.Prime`, `Real.sqrt`, `EuclideanGeometry.angle`, …). Define your own only when Mathlib has nothing suitable, and put such definitions above `statement` with a docstring.
@@ -49,7 +53,11 @@ Rules:
 ### `Proof.lean`
 
 ```lean
-import theorems.analysis.sequences_and_series.sum_first_n_naturals.Statement
+module
+
+public import theorems.analysis.sequences_and_series.sum_first_n_naturals.Statement
+
+public section
 
 namespace LeanBook.sum_first_n_naturals
 
@@ -66,6 +74,7 @@ end LeanBook.sum_first_n_naturals
 ```
 
 Rules:
+- **Header:** `module`, then `public import` of the theorem's `Statement` (and any other LeanBook theorems used), then `public section`.
 - Same namespace as the statement.
 - The main theorem is named after the **proof id** and has type exactly `statement`.
 - Helper lemmas are allowed: give them clear names and a docstring each, and prefer `private` unless another theorem may want them.
@@ -77,7 +86,7 @@ Rules:
 When a proof needs another theorem from the library:
 
 ```lean
-import theorems.geometry.euclidean_geometry.area_of_square.proofs.direct.Proof
+public import theorems.geometry.euclidean_geometry.area_of_square.proofs.direct.Proof
 ```
 
 and use `LeanBook.area_of_square.direct`. Import the proof listed as `primary_proof` in that theorem's `meta.yaml`. Then add the theorem to `relations.uses`; CI checks that imports and `uses` match.
@@ -92,7 +101,7 @@ and use `LeanBook.area_of_square.direct`. Import the proof listed as `primary_pr
 | `set_option maxHeartbeats 0` | Hides runaway proofs. A raised finite limit is allowed with a comment explaining why. |
 | `@[implemented_by]`, `unsafe` | Bypass the kernel |
 
-The axiom check allows only `propext`, `Classical.choice` and `Quot.sound`. These are the standard axioms Mathlib itself uses.
+`python3 scripts/check_axioms.py` checks every proof with `#print axioms`. It allows only `propext`, `Classical.choice` and `Quot.sound`. These are the standard axioms Mathlib itself uses.
 
 ## Proof styles
 

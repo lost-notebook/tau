@@ -111,13 +111,13 @@ Only maintainers may change `review` fields.
 - [x] Templates
 
 ### Phase 1: Infrastructure
-- [ ] Install Lean (elan) and create the Lake project with Mathlib pinned
-- [ ] `scripts/validate.py`: checks `meta.yaml` against `taxonomy.yaml`, checks relations point to existing ids, checks sources against `sources.yaml`, checks required files exist
-- [ ] `scripts/generate.py`: builds `categories/`, `techniques/`, `levels/`, the "Connections" section of every README, and `graph.json`
-- [ ] `scripts/check_axioms`: confirms each proof uses only `propext`, `Classical.choice`, `Quot.sound`
-- [ ] Check that `uses` relations match Lean imports
-- [ ] GitHub Actions CI running all of the above on every pull request
-- [ ] Git repository + GitHub remote
+- [x] Install Lean (elan) and create the Lake project with Mathlib pinned (`v4.36.0`)
+- [x] `scripts/validate.py`: checks `meta.yaml` against `taxonomy.yaml`, checks relations point to existing ids, checks sources against `sources.yaml`, checks required files exist
+- [x] `scripts/generate.py`: builds `categories/`, `techniques/`, `levels/`, the "Connections" section of every README, and `graph.json`
+- [x] `scripts/check_axioms.py`: confirms each proof uses only `propext`, `Classical.choice`, `Quot.sound`
+- [x] Check that `uses` relations match Lean imports (part of `validate.py`)
+- [x] GitHub Actions CI running all of the above on every pull request (written; first run happens on push)
+- [x] Git repository + GitHub remote
 - [ ] Licence decision (see open decisions)
 - [ ] One end-to-end example theorem, to test the whole pipeline
 
