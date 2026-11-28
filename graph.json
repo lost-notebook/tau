@@ -360,6 +360,20 @@
       ]
     },
     {
+      "id": "heine_borel",
+      "title": "Heine–Borel theorem",
+      "level": 5,
+      "categories": [
+        "general_topology",
+        "real_analysis"
+      ],
+      "path": "theorems/topology/general_topology/heine_borel",
+      "status": "proven",
+      "proofs": [
+        "open_cover"
+      ]
+    },
+    {
       "id": "infinitely_many_primes",
       "title": "There are infinitely many primes",
       "level": 1,
@@ -788,6 +802,11 @@
     {
       "source": "geometric_series_sum",
       "target": "sum_first_n_naturals",
+      "type": "related"
+    },
+    {
+      "source": "heine_borel",
+      "target": "bolzano_weierstrass",
       "type": "related"
     },
     {

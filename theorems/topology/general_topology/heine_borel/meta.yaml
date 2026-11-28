@@ -1,0 +1,55 @@
+id: heine_borel
+title: Heine–Borel theorem
+aliases: ["Heine-Borel theorem", "Borel–Lebesgue theorem", "a closed bounded interval is compact", "[a, b] is compact"]
+status: proven
+
+statement:
+  informal: >-
+    For all real numbers a and b, the closed interval [a, b] is compact: every
+    collection of open sets that covers [a, b] has finitely many members that
+    already cover [a, b].
+  lean_reading: >-
+    For all real numbers a and b, the set of real numbers x with a ≤ x ≤ b is
+    compact in the usual topology of the real numbers (Mathlib's IsCompact).
+    Mathlib defines IsCompact with filters, and proves it equivalent
+    (isCompact_iff_finite_subcover) to: for every family of open sets U i,
+    indexed by any type, whose union contains the set, some finite collection
+    of indices already gives sets whose union contains it. When a > b the set
+    is empty.
+
+categories: [general_topology, real_analysis]
+level: 5
+
+primary_proof: open_cover
+proofs:
+  - id: open_cover
+    title: Least upper bound proof with open covers
+    style: explanatory
+    techniques: [contradiction, construction]
+    difficulty: 3
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [bolzano_weierstrass]
+
+wanted:
+  - "Heine–Borel theorem in ℝⁿ: a subset of ℝⁿ is compact if and only if it is closed and bounded"
+  - "A compact subset of a metric space is closed and bounded"
+  - "The continuous image of a compact set is compact"
+  - "Lebesgue's number lemma"
+
+mathlib: [isCompact_Icc, isCompact_iff_finite_subcover, Metric.isCompact_iff_isClosed_bounded, Metric.isOpen_iff, exists_lt_of_lt_csSup]
+
+sources:
+  - url: https://proofwiki.org/wiki/Closed_Bounded_Subset_of_Real_Numbers_is_Compact
+    supports: statement that a closed bounded subset of ℝ, in particular [a, b], is compact, and the proof with the set G of "good" points x (those with [a, x] covered by finitely many sets of the cover), its supremum g, and an open set around g showing that g + ε/2 would also be good
+  - url: https://en.wikipedia.org/wiki/Heine%E2%80%93Borel_theorem
+    supports: statement (a subset of ℝⁿ is compact, meaning every open cover has a finite subcover, exactly when it is closed and bounded), the proof that [0, 1] is compact with the supremum of the points x such that [0, x] is finitely covered, the link to the Bolzano–Weierstrass theorem, and the history (Dirichlet 1852, Borel 1895 for countable covers, Cousin and Lebesgue for arbitrary covers)
+
+review:
+  statement: pending
+  explanation: pending

@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the Heine–Borel theorem (Level 5)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/topology/general_topology/heine_borel/` (the first theorem in the `topology` domain); generated pages; `bolzano_weierstrass/README.md` (generated connections only); `ROADMAP.md`; `README.md`
+- **What:** Added `heine_borel`: for all real a and b, `IsCompact (Set.Icc a b)`. The explanatory Lean proof switches to the open cover form (`isCompact_iff_finite_subcover`) and runs the classical argument: c is the least upper bound of the points x for which [a, x] is covered by finitely many of the open sets; the open set around c, added to a finite cover of [a, x] for some x close to c, covers [a, min b (c + ε/2)], which forces c = b and gives a finite cover of [a, b]. It does not use Mathlib's `isCompact_Icc`. Includes a number-line diagram of the good points, c and the open set around it.
+- **Why:** Next Level 5 theorem of the roadmap. Built on the `level-5` branch.
+- **Impact:** No id change. Confirms the planned connection `related: [bolzano_weierstrass]`. Statement choice: only closed intervals [a, b] of ℝ (the general "closed and bounded ⇔ compact" in ℝⁿ is listed under `wanted`); `IsCompact` is Mathlib's filter definition, and the README explains its equivalence with the open cover definition. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the extreme value theorem (Level 5)
 
 - **Type:** theorem

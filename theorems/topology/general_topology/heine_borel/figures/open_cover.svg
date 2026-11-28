@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" font-family="Helvetica, Arial, sans-serif">
+  <title>Heine–Borel: the least upper bound of the good points is b</title>
+  <desc>The closed interval [a, b] on a number line, with three open sets U1, U2, U3 of a cover drawn above it as bars with dashed outlines; together they cover [a, x]. The good points x, for which [a, x] is covered by finitely many sets of the cover, are marked in blue from a up to their least upper bound c. The open set Uj of the cover that contains c is drawn in orange; it contains every point closer than epsilon to c. A good point x lies inside Uj to the left of c. Adding Uj to the finitely many sets covering [a, x] covers [a, y] with y = c + epsilon/2, to the right of c. So y would be good, which is impossible if c is less than b; hence c = b.</desc>
+  <rect width="680" height="400" fill="#ffffff"/>
+  <text x="340.0" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#000">If c = sup of the good points were less than b, y would be good too</text>
+  <line x1="40" y1="300" x2="640" y2="300" stroke="#000" stroke-width="1.2"/>
+  <line x1="70.0" y1="300" x2="610.0" y2="300" stroke="#000" stroke-width="3"/>
+  <line x1="70.0" y1="300" x2="394.0" y2="300" stroke="#7fb3e0" stroke-width="9"/>
+  <text x="232.0" y="286" text-anchor="middle" font-size="14" fill="#000">good points (blue)</text>
+  <rect x="26.8" y="111" width="151.2" height="18" rx="9" fill="#ffffff" fill-opacity="0.8" stroke="#000" stroke-width="1" stroke-dasharray="5 3"/>
+  <text x="102.4" y="125" text-anchor="middle" font-size="13" fill="#000">U₁</text>
+  <rect x="145.6" y="145" width="135.0" height="18" rx="9" fill="#ffffff" fill-opacity="0.8" stroke="#000" stroke-width="1" stroke-dasharray="5 3"/>
+  <text x="213.1" y="159" text-anchor="middle" font-size="13" fill="#000">U₂</text>
+  <rect x="242.8" y="111" width="129.6" height="18" rx="9" fill="#ffffff" fill-opacity="0.8" stroke="#000" stroke-width="1" stroke-dasharray="5 3"/>
+  <text x="307.6" y="125" text-anchor="middle" font-size="13" fill="#000">U₃</text>
+  <text x="140.2" y="90" text-anchor="middle" font-size="13" fill="#000">U₁, U₂, U₃ cover [a, x]</text>
+  <rect x="307.6" y="206" width="172.8" height="18" rx="9" fill="#f2b880" fill-opacity="0.8" stroke="#000" stroke-width="1" stroke-dasharray="5 3"/>
+  <text x="394.0" y="220" text-anchor="middle" font-size="13" fill="#000">Uⱼ contains c</text>
+  <line x1="70.0" y1="293" x2="70.0" y2="307" stroke="#000" stroke-width="1.5"/>
+  <text x="70.0" y="326" text-anchor="middle" font-size="15" font-style="italic" fill="#000">a</text>
+  <line x1="610.0" y1="293" x2="610.0" y2="307" stroke="#000" stroke-width="1.5"/>
+  <text x="610.0" y="326" text-anchor="middle" font-size="15" font-style="italic" fill="#000">b</text>
+  <line x1="394.0" y1="293" x2="394.0" y2="307" stroke="#000" stroke-width="1.5"/>
+  <text x="394.0" y="326" text-anchor="middle" font-size="15" font-style="italic" fill="#000">c</text>
+  <line x1="340.0" y1="293" x2="340.0" y2="307" stroke="#000" stroke-width="1.5"/>
+  <text x="340.0" y="326" text-anchor="middle" font-size="15" font-style="italic" fill="#000">x</text>
+  <line x1="437.2" y1="293" x2="437.2" y2="307" stroke="#000" stroke-width="1.5"/>
+  <text x="437.2" y="326" text-anchor="middle" font-size="15" font-style="italic" fill="#000">y</text>
+  <line x1="307.6" y1="293" x2="307.6" y2="307" stroke="#000" stroke-width="1.5"/>
+  <text x="307.6" y="326" text-anchor="middle" font-size="15" font-style="italic" fill="#000">c − ε</text>
+  <line x1="480.4" y1="293" x2="480.4" y2="307" stroke="#000" stroke-width="1.5"/>
+  <text x="480.4" y="326" text-anchor="middle" font-size="15" font-style="italic" fill="#000">c + ε</text>
+  <line x1="307.6" y1="224" x2="307.6" y2="300" stroke="#000" stroke-width="0.8" stroke-dasharray="3 3"/>
+  <line x1="480.4" y1="224" x2="480.4" y2="300" stroke="#000" stroke-width="0.8" stroke-dasharray="3 3"/>
+  <text x="340.0" y="364" text-anchor="middle" font-size="13" fill="#000">x is good and lies in Uⱼ; the sets covering [a, x], plus Uⱼ, cover [a, y], where y = c + ε/2.</text>
+  <text x="340.0" y="384" text-anchor="middle" font-size="13" fill="#000">So y is good although y &gt; c: impossible unless c = b, and then [a, b] is finitely covered.</text>
+</svg>

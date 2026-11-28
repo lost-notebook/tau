@@ -6,6 +6,12 @@
 
 Open sets, continuity, compactness, connectedness, metric spaces.
 
+## Theorems in this area
+
+| Theorem | Level | Areas | Statement |
+|---|---|---|---|
+| [Heine–Borel theorem](../theorems/topology/general_topology/heine_borel/README.md) | 5 | General topology, Real analysis and calculus | For all real numbers a and b, the closed interval [a, b] is compact: every collection of open sets that covers [a, b] has finitely many members that already cover [a, b]. |
+
 ## Also related to this area
 
 | Theorem | Level | Areas | Statement |
