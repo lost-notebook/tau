@@ -11,3 +11,4 @@ Convergence, sums of series, summation formulas.
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
 | [Sum of the first n natural numbers](../theorems/analysis/sequences_and_series/sum_first_n_naturals/README.md) | 2 | Sequences and series, Elementary algebra | For every natural number n, 1 + 2 + ⋯ + n = n(n + 1)/2. |
+| [Sum of the first n odd numbers](../theorems/analysis/sequences_and_series/sum_first_n_odds/README.md) | 2 | Sequences and series, Elementary algebra | For every natural number n, the sum of the first n odd numbers is n²: 1 + 3 + 5 + ⋯ + (2n − 1) = n². |

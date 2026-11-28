@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the sum of the first n odd numbers (Level 2)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/analysis/sequences_and_series/sum_first_n_odds/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** For every natural number n, the sum of 2i + 1 over i = 0, ..., n - 1 equals n^2 (the odd numbers are written 2i + 1 to avoid natural-number subtraction). Proof by induction: k^2 + (2k + 1) = (k + 1)^2. Related to sum_first_n_naturals. Includes the L-shaped layers picture.
+- **Why:** Level 2 of the roadmap, easy to hard.
+- **Impact:** The odd numbers are written 2i + 1 for i = 0, …, n − 1, avoiding natural-number subtraction. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the sum of the first n natural numbers (Level 2)
 
 - **Type:** theorem

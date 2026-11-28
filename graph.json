@@ -209,6 +209,20 @@
       "proofs": [
         "pairing"
       ]
+    },
+    {
+      "id": "sum_first_n_odds",
+      "title": "Sum of the first n odd numbers",
+      "level": 2,
+      "categories": [
+        "sequences_and_series",
+        "elementary_algebra"
+      ],
+      "path": "theorems/analysis/sequences_and_series/sum_first_n_odds",
+      "status": "proven",
+      "proofs": [
+        "induction"
+      ]
     }
   ],
   "edges": [
@@ -256,6 +270,11 @@
       "source": "sqrt_two_irrational",
       "target": "euclid_lemma",
       "type": "uses"
+    },
+    {
+      "source": "sum_first_n_odds",
+      "target": "sum_first_n_naturals",
+      "type": "related"
     }
   ]
 }
