@@ -36,7 +36,6 @@ relations:
 
 wanted:
   - "Rolle's theorem: if f is continuous on [a, b], differentiable on (a, b) and f(a) = f(b), then f'(c) = 0 for some c in (a, b) (a special case of this theorem, used in its proof)"
-  - "Extreme value theorem: a continuous function on [a, b] has a largest and a smallest value"
   - "Cauchy's mean value theorem, for two functions f and g"
   - "A function with derivative 0 everywhere on an interval is constant"
 

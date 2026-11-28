@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the extreme value theorem (Level 5)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/analysis/real_analysis/extreme_value_theorem/` (the first theorem listed under `general_topology`); generated pages (including the new `categories/general_topology.md` and `techniques/compactness.md`); `mean_value_theorem` (`meta.yaml`: stale `wanted` line removed; `README.md`: generated connections only); `bolzano_weierstrass/README.md` (generated connections only); `ROADMAP.md`; `README.md`
+- **What:** Added `extreme_value_theorem`: for f : ℝ → ℝ continuous on [a, b] with a ≤ b, there are c, d ∈ [a, b] with f x ≤ f c and f d ≤ f x for all x ∈ [a, b]. The explanatory Lean proof imports the library's Bolzano–Weierstrass theorem: points of [a, b] have a subsequence converging in [a, b], along which f converges by continuity. This shows that f is bounded above (points with f(xₙ) > n give a contradiction), and that the least upper bound s is attained (points with s − 1/(n + 1) < f(xₙ) ≤ s); the minimum is the maximum of −f. It does not use Mathlib's `IsCompact.exists_isMaxOn`. Includes a graph with the maximum inside the interval and the minimum at an end point.
+- **Why:** Next Level 5 theorem of the roadmap. Built on the `level-5` branch.
+- **Impact:** No id change. Confirms the planned connections `uses: [bolzano_weierstrass]` (a real import) and `related: [mean_value_theorem]`, so the chain `bolzano_weierstrass` → `extreme_value_theorem` is built. Removed the now stale `wanted` entry for the extreme value theorem from `mean_value_theorem` (owner's rule: a theorem's commit removes the `wanted` lines it fulfils). Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the Bolzano–Weierstrass theorem (Level 5)
 
 - **Type:** theorem

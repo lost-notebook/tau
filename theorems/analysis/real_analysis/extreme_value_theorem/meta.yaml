@@ -1,0 +1,54 @@
+id: extreme_value_theorem
+title: Extreme value theorem
+aliases: ["EVT", "Weierstrass extreme value theorem", "a continuous function on a closed interval attains its maximum and minimum", "maximum-minimum theorem"]
+status: proven
+
+statement:
+  informal: >-
+    Let a ≤ b and let f be a real function that is continuous on the closed
+    interval [a, b]. Then f attains a maximum and a minimum on [a, b]: there
+    are points c and d in [a, b] with f(d) ≤ f(x) ≤ f(c) for every x in
+    [a, b].
+  lean_reading: >-
+    For every function f from the real numbers to the real numbers and all real
+    numbers a and b: if a ≤ b and f is continuous on the closed interval [a, b]
+    (the set of x with a ≤ x ≤ b), then (1) there is a real number c with
+    a ≤ c ≤ b such that f(x) ≤ f(c) for every x with a ≤ x ≤ b, and (2) there
+    is a real number d with a ≤ d ≤ b such that f(d) ≤ f(x) for every x with
+    a ≤ x ≤ b.
+
+categories: [real_analysis, general_topology]
+level: 5
+
+primary_proof: subsequences
+proofs:
+  - id: subsequences
+    title: Proof with convergent subsequences
+    style: explanatory
+    techniques: [compactness, contradiction]
+    difficulty: 3
+
+relations:
+  uses: [bolzano_weierstrass]
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [mean_value_theorem]
+
+wanted:
+  - "Boundedness theorem: a continuous function on [a, b] is bounded"
+  - "A continuous function on a compact set attains a maximum and a minimum"
+  - "Heine–Cantor theorem: a continuous function on [a, b] is uniformly continuous"
+
+mathlib: [IsCompact.exists_isMaxOn, IsCompact.exists_isMinOn, IsClosed.mem_of_tendsto, ContinuousWithinAt.tendsto, exists_lt_of_lt_csSup, tendsto_one_div_add_atTop_nhds_zero_nat, tendsto_of_tendsto_of_tendsto_of_le_of_le, tendsto_nhds_unique]
+
+sources:
+  - url: https://proofwiki.org/wiki/Extreme_Value_Theorem
+    supports: statement for a real function continuous on a closed interval [a, b] (there are x_M and x_m with f(x_m) ≤ f(x) ≤ f(x_M) for all x in [a, b]), the general version for compact spaces, and the attribution to Weierstrass
+  - url: https://en.wikipedia.org/wiki/Extreme_value_theorem
+    supports: statement, the boundedness theorem and its proof with the Bolzano–Weierstrass theorem (points x_n with f(x_n) > n), the proof that the supremum M is attained (points d_n with M − 1/n < f(d_n), a convergent subsequence, continuity), the examples on [0, ∞) and (0, 1] showing why the interval must be closed and bounded, its use for Rolle's theorem, and the history (Bolzano in the 1830s, Weierstrass)
+
+review:
+  statement: pending
+  explanation: pending

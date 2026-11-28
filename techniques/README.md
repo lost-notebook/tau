@@ -5,7 +5,7 @@
 Every proof, by the method it uses.
 
 - [Direct proof](direct.md) (14): Assume the hypotheses and derive the conclusion step by step.
-- [Proof by contradiction](contradiction.md) (8): Assume the statement is false and derive an impossibility.
+- [Proof by contradiction](contradiction.md) (9): Assume the statement is false and derive an impossibility.
 - Contrapositive (0): Prove 'not B implies not A' instead of 'A implies B'.
 - [Induction](induction.md) (7): Prove a base case and that each case implies the next.
 - [Strong induction](strong_induction.md) (4): Use all smaller cases to prove the next one.
@@ -25,7 +25,7 @@ Every proof, by the method it uses.
 - Coordinates (0): Place the figure in coordinates and compute.
 - [Vectors](vectors.md) (2): Represent objects as vectors and use vector algebra.
 - [Epsilon-delta](epsilon_delta.md) (1): Direct use of the limit definition.
-- Compactness (0): Use compactness to extract finite or convergent pieces.
+- [Compactness](compactness.md) (1): Use compactness to extract finite or convergent pieces.
 - [Diagonalization](diagonalization.md) (2): Build an object that differs from every item in a list.
 - Probabilistic method (0): Show existence by proving a random object works with positive probability.
 - Generating functions (0): Encode a sequence as a power series.

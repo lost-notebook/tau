@@ -255,6 +255,20 @@
       ]
     },
     {
+      "id": "extreme_value_theorem",
+      "title": "Extreme value theorem",
+      "level": 5,
+      "categories": [
+        "real_analysis",
+        "general_topology"
+      ],
+      "path": "theorems/analysis/real_analysis/extreme_value_theorem",
+      "status": "proven",
+      "proofs": [
+        "subsequences"
+      ]
+    },
+    {
       "id": "fermat_little_theorem",
       "title": "Fermat's little theorem",
       "level": 3,
@@ -729,6 +743,16 @@
     {
       "source": "exists_prime_factor",
       "target": "divisibility_transitive",
+      "type": "related"
+    },
+    {
+      "source": "extreme_value_theorem",
+      "target": "bolzano_weierstrass",
+      "type": "uses"
+    },
+    {
+      "source": "extreme_value_theorem",
+      "target": "mean_value_theorem",
       "type": "related"
     },
     {

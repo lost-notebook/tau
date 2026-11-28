@@ -57,6 +57,7 @@ Read in plain English:
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
+- **Used by:** [Extreme value theorem](../extreme_value_theorem/README.md)
 - **Wanted (not in the library yet):** Monotone convergence theorem: a bounded monotone sequence of real numbers converges
 - **Wanted (not in the library yet):** Every sequence of real numbers has a monotone subsequence (the peak point lemma)
 - **Wanted (not in the library yet):** Bolzano–Weierstrass theorem in ℝⁿ: every bounded sequence of points has a convergent subsequence

@@ -38,14 +38,14 @@ Every theorem, by subject. A theorem appears under each of its areas.
 
 ## Topology
 
-- General topology (0)
+- [General topology](general_topology.md) (1)
 - Algebraic topology (0)
 - Manifolds (0)
 
 ## Analysis
 
 - [Inequalities](inequalities.md) (3)
-- [Real analysis and calculus](real_analysis.md) (7)
+- [Real analysis and calculus](real_analysis.md) (8)
 - [Sequences and series](sequences_and_series.md) (5)
 - Complex analysis (0)
 - Measure and integration (0)
