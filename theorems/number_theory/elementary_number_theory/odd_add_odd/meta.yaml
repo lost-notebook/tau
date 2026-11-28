@@ -1,0 +1,43 @@
+id: odd_add_odd
+title: The sum of two odd numbers is even
+aliases: ["odd plus odd is even", "sum of two odd integers", "odd + odd = even"]
+status: proven
+
+statement:
+  informal: >-
+    If m and n are odd integers, then m + n is even.
+  lean_reading: >-
+    For all integers m and n: if m is odd and n is odd, then m + n is even.
+    In Mathlib, "x is odd" means there is an integer k with x = 2k + 1, and
+    "x is even" means there is an integer r with x = r + r.
+
+categories: [elementary_number_theory]
+level: 1
+
+primary_proof: pairing
+proofs:
+  - id: pairing
+    title: Pairing proof
+    style: explanatory
+    techniques: [direct, algebraic_manipulation]
+    difficulty: 1
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [even_add_even]
+
+wanted: []
+
+mathlib: [Odd.add_odd]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Parity_(mathematics)
+    supports: definition of even and odd, and the rule odd ± odd = even
+
+review:
+  statement: pending
+  explanation: pending

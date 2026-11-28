@@ -11,3 +11,4 @@ Divisibility, primes, GCD, congruences, irrationality.
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
 | [The sum of two even numbers is even](../theorems/number_theory/elementary_number_theory/even_add_even/README.md) | 1 | Elementary number theory | If m and n are even integers, then m + n is even. |
+| [The sum of two odd numbers is even](../theorems/number_theory/elementary_number_theory/odd_add_odd/README.md) | 1 | Elementary number theory | If m and n are odd integers, then m + n is even. |

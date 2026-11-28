@@ -12,3 +12,4 @@ Assume the hypotheses and derive the conclusion step by step.
 | [De Morgan's laws](../theorems/foundations/logic/de_morgan_laws/README.md) | [Case analysis proof](../theorems/foundations/logic/de_morgan_laws/proofs/case_analysis/README.md) | 0 |
 | [The composition of one-to-one functions is one-to-one](../theorems/foundations/set_theory/injective_comp/README.md) | [Direct proof](../theorems/foundations/set_theory/injective_comp/proofs/direct/README.md) | 0 |
 | [The sum of two even numbers is even](../theorems/number_theory/elementary_number_theory/even_add_even/README.md) | [Pairing proof](../theorems/number_theory/elementary_number_theory/even_add_even/proofs/pairing/README.md) | 1 |
+| [The sum of two odd numbers is even](../theorems/number_theory/elementary_number_theory/odd_add_odd/README.md) | [Pairing proof](../theorems/number_theory/elementary_number_theory/odd_add_odd/proofs/pairing/README.md) | 1 |

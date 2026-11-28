@@ -4,7 +4,7 @@
 
 Every proof, by the method it uses.
 
-- [Direct proof](direct.md) (4): Assume the hypotheses and derive the conclusion step by step.
+- [Direct proof](direct.md) (5): Assume the hypotheses and derive the conclusion step by step.
 - Proof by contradiction (0): Assume the statement is false and derive an impossibility.
 - Contrapositive (0): Prove 'not B implies not A' instead of 'A implies B'.
 - [Induction](induction.md) (1): Prove a base case and that each case implies the next.
@@ -13,7 +13,7 @@ Every proof, by the method it uses.
 - [Case analysis](case_analysis.md) (1): Split into cases and prove each.
 - Construction (0): Prove existence by building the object explicitly.
 - Counterexample (0): Disprove a claim with one specific example.
-- [Algebraic manipulation](algebraic_manipulation.md) (1): The proof is mainly a calculation or rearrangement of expressions.
+- [Algebraic manipulation](algebraic_manipulation.md) (2): The proof is mainly a calculation or rearrangement of expressions.
 - Double counting (0): Count the same set in two ways.
 - [Bijection](bijection.md) (1): Match two sets one-to-one to show they have the same size.
 - Pigeonhole principle (0): More objects than boxes forces two objects into one box.

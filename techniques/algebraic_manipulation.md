@@ -9,3 +9,4 @@ The proof is mainly a calculation or rearrangement of expressions.
 | Theorem | Proof | Level |
 |---|---|---|
 | [The sum of two even numbers is even](../theorems/number_theory/elementary_number_theory/even_add_even/README.md) | [Pairing proof](../theorems/number_theory/elementary_number_theory/even_add_even/proofs/pairing/README.md) | 1 |
+| [The sum of two odd numbers is even](../theorems/number_theory/elementary_number_theory/odd_add_odd/README.md) | [Pairing proof](../theorems/number_theory/elementary_number_theory/odd_add_odd/proofs/pairing/README.md) | 1 |

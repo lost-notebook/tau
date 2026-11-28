@@ -48,6 +48,7 @@ Mathlib defines `Even x` as "there is an integer `r` with `x = r + r`", which is
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
+- **Related:** [The sum of two odd numbers is even](../odd_add_odd/README.md)
 - **Wanted (not in the library yet):** The sum of an even number and an odd number is odd
 <!-- END GENERATED: connections -->
 

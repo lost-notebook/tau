@@ -65,12 +65,30 @@
       "proofs": [
         "direct"
       ]
+    },
+    {
+      "id": "odd_add_odd",
+      "title": "The sum of two odd numbers is even",
+      "level": 1,
+      "categories": [
+        "elementary_number_theory"
+      ],
+      "path": "theorems/number_theory/elementary_number_theory/odd_add_odd",
+      "status": "proven",
+      "proofs": [
+        "pairing"
+      ]
     }
   ],
   "edges": [
     {
       "source": "contrapositive_equivalence",
       "target": "de_morgan_laws",
+      "type": "related"
+    },
+    {
+      "source": "odd_add_odd",
+      "target": "even_add_even",
       "type": "related"
     }
   ]

@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the sum of two odd numbers is even (Level 1)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/elementary_number_theory/odd_add_odd/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** For integers m and n, if both are odd then m + n is even: the two leftover 1s pair up. Dot diagram of 5 + 7 = 12; related to the even + even theorem (reverse link generated).
+- **Why:** Level 1 of the roadmap, easy to hard.
+- **Impact:** Adds a `related` link to `even_add_even`; the reverse link is generated. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the sum of two even numbers is even (Level 1)
 
 - **Type:** theorem
