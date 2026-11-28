@@ -1,0 +1,48 @@
+id: bezout_identity
+title: Bézout's identity
+aliases: ["Bezout's identity", "Bézout's lemma", "Bezout lemma", "gcd as a linear combination"]
+status: proven
+
+statement:
+  informal: >-
+    For any integers a and b, there are integers x and y such that
+    gcd(a, b) = a·x + b·y.
+  lean_reading: >-
+    For all integers a and b, there exist integers x and y such that the greatest
+    common divisor of a and b (Int.gcd a b, a natural number, here viewed as an
+    integer) equals a * x + b * y.
+
+categories: [elementary_number_theory]
+level: 1
+
+primary_proof: euclidean_algorithm
+proofs:
+  - id: euclidean_algorithm
+    title: Euclidean algorithm proof
+    style: explanatory
+    techniques: [strong_induction, algebraic_manipulation]
+    difficulty: 3
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "gcd(a, b) is the smallest positive number of the form a·x + b·y"
+  - "The Euclidean algorithm computes gcd(a, b) and always stops"
+
+mathlib: [Int.gcd_eq_gcd_ab, Nat.gcd_rec]
+
+sources:
+  - url: https://proofwiki.org/wiki/B%C3%A9zout%27s_Identity
+    supports: statement (for a and b not both zero) and proofs
+  - url: https://en.wikipedia.org/wiki/B%C3%A9zout%27s_identity
+    supports: statement, the extended Euclidean algorithm, and examples
+
+review:
+  statement: pending
+  explanation: pending

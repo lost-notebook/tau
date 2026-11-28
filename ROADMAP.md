@@ -40,7 +40,7 @@ Elementary number theory.
 | There are infinitely many primes | `infinitely_many_primes` | `elementary_number_theory` | uses `exists_prime_factor` | [done](theorems/number_theory/elementary_number_theory/infinitely_many_primes/) |
 | √2 is irrational | `sqrt_two_irrational` | `elementary_number_theory` | | planned |
 | Euclid's lemma: if a prime divides ab, it divides a or b | `euclid_lemma` | `elementary_number_theory` | uses `bezout_identity` | planned |
-| Bézout's identity: gcd(a, b) = ax + by for some integers x, y | `bezout_identity` | `elementary_number_theory` | | planned |
+| Bézout's identity: gcd(a, b) = ax + by for some integers x, y | `bezout_identity` | `elementary_number_theory` | | [done](theorems/number_theory/elementary_number_theory/bezout_identity/) |
 | Fundamental theorem of arithmetic: every number factors uniquely into primes | `fundamental_theorem_of_arithmetic` | `elementary_number_theory` | uses `exists_prime_factor`, `euclid_lemma` | planned |
 
 ## Level 2: School mathematics

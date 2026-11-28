@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Bezout's identity (Level 1)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/elementary_number_theory/bezout_identity/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** gcd(a, b) = a*x + b*y for all integers a and b, proved by following Euclid's algorithm (gcd(m, n) = gcd(n mod m, m)) and then fixing signs. The README includes the worked example gcd(240, 46) = 47*46 - 9*240 and notes that this version also covers a = b = 0.
+- **Why:** Level 1 of the roadmap, easy to hard.
+- **Impact:** The statement also covers a = b = 0 (Lean defines gcd(0, 0) = 0); the README explains this. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add there are infinitely many primes (Level 1)
 
 - **Type:** theorem

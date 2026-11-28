@@ -10,6 +10,7 @@ Divisibility, primes, GCD, congruences, irrationality.
 
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
+| [Bézout's identity](../theorems/number_theory/elementary_number_theory/bezout_identity/README.md) | 1 | Elementary number theory | For any integers a and b, there are integers x and y such that gcd(a, b) = a·x + b·y. |
 | [Divisibility is transitive](../theorems/number_theory/elementary_number_theory/divisibility_transitive/README.md) | 1 | Elementary number theory | For integers a, b and c: if a divides b and b divides c, then a divides c. |
 | [Every number greater than 1 has a prime factor](../theorems/number_theory/elementary_number_theory/exists_prime_factor/README.md) | 1 | Elementary number theory | Every natural number n ≥ 2 is divisible by at least one prime. |
 | [The sum of two even numbers is even](../theorems/number_theory/elementary_number_theory/even_add_even/README.md) | 1 | Elementary number theory | If m and n are even integers, then m + n is even. |

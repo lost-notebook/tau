@@ -1,6 +1,19 @@
 {
   "nodes": [
     {
+      "id": "bezout_identity",
+      "title": "Bézout's identity",
+      "level": 1,
+      "categories": [
+        "elementary_number_theory"
+      ],
+      "path": "theorems/number_theory/elementary_number_theory/bezout_identity",
+      "status": "proven",
+      "proofs": [
+        "euclidean_algorithm"
+      ]
+    },
+    {
       "id": "card_powerset",
       "title": "A set with n elements has 2ⁿ subsets",
       "level": 0,
