@@ -1,0 +1,52 @@
+id: quadratic_formula
+title: The quadratic formula
+aliases: ["solution of the quadratic equation", "roots of a quadratic", "x = (-b ± √(b² - 4ac)) / 2a", "abc formula", "midnight formula"]
+status: proven
+
+statement:
+  informal: >-
+    Let a, b, c be real numbers with a ≠ 0 and b² − 4ac ≥ 0. A real number x
+    solves ax² + bx + c = 0 if and only if x = (−b + √(b² − 4ac)) / (2a) or
+    x = (−b − √(b² − 4ac)) / (2a).
+  lean_reading: >-
+    For all real numbers a, b, c and x: if a is not 0 and b² − 4·a·c is at least
+    0, then a·x² + b·x + c = 0 holds if and only if x equals
+    (−b + Real.sqrt (b² − 4·a·c)) / (2·a) or x equals
+    (−b − Real.sqrt (b² − 4·a·c)) / (2·a). Real.sqrt is the non-negative square
+    root.
+
+categories: [elementary_algebra, polynomials]
+level: 2
+
+primary_proof: completing_the_square
+proofs:
+  - id: completing_the_square
+    title: Completing the square proof
+    style: explanatory
+    techniques: [algebraic_manipulation]
+    difficulty: 2
+
+relations:
+  uses: [square_of_sum]
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "A real quadratic with negative discriminant has no real roots"
+  - "The quadratic formula over the complex numbers (every quadratic has two complex roots)"
+  - "Vieta's formulas: the roots of ax² + bx + c add up to −b/a and multiply to c/a"
+
+mathlib: [quadratic_eq_zero_iff, discrim, sq_eq_sq_iff_eq_or_eq_neg, Real.sq_sqrt]
+
+sources:
+  - url: https://proofwiki.org/wiki/Quadratic_Formula
+    supports: statement, the cases by sign of b² − 4ac for real coefficients, and the proof by completing the square via (2ax + b)² = b² − 4ac
+  - url: https://en.wikipedia.org/wiki/Quadratic_formula
+    supports: statement, the discriminant and the number of real roots, and the derivation by completing the square
+
+review:
+  statement: pending
+  explanation: pending

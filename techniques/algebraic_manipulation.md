@@ -15,3 +15,4 @@ The proof is mainly a calculation or rearrangement of expressions.
 | [Difference of two squares](../theorems/algebra/elementary_algebra/difference_of_squares/README.md) | [Distributive law proof](../theorems/algebra/elementary_algebra/difference_of_squares/proofs/distributive_law/README.md) | 2 |
 | [Square of a sum](../theorems/algebra/elementary_algebra/square_of_sum/README.md) | [Distributive law proof](../theorems/algebra/elementary_algebra/square_of_sum/proofs/distributive_law/README.md) | 2 |
 | [Sum of the first n natural numbers](../theorems/analysis/sequences_and_series/sum_first_n_naturals/README.md) | [Gauss's pairing proof](../theorems/analysis/sequences_and_series/sum_first_n_naturals/proofs/pairing/README.md) | 2 |
+| [The quadratic formula](../theorems/algebra/elementary_algebra/quadratic_formula/README.md) | [Completing the square proof](../theorems/algebra/elementary_algebra/quadratic_formula/proofs/completing_the_square/README.md) | 2 |

@@ -12,6 +12,7 @@ School algebra, identities, equations, manipulation of expressions.
 |---|---|---|---|
 | [Difference of two squares](../theorems/algebra/elementary_algebra/difference_of_squares/README.md) | 2 | Elementary algebra | For all real numbers a and b, a² − b² = (a + b)(a − b). |
 | [Square of a sum](../theorems/algebra/elementary_algebra/square_of_sum/README.md) | 2 | Elementary algebra | For all real numbers a and b, (a + b)² = a² + 2ab + b². |
+| [The quadratic formula](../theorems/algebra/elementary_algebra/quadratic_formula/README.md) | 2 | Elementary algebra, Polynomials | Let a, b, c be real numbers with a ≠ 0 and b² − 4ac ≥ 0. A real number x solves ax² + bx + c = 0 if and only if x = (−b + √(b² − 4ac)) / (2a) or x = (−b − √(b² − 4ac)) / (2a). |
 
 ## Also related to this area
 

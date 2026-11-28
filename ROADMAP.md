@@ -53,7 +53,7 @@ Algebra, geometry, inequalities.
 | a² − b² = (a + b)(a − b) | `difference_of_squares` | `elementary_algebra` | related `square_of_sum` | [done](theorems/algebra/elementary_algebra/difference_of_squares/) |
 | 1 + 2 + … + n = n(n + 1)/2 | `sum_first_n_naturals` | `sequences_and_series`, `elementary_algebra` | related `sum_first_n_odds` | [done](theorems/analysis/sequences_and_series/sum_first_n_naturals/) |
 | 1 + 3 + 5 + … + (2n − 1) = n² | `sum_first_n_odds` | `sequences_and_series`, `elementary_algebra` | related `sum_first_n_naturals` | [done](theorems/analysis/sequences_and_series/sum_first_n_odds/) |
-| The quadratic formula | `quadratic_formula` | `elementary_algebra`, `polynomials` | uses `square_of_sum` | planned |
+| The quadratic formula | `quadratic_formula` | `elementary_algebra`, `polynomials` | uses `square_of_sum` | [done](theorems/algebra/elementary_algebra/quadratic_formula/) |
 | AM–GM for two numbers: (a + b)/2 ≥ √(ab) | `am_gm_two` | `inequalities` | uses `square_of_sum` | planned |
 | Triangle inequality: \|a + b\| ≤ \|a\| + \|b\| | `triangle_inequality_real` | `inequalities` | | planned |
 | The angles of a triangle add up to 180° | `triangle_angle_sum` | `euclidean_geometry` | | planned |

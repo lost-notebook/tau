@@ -19,8 +19,8 @@ Every theorem, by subject. A theorem appears under each of its areas.
 
 ## Algebra
 
-- [Elementary algebra](elementary_algebra.md) (4)
-- Polynomials (0)
+- [Elementary algebra](elementary_algebra.md) (5)
+- [Polynomials](polynomials.md) (1)
 - Linear algebra (0)
 - Group theory (0)
 - Rings and modules (0)

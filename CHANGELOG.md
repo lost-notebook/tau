@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the quadratic formula (Level 2)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/algebra/elementary_algebra/quadratic_formula/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** For real a, b, c with a != 0 and b^2 - 4ac >= 0, a real x solves ax^2 + bx + c = 0 if and only if x = (-b +- sqrt(b^2 - 4ac)) / (2a). Both hypotheses are needed because Lean's division by zero and square root of a negative number both return 0. Proof by completing the square: (2ax + b)^2 = 4a(ax^2 + bx + c) + (b^2 - 4ac), expanded with square_of_sum (a real Lean import), then take square roots and solve. Includes the parabola y = x^2 - 2x - 3 with its roots -1 and 3.
+- **Why:** Level 2 of the roadmap, easy to hard.
+- **Impact:** Assumes a ≠ 0 and b² − 4ac ≥ 0 and states the "if and only if" (both formulas are roots and there are no others). Uses `square_of_sum` through a real Lean import. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the sum of the first n odd numbers (Level 2)
 
 - **Type:** theorem
