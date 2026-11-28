@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Szemerédi's regularity lemma (Level 7)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/combinatorics/graph_theory/szemeredi_regularity_lemma/`; generated pages; `ROADMAP.md` (its row); `README.md` (79 theorems)
+- **What:** Added `szemeredi_regularity_lemma`: for every real ε > 0 and natural number l there is M such that for every finite simple graph G on a vertex type V with l ≤ |V|, there is a partition P of the vertices that is an equipartition, has between l and M parts, and is ε-uniform in Mathlib's sense (`Finpartition.IsUniform`: at most ε · k(k − 1) ordered pairs of different parts fail `SimpleGraph.IsUniform`). The README explains every parameter, compares this with the textbook version (size-weighted bad pairs, "at least M vertices"), and sketches the energy increment proof (energy between 0 and 1, refinement along witnesses of non-uniformity raises it by ε⁵/4, at most 4/ε⁵ rounds, tower-type bound). Includes a figure of an ε-uniform equipartition with the definition of an ε-uniform pair. The Lean proof picks M = `SzemerediRegularity.bound ε l` and applies Mathlib's `szemeredi_regularity`.
+- **Why:** Next Level 7A theorem of the roadmap, the start of the "Additive combinatorics" chain. Built on the `level-5` branch.
+- **Impact:** No id change. No planned connections. Style is `mathlib`, stated at the top of the proof README, which marks the proof as a sketch. Statement choice: Mathlib's equipartition version with the bound quantified before the graph, so M depends only on ε and l; this is equivalent to the usual statements up to changing constants, as the README explains. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the Cauchy–Davenport theorem (Level 7)
 
 - **Type:** theorem

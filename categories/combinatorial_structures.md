@@ -13,3 +13,9 @@ Designs, extremal and Ramsey-type results.
 | [Hall's marriage theorem](../theorems/combinatorics/combinatorial_structures/hall_marriage_theorem/README.md) | 6 | Combinatorial structures, Graph theory | A finite family of finite sets A₁, …, Aₙ has a system of distinct representatives (elements xᵢ ∈ Aᵢ, all different) if and only if every k of the sets together contain at least k elements. Equivalently, a finite bipartite graph has a matching covering one side X exactly when every set W of vertices of X has at least |W| neighbours. |
 | [Cauchy–Davenport theorem](../theorems/combinatorics/combinatorial_structures/cauchy_davenport/README.md) | 7 | Combinatorial structures | Let p be a prime and let A and B be nonempty sets of integers modulo p. Then the sumset A + B = {a + b : a ∈ A, b ∈ B} has at least min(p, |A| + |B| − 1) elements. |
 | [Erdős–Ginzburg–Ziv theorem](../theorems/combinatorics/combinatorial_structures/erdos_ginzburg_ziv/README.md) | 7 | Combinatorial structures, Elementary number theory | For every positive integer n, among any 2n − 1 integers (repetitions allowed) there are n whose sum is divisible by n. |
+
+## Also related to this area
+
+| Theorem | Level | Areas | Statement |
+|---|---|---|---|
+| [Szemerédi's regularity lemma](../theorems/combinatorics/graph_theory/szemeredi_regularity_lemma/README.md) | 7 | Graph theory, Combinatorial structures | For every ε > 0 and every positive integer l there is a number M, depending only on ε and l, such that the vertex set of every finite graph with at least l vertices can be split into k parts, with l ≤ k ≤ M, whose sizes differ by at most 1, so that all but at most an ε fraction of the pairs of parts are ε-uniform (ε-regular). |

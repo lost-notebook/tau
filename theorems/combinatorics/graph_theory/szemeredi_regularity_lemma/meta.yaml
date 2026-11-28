@@ -1,0 +1,63 @@
+id: szemeredi_regularity_lemma
+title: Szemerédi's regularity lemma
+aliases: ["Szemeredi regularity lemma", "Szemerédi regularity lemma", "regularity lemma", "SRL", "ε-regular partition", "epsilon-uniform equipartition"]
+status: proven
+
+statement:
+  informal: >-
+    For every ε > 0 and every positive integer l there is a number M,
+    depending only on ε and l, such that the vertex set of every finite graph
+    with at least l vertices can be split into k parts, with l ≤ k ≤ M, whose
+    sizes differ by at most 1, so that all but at most an ε fraction of the
+    pairs of parts are ε-uniform (ε-regular).
+  lean_reading: >-
+    For every real number ε with 0 < ε and every natural number l, there is a
+    natural number M such that: for every finite type V (in the lowest
+    universe, with decidable equality) and every simple graph G on V (with
+    decidable adjacency), if l is at most the number of vertices of V, then
+    there is a partition P of the set of all vertices into nonempty parts such
+    that P is an equipartition (any two parts differ in size by at most 1), the
+    number of parts of P is at least l and at most M, and P is ε-uniform for G
+    in Mathlib's sense (Finpartition.IsUniform): the number of ordered pairs
+    (U, W) of different parts that are not ε-uniform is at most ε times
+    k(k − 1), where k is the number of parts, and a pair (U, W) is ε-uniform
+    (SimpleGraph.IsUniform) when every U′ ⊆ U and W′ ⊆ W with |U′| ≥ ε|U| and
+    |W′| ≥ ε|W| have an edge density that differs from the edge density of
+    (U, W) by less than ε.
+
+categories: [graph_theory, combinatorial_structures]
+level: 7
+
+primary_proof: energy_increment
+proofs:
+  - id: energy_increment
+    title: Proof by energy increment
+    style: mathlib
+    techniques: [construction, induction]
+    difficulty: 5
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Triangle removal lemma: a graph on n vertices with o(n³) triangles can be made triangle-free by removing o(n²) edges"
+  - "Graph counting lemma: in ε-regular pairs, the number of copies of a small graph is close to what the edge densities predict"
+  - "Szemerédi's theorem: every subset of the integers with positive upper density contains arbitrarily long arithmetic progressions"
+  - "Gowers's lower bound: the number of parts in the regularity lemma must sometimes grow like a tower of exponentials in 1/ε"
+
+mathlib: [szemeredi_regularity, SzemerediRegularity.bound, SzemerediRegularity.initialBound, SzemerediRegularity.stepBound, SzemerediRegularity.energy_increment, Finpartition.energy, Finpartition.IsUniform, SimpleGraph.IsUniform, Finpartition.IsEquipartition]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Szemer%C3%A9di_regularity_lemma
+    supports: statement (for every ε > 0 and m there is M such that every large graph has an ε-regular partition into k parts with m ≤ k ≤ M), the definitions of edge density, ε-regular pair and ε-regular partition, the proof by the energy increment argument (energy between 0 and 1, refinements do not lower it, the energy boost from witnesses of irregularity, an increase of ε⁵ per step), the equitable version, the tower-type bound and Gowers's lower bound, the use with the counting and removal lemmas for Roth's theorem, and the history (Szemerédi 1975 and 1978)
+  - url: https://github.com/leanprover-community/mathlib4/blob/master/Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean
+    supports: the version proved here (for every ε > 0 and l there is M such that every graph on at least l vertices has an ε-uniform equipartition into between l and M parts) and the outline of its proof (energy, a starting equipartition, breaking parts along witnesses of non-uniformity, a fixed energy increase, termination because the energy is at most 1)
+
+review:
+  statement: pending
+  explanation: pending

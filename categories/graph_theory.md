@@ -11,6 +11,7 @@ Graphs, trees, colourings, paths.
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
 | [Handshake lemma](../theorems/combinatorics/graph_theory/handshake_lemma/README.md) | 4 | Graph theory | In every finite simple graph, the degrees of all vertices add up to twice the number of edges; in particular, the sum of the degrees is even. |
+| [Szemerédi's regularity lemma](../theorems/combinatorics/graph_theory/szemeredi_regularity_lemma/README.md) | 7 | Graph theory, Combinatorial structures | For every ε > 0 and every positive integer l there is a number M, depending only on ε and l, such that the vertex set of every finite graph with at least l vertices can be split into k parts, with l ≤ k ≤ M, whose sizes differ by at most 1, so that all but at most an ε fraction of the pairs of parts are ε-uniform (ε-regular). |
 
 ## Also related to this area
 

@@ -7,11 +7,11 @@ Every proof, by the method it uses.
 - [Direct proof](direct.md) (22): Assume the hypotheses and derive the conclusion step by step.
 - [Proof by contradiction](contradiction.md) (15): Assume the statement is false and derive an impossibility.
 - Contrapositive (0): Prove 'not B implies not A' instead of 'A implies B'.
-- [Induction](induction.md) (11): Prove a base case and that each case implies the next.
+- [Induction](induction.md) (12): Prove a base case and that each case implies the next.
 - [Strong induction](strong_induction.md) (9): Use all smaller cases to prove the next one.
 - [Infinite descent](infinite_descent.md) (3): Show a solution would give a smaller one forever, which is impossible.
 - [Case analysis](case_analysis.md) (10): Split into cases and prove each.
-- [Construction](construction.md) (14): Prove existence by building the object explicitly.
+- [Construction](construction.md) (15): Prove existence by building the object explicitly.
 - Counterexample (0): Disprove a claim with one specific example.
 - [Algebraic manipulation](algebraic_manipulation.md) (19): The proof is mainly a calculation or rearrangement of expressions.
 - [Double counting](double_counting.md) (4): Count the same set in two ways.

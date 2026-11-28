@@ -987,6 +987,20 @@
       ]
     },
     {
+      "id": "szemeredi_regularity_lemma",
+      "title": "Szemerédi's regularity lemma",
+      "level": 7,
+      "categories": [
+        "graph_theory",
+        "combinatorial_structures"
+      ],
+      "path": "theorems/combinatorics/graph_theory/szemeredi_regularity_lemma",
+      "status": "proven",
+      "proofs": [
+        "energy_increment"
+      ]
+    },
+    {
       "id": "triangle_angle_sum",
       "title": "The angles of a triangle add up to 180°",
       "level": 2,
