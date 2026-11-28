@@ -56,7 +56,7 @@ Algebra, geometry, inequalities.
 | The quadratic formula | `quadratic_formula` | `elementary_algebra`, `polynomials` | uses `square_of_sum` | [done](theorems/algebra/elementary_algebra/quadratic_formula/) |
 | AM–GM for two numbers: (a + b)/2 ≥ √(ab) | `am_gm_two` | `inequalities` | related `square_of_sum` | [done](theorems/analysis/inequalities/am_gm_two/) |
 | Triangle inequality: \|a + b\| ≤ \|a\| + \|b\| | `triangle_inequality_real` | `inequalities` | | [done](theorems/analysis/inequalities/triangle_inequality_real/) |
-| The angles of a triangle add up to 180° | `triangle_angle_sum` | `euclidean_geometry` | | planned |
+| The angles of a triangle add up to 180° | `triangle_angle_sum` | `euclidean_geometry` | | [done](theorems/geometry/euclidean_geometry/triangle_angle_sum/) |
 | The Pythagorean theorem | `pythagorean_theorem` | `euclidean_geometry`, `elementary_algebra` | uses `square_of_sum` | planned |
 
 ## Level 3: Pre-university

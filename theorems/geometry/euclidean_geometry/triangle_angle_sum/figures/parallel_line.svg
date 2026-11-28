@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" width="560" height="380" font-family="Helvetica, Arial, sans-serif">
+  <title>The angles of a triangle add up to 180 degrees</title>
+  <desc>Triangle ABC with A at the top and side BC at the bottom. A dashed line through A runs parallel to BC. The angle beta at B (blue) reappears at A between the parallel line and side AB, and the angle gamma at C (orange) reappears at A between side AC and the parallel line. At A, these two copies and the angle alpha of the triangle together fill the straight line, which is 180 degrees.</desc>
+  <rect width="560" height="380" fill="#ffffff"/>
+  <text x="280.0" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#000">α + β + γ = 180°</text>
+  <path d="M80,300 L108.5,263.9 A46,46 0 0 1 126.0,300.0 Z" fill="#7fb3e0" fill-opacity="0.6" stroke="#000" stroke-width="1"/>
+  <path d="M470,300 L424.0,300.0 A46,46 0 0 1 433.9,271.4 Z" fill="#f2b880" fill-opacity="0.7" stroke="#000" stroke-width="1"/>
+  <path d="M230,110 L201.5,146.1 A46,46 0 0 1 184.0,110.0 Z" fill="#7fb3e0" fill-opacity="0.6" stroke="#000" stroke-width="1"/>
+  <path d="M230,110 L276.0,110.0 A46,46 0 0 1 266.1,138.6 Z" fill="#f2b880" fill-opacity="0.7" stroke="#000" stroke-width="1"/>
+  <path d="M230,110 L256.7,131.1 A34,34 0 0 1 208.9,136.7 Z" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <line x1="30" y1="110" x2="530" y2="110" stroke="#000" stroke-width="1.5" stroke-dasharray="7,5"/>
+  <polygon points="230,110 80,300 470,300" fill="none" stroke="#000" stroke-width="2"/>
+  <text x="139.4" y="277.2" text-anchor="middle" font-size="18" fill="#000">β</text>
+  <text x="407.7" y="284.3" text-anchor="middle" font-size="18" fill="#000">γ</text>
+  <text x="170.6" y="144.8" text-anchor="middle" font-size="18" fill="#000">β</text>
+  <text x="292.3" y="137.7" text-anchor="middle" font-size="18" fill="#000">γ</text>
+  <text x="236.0" y="167.6" text-anchor="middle" font-size="18" fill="#000">α</text>
+  <text x="230" y="96" text-anchor="middle" font-size="18" font-weight="bold" fill="#000">A</text>
+  <text x="64" y="316" text-anchor="middle" font-size="18" font-weight="bold" fill="#000">B</text>
+  <text x="486" y="316" text-anchor="middle" font-size="18" font-weight="bold" fill="#000">C</text>
+  <text x="526" y="100" text-anchor="end" font-size="13" fill="#000">line through A parallel to BC</text>
+  <text x="280.0" y="364" text-anchor="middle" font-size="14" fill="#000">At A, the angles β, α, γ fill a straight line: 180°</text>
+</svg>

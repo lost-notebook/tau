@@ -1,0 +1,51 @@
+id: triangle_angle_sum
+title: The angles of a triangle add up to 180°
+aliases: ["angle sum of a triangle", "sum of angles of a triangle", "triangle angle sum theorem", "triangle postulate", "Euclid I.32"]
+status: proven
+
+statement:
+  informal: >-
+    In any triangle in the Euclidean plane, the three interior angles add up to
+    180° (π radians, two right angles).
+  lean_reading: >-
+    For all points A, B and C of the Euclidean plane (EuclideanSpace ℝ (Fin 2)):
+    if A ≠ B, B ≠ C and C ≠ A, then the angle at A between B and C, plus the
+    angle at B between A and C, plus the angle at C between A and B, equals π.
+    Each angle is the unoriented angle between the two rays from the vertex, a
+    real number from 0 to π.
+
+categories: [euclidean_geometry]
+level: 2
+
+primary_proof: parallel_line
+proofs:
+  - id: parallel_line
+    title: Parallel line proof
+    style: mathlib
+    techniques: [direct]
+    difficulty: 2
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Alternate angles: a line crossing two parallel lines makes equal alternate angles"
+  - "Exterior angle theorem: an exterior angle of a triangle equals the sum of the two opposite interior angles"
+  - "The angles of a convex polygon with n sides add up to (n − 2) · 180°"
+
+mathlib: [EuclideanGeometry.angle_add_angle_add_angle_eq_pi, InnerProductGeometry.angle_add_angle_sub_add_angle_sub_eq_pi, EuclideanGeometry.angle]
+
+sources:
+  - url: https://proofwiki.org/wiki/Sum_of_Angles_of_Triangle_equals_Two_Right_Angles
+    supports: statement (Euclid, Elements I.32) and the proof with a line through one vertex parallel to the opposite side, using equal alternate angles
+  - url: https://en.wikipedia.org/wiki/Sum_of_angles_of_a_triangle
+    supports: statement in Euclidean space (180°, π radians), its equivalence with the parallel postulate, and that the sum differs in spherical and hyperbolic geometry
+
+review:
+  statement: pending
+  explanation: pending

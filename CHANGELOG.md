@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the angles of a triangle add up to 180 degrees (Level 2)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/geometry/euclidean_geometry/triangle_angle_sum/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** For three different points A, B, C of the Euclidean plane (EuclideanSpace R (Fin 2)), the unoriented angles at A, B and C add up to pi. Flat (collinear) triangles are included and also sum to pi. The README explains the classic proof with a line through A parallel to BC. The Lean proof is mathlib-style: it applies EuclideanGeometry.angle_add_angle_add_angle_eq_pi (proved with vectors) and reorders the angles; the proof README says so plainly. Includes the parallel-line diagram.
+- **Why:** Level 2 of the roadmap, easy to hard.
+- **Impact:** Proof style `mathlib`: the README explains the classic parallel-line proof, but the Lean proof applies Mathlib's `EuclideanGeometry.angle_add_angle_add_angle_eq_pi` (proved with vectors), and the proof README says so. The statement asks for three different points in the plane and also covers flat (collinear) triangles. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the triangle inequality for real numbers (Level 2)
 
 - **Type:** theorem

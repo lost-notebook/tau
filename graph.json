@@ -252,6 +252,19 @@
       ]
     },
     {
+      "id": "triangle_angle_sum",
+      "title": "The angles of a triangle add up to 180°",
+      "level": 2,
+      "categories": [
+        "euclidean_geometry"
+      ],
+      "path": "theorems/geometry/euclidean_geometry/triangle_angle_sum",
+      "status": "proven",
+      "proofs": [
+        "parallel_line"
+      ]
+    },
+    {
       "id": "triangle_inequality_real",
       "title": "Triangle inequality for real numbers",
       "level": 2,
