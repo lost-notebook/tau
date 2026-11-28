@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add there are infinitely many primes of the form 4k + 3 (Level 5)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/elementary_number_theory/infinitely_many_primes_3_mod_4/`; generated pages; `exists_prime_factor/README.md` and `infinitely_many_primes/README.md` (generated connections only); `ROADMAP.md` (its row, with the added `uses` link); `README.md`
+- **What:** Added `infinitely_many_primes_3_mod_4`: `{p : ℕ | p.Prime ∧ p % 4 = 3}.Infinite`. The explanatory Lean proof follows Euclid's proof with 4·N! − 1: a lemma, by strong induction with the library's `exists_prime_factor` (a real import), shows that every number with remainder 3 mod 4 has a prime factor with remainder 3 (a prime factor of the form 4k + 1 can be divided out); for 4·N! − 1 that prime cannot be ≤ N, since it would then divide 1. Explained with a table of 4·N! − 1 and their factors instead of a diagram.
+- **Why:** Next Level 5 theorem of the roadmap. Built on the `level-5` branch.
+- **Impact:** No id change. Confirms the planned connection `related: [infinitely_many_primes]` and adds `uses: [exists_prime_factor]`. Proof choice that differs from the textbook: 4·N! − 1 instead of 4·p₁⋯p_k − 1 (the README explains that both rest on the same lemma). `infinitely_many_primes`'s `wanted` list still names this theorem; that hand-written entry is left for the maintainers. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the Chinese remainder theorem (Level 5)
 
 - **Type:** theorem

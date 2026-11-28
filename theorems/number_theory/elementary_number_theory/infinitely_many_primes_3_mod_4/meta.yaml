@@ -1,0 +1,48 @@
+id: infinitely_many_primes_3_mod_4
+title: There are infinitely many primes of the form 4k + 3
+aliases: ["infinitely many primes congruent to 3 mod 4", "infinitely many primes of the form 4n − 1", "primes p ≡ 3 (mod 4) are infinite"]
+status: proven
+
+statement:
+  informal: >-
+    There are infinitely many prime numbers p that leave remainder 3 when
+    divided by 4, that is, primes of the form 4k + 3.
+  lean_reading: >-
+    The set of natural numbers p such that p is prime and p % 4 = 3 (the
+    remainder of p divided by 4 is 3) is an infinite set.
+
+categories: [elementary_number_theory]
+level: 5
+
+primary_proof: factorial
+proofs:
+  - id: factorial
+    title: Euclid-style proof with 4 · N! − 1
+    style: explanatory
+    techniques: [contradiction, strong_induction]
+    difficulty: 3
+
+relations:
+  uses: [exists_prime_factor]
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [infinitely_many_primes]
+
+wanted:
+  - "Dirichlet's theorem: for coprime a and d there are infinitely many primes of the form a + nd"
+  - "There are infinitely many primes of the form 4k + 1"
+  - "There are infinitely many primes of the form 6k + 5"
+
+mathlib: [Nat.infinite_setOfPred_prime_and_eq_mod, Set.infinite_of_not_bddAbove, Nat.dvd_factorial, Nat.mul_mod, Nat.strong_induction_on]
+
+sources:
+  - url: https://proofwiki.org/wiki/Infinite_Number_of_Primes_of_form_4n_-_1
+    supports: statement (infinitely many primes of the form 4n − 1, also presented as primes congruent to 3 mod 4) and the proof with N = 4 p₁ ⋯ p_k − 1, which has a prime factor of the form 4n − 1 because products of numbers of the form 4n + 1 are again of that form
+  - url: https://en.wikipedia.org/wiki/Dirichlet%27s_theorem_on_arithmetic_progressions
+    supports: the list of primes of the form 4n + 3, the Euclid-style proof that there are infinitely many of them (N = 4 p₁ ⋯ p_m − 1), and Dirichlet's general theorem (1837) of which this is a special case
+
+review:
+  statement: pending
+  explanation: pending
