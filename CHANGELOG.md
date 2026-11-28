@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the Chinese remainder theorem (Level 5)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/elementary_number_theory/chinese_remainder_theorem/` (the first theorem listed under `ring_theory`); generated pages (including the new `categories/ring_theory.md`); `bezout_identity/README.md` (generated connections only); `ROADMAP.md`; `README.md`
+- **What:** Added `chinese_remainder_theorem`: for coprime natural numbers m, n and integers a, b, there is an integer x with x ≡ a [ZMOD m] and x ≡ b [ZMOD n], and any two such x are congruent modulo m·n. The explanatory Lean proof imports the library's Bézout's identity: from m·u + n·v = 1, the number x = a·n·v + b·m·u solves both congruences, and multiplying a difference of two solutions by m·u + n·v shows m·n divides it. Includes a 3 × 5 table diagram of the numbers 0–14 by their remainders.
+- **Why:** Next Level 5 theorem of the roadmap. Built on the `level-5` branch.
+- **Impact:** No id change. Confirms the planned connection `uses: [bezout_identity]` (a real import). Statement choice: two moduli only (several pairwise coprime moduli listed under `wanted`); m, n are natural numbers and a, b, x integers; m = 0 or n = 0 is allowed and harmless (then the other modulus is 1), as the README explains. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Wilson's theorem (Level 5)
 
 - **Type:** theorem

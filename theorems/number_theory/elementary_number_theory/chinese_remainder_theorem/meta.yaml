@@ -1,0 +1,52 @@
+id: chinese_remainder_theorem
+title: Chinese remainder theorem
+aliases: ["CRT", "Sunzi's theorem", "simultaneous congruences", "Chinese remainder theorem for two moduli"]
+status: proven
+
+statement:
+  informal: >-
+    If m and n are coprime, then for all integers a and b the congruences
+    x ≡ a (mod m) and x ≡ b (mod n) have a common solution x, and the solution
+    is unique modulo mn.
+  lean_reading: >-
+    For all natural numbers m and n with gcd(m, n) = 1 (Nat.Coprime m n), and
+    all integers a and b: (1) there is an integer x with x ≡ a modulo m and
+    x ≡ b modulo n (Int.ModEq, with m and n turned into integers); and (2) for
+    all integers x and y, if x and y both satisfy x ≡ a (mod m) and x ≡ b
+    (mod n), then x ≡ y modulo m · n.
+
+categories: [elementary_number_theory, ring_theory]
+level: 5
+
+primary_proof: bezout
+proofs:
+  - id: bezout
+    title: Bézout's identity proof
+    style: explanatory
+    techniques: [construction, algebraic_manipulation]
+    difficulty: 2
+
+relations:
+  uses: [bezout_identity]
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Chinese remainder theorem for any number of pairwise coprime moduli"
+  - "Ring isomorphism ℤ/mnℤ ≅ ℤ/mℤ × ℤ/nℤ for coprime m and n"
+  - "Euler's totient is multiplicative: φ(mn) = φ(m)φ(n) for coprime m and n"
+
+mathlib: [Nat.chineseRemainder, Nat.chineseRemainder_modEq_unique, ZMod.chineseRemainder, Int.modEq_iff_dvd, Int.gcd_natCast_natCast]
+
+sources:
+  - url: https://proofwiki.org/wiki/Chinese_Remainder_Theorem
+    supports: statement (for pairwise coprime positive moduli the system of congruences has a solution, unique modulo their product), the existence and uniqueness proofs, and the example x ≡ 2 (mod 3), 3 (mod 5), 2 (mod 7)
+  - url: https://en.wikipedia.org/wiki/Chinese_remainder_theorem
+    supports: statement, Sunzi's original problem and the history, the uniqueness proof (x − y is a multiple of each modulus, hence of their product), the construction for two moduli from Bézout's identity, and applications (computing with large integers, RSA)
+
+review:
+  statement: pending
+  explanation: pending

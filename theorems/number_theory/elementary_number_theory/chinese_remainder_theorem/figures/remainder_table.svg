@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" font-family="Helvetica, Arial, sans-serif">
+  <title>The numbers 0 to 14 by their remainders modulo 3 and modulo 5</title>
+  <desc>A table with 3 rows, for the remainders 0, 1, 2 when dividing by 3, and 5 columns, for the remainders 0 to 4 when dividing by 5. Each number from 0 to 14 is written in the cell of its two remainders. Every one of the 15 cells contains exactly one number. The cell for remainder 2 modulo 3 and remainder 3 modulo 5 is shaded orange and contains 8, the solution of x ≡ 2 (mod 3), x ≡ 3 (mod 5).</desc>
+  <rect width="680" height="340" fill="#ffffff"/>
+  <text x="340.0" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#000">Each x from 0 to 14 placed by (x mod 3, x mod 5)</text>
+  <text x="350.0" y="56" text-anchor="middle" font-size="14" fill="#000">remainder of x when divided by 5</text>
+  <text x="80" y="168.0" text-anchor="middle" font-size="14" fill="#000" transform="rotate(-90 80 168.0)">remainder mod 3</text>
+  <text x="190.0" y="80" text-anchor="middle" font-size="14" font-weight="bold" fill="#000">0</text>
+  <text x="270.0" y="80" text-anchor="middle" font-size="14" font-weight="bold" fill="#000">1</text>
+  <text x="350.0" y="80" text-anchor="middle" font-size="14" font-weight="bold" fill="#000">2</text>
+  <text x="430.0" y="80" text-anchor="middle" font-size="14" font-weight="bold" fill="#000">3</text>
+  <text x="510.0" y="80" text-anchor="middle" font-size="14" font-weight="bold" fill="#000">4</text>
+  <text x="132" y="121.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#000">0</text>
+  <text x="132" y="173.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#000">1</text>
+  <text x="132" y="225.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#000">2</text>
+  <rect x="150" y="90" width="80" height="52" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="190.0" y="122.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <rect x="230" y="90" width="80" height="52" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="270.0" y="122.0" text-anchor="middle" font-size="17" fill="#000">6</text>
+  <rect x="310" y="90" width="80" height="52" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="350.0" y="122.0" text-anchor="middle" font-size="17" fill="#000">12</text>
+  <rect x="390" y="90" width="80" height="52" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="430.0" y="122.0" text-anchor="middle" font-size="17" fill="#000">3</text>
+  <rect x="470" y="90" width="80" height="52" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="510.0" y="122.0" text-anchor="middle" font-size="17" fill="#000">9</text>
+  <rect x="150" y="142" width="80" height="52" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="190.0" y="174.0" text-anchor="middle" font-size="17" fill="#000">10</text>
+  <rect x="230" y="142" width="80" height="52" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="270.0" y="174.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="310" y="142" width="80" height="52" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="350.0" y="174.0" text-anchor="middle" font-size="17" fill="#000">7</text>
+  <rect x="390" y="142" width="80" height="52" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="430.0" y="174.0" text-anchor="middle" font-size="17" fill="#000">13</text>
+  <rect x="470" y="142" width="80" height="52" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="510.0" y="174.0" text-anchor="middle" font-size="17" fill="#000">4</text>
+  <rect x="150" y="194" width="80" height="52" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="190.0" y="226.0" text-anchor="middle" font-size="17" fill="#000">5</text>
+  <rect x="230" y="194" width="80" height="52" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="270.0" y="226.0" text-anchor="middle" font-size="17" fill="#000">11</text>
+  <rect x="310" y="194" width="80" height="52" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="350.0" y="226.0" text-anchor="middle" font-size="17" fill="#000">2</text>
+  <rect x="390" y="194" width="80" height="52" fill="#f2b880" stroke="#000" stroke-width="1"/>
+  <text x="430.0" y="226.0" text-anchor="middle" font-size="17" fill="#000">8</text>
+  <rect x="470" y="194" width="80" height="52" fill="#ffffff" stroke="#000" stroke-width="1"/>
+  <text x="510.0" y="226.0" text-anchor="middle" font-size="17" fill="#000">14</text>
+  <text x="340.0" y="286" text-anchor="middle" font-size="14" fill="#000">3 · 5 = 15 cells, 15 numbers, one number per cell:</text>
+  <text x="340.0" y="310" text-anchor="middle" font-size="14" fill="#000">every pair of remainders is reached exactly once (modulo 15).</text>
+  <text x="340.0" y="336" text-anchor="middle" font-size="14" font-weight="bold" fill="#000">x ≡ 2 (mod 3) and x ≡ 3 (mod 5)  ⟺  x ≡ 8 (mod 15)</text>
+</svg>

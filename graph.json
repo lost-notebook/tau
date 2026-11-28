@@ -82,6 +82,20 @@
       ]
     },
     {
+      "id": "chinese_remainder_theorem",
+      "title": "Chinese remainder theorem",
+      "level": 5,
+      "categories": [
+        "elementary_number_theory",
+        "ring_theory"
+      ],
+      "path": "theorems/number_theory/elementary_number_theory/chinese_remainder_theorem",
+      "status": "proven",
+      "proofs": [
+        "bezout"
+      ]
+    },
+    {
       "id": "contrapositive_equivalence",
       "title": "A statement is equivalent to its contrapositive",
       "level": 0,
@@ -590,6 +604,11 @@
       "source": "cauchy_schwarz_inequality",
       "target": "am_gm_two",
       "type": "related"
+    },
+    {
+      "source": "chinese_remainder_theorem",
+      "target": "bezout_identity",
+      "type": "uses"
     },
     {
       "source": "contrapositive_equivalence",
