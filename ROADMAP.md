@@ -125,7 +125,65 @@ Some of these form natural chains. They will be used later to test that the conn
 - **Calculus:** `product_rule` → `derivative_of_power`, and `mean_value_theorem` → `fundamental_theorem_of_calculus`. ✅ Built and verified in Level 4.
 - **Groups into number theory (Level 5):** `lagrange_theorem` → `euler_totient_theorem`, which generalizes `fermat_little_theorem`. ✅ Built and verified: the Euler's theorem proof imports the library's Lagrange's theorem.
 - **Completeness of the reals (Level 5):** `bolzano_weierstrass` → `extreme_value_theorem`, the fact behind Rolle's theorem and so behind `mean_value_theorem`; `heine_borel` gives the same compactness in topological form. ✅ Built and verified: the extreme value theorem proof imports the library's Bolzano–Weierstrass theorem. `extreme_value_theorem` is *related* to `mean_value_theorem` (the mean value theorem proof takes Rolle's theorem from Mathlib), and `heine_borel` is *related* to `bolzano_weierstrass`: it is proved directly with open covers.
+- **Fixed points (Level 6):** `banach_fixed_point_theorem` → `picard_lindelof`.
+- **Additive combinatorics (Level 7A):** `szemeredi_regularity_lemma` → `corners_theorem` → `roth_theorem_3ap`.
+- **Fermat (Levels 2 → 7):** `pythagorean_theorem` → `fermat_last_theorem_four` → `fermat_last_theorem_three` → `fermat_last_theorem` (7B).
 
-## Levels 6 and 7
+## Level 6: Graduate
 
-Levels 6 and 7 (graduate and research) will be added later, once Level 5 has been built.
+Graduate algebra, analysis, topology, probability, combinatorics and number theory. Every entry has the needed building blocks in Mathlib.
+
+| Theorem | Planned id | Areas | Connects to | Status |
+|---|---|---|---|---|
+| Sylow theorems: a finite group has subgroups of every prime-power order dividing its order, and they are all conjugate | `sylow_theorems` | `group_theory` | related `lagrange_theorem` | planned |
+| Fundamental theorem of Galois theory: intermediate fields correspond to subgroups of the Galois group | `fundamental_theorem_of_galois_theory` | `field_theory`, `group_theory` | related `first_isomorphism_theorem` | planned |
+| Galois's criterion: if a polynomial is solvable by radicals, its Galois group is solvable | `galois_solvability_criterion` | `field_theory`, `group_theory` | related `quadratic_formula`, `fundamental_theorem_of_galois_theory` | planned |
+| Hilbert's basis theorem: polynomials over a Noetherian ring form a Noetherian ring | `hilbert_basis_theorem` | `ring_theory` | | planned |
+| Hilbert's Nullstellensatz | `hilbert_nullstellensatz` | `algebraic_geometry`, `ring_theory` | related `hilbert_basis_theorem` | planned |
+| Spectral theorem: a symmetric (self-adjoint) operator has an orthonormal basis of eigenvectors | `spectral_theorem` | `linear_algebra`, `functional_analysis` | related `cayley_hamilton` | planned |
+| Cauchy's integral formula | `cauchy_integral_formula` | `complex_analysis` | | planned |
+| Liouville's theorem: a bounded entire function is constant | `liouville_theorem` | `complex_analysis` | related `fundamental_theorem_of_algebra`, `cauchy_integral_formula` | planned |
+| Dominated convergence theorem | `dominated_convergence_theorem` | `measure_theory` | | planned |
+| Banach fixed-point theorem: a contraction of a complete metric space has a unique fixed point | `banach_fixed_point_theorem` | `general_topology`, `functional_analysis` | | planned |
+| Baire category theorem | `baire_category_theorem` | `general_topology` | related `reals_uncountable` | planned |
+| Tychonoff's theorem: a product of compact spaces is compact | `tychonoff_theorem` | `general_topology` | related `heine_borel` | planned |
+| Hahn–Banach theorem | `hahn_banach_theorem` | `functional_analysis` | | planned |
+| Picard–Lindelöf theorem: existence and uniqueness of solutions of ODEs | `picard_lindelof` | `differential_equations` | related `banach_fixed_point_theorem` | planned |
+| Strong law of large numbers | `strong_law_of_large_numbers` | `probability` | | planned |
+| Hall's marriage theorem | `hall_marriage_theorem` | `combinatorial_structures`, `graph_theory` | related `pigeonhole_principle` | planned |
+| Fermat's theorem on sums of two squares: a prime p ≢ 3 (mod 4) is a sum of two squares | `fermat_two_squares` | `diophantine_equations`, `elementary_number_theory` | related `infinitely_many_primes_3_mod_4`, `wilson_theorem` | planned |
+| Lagrange's four-square theorem: every natural number is a sum of four squares | `lagrange_four_squares` | `diophantine_equations` | related `fermat_two_squares` | planned |
+| Dirichlet's theorem: every arithmetic progression a, a + d, a + 2d, … with gcd(a, d) = 1 contains infinitely many primes | `dirichlet_primes_in_ap` | `analytic_number_theory` | generalizes `infinitely_many_primes_3_mod_4` | planned |
+
+## Level 7: Research
+
+Major results from research mathematics. Level 7 has two parts.
+
+### 7A: Research results with complete Lean proofs
+
+Each of these has a full proof in Mathlib, so it can be added with a verified proof like every other theorem.
+
+| Theorem | Planned id | Areas | Connects to | Status |
+|---|---|---|---|---|
+| Fermat's Last Theorem for n = 4: x⁴ + y⁴ = z⁴ has no solutions in positive integers | `fermat_last_theorem_four` | `diophantine_equations` | related `pythagorean_theorem` | planned |
+| Fermat's Last Theorem for n = 3 | `fermat_last_theorem_three` | `diophantine_equations` | related `fermat_last_theorem_four` | planned |
+| Ax–Grothendieck theorem: a one-to-one polynomial map ℂⁿ → ℂⁿ is onto | `ax_grothendieck` | `algebraic_geometry`, `logic` | | planned |
+| Erdős–Ginzburg–Ziv theorem: any 2n − 1 integers include n whose sum is divisible by n | `erdos_ginzburg_ziv` | `combinatorial_structures`, `elementary_number_theory` | related `pigeonhole_principle` | planned |
+| Cauchy–Davenport theorem: \|A + B\| ≥ min(p, \|A\| + \|B\| − 1) in ℤ/pℤ | `cauchy_davenport` | `combinatorial_structures` | related `erdos_ginzburg_ziv` | planned |
+| Szemerédi's regularity lemma | `szemeredi_regularity_lemma` | `graph_theory`, `combinatorial_structures` | | planned |
+| Corners theorem: dense sets in a grid contain a corner (x, y), (x + d, y), (x, y + d) | `corners_theorem` | `combinatorial_structures` | related `szemeredi_regularity_lemma` | planned |
+| Roth's theorem: dense sets of integers contain three-term arithmetic progressions | `roth_theorem_3ap` | `combinatorial_structures` | special case of `corners_theorem` | planned |
+| Kruskal–Katona theorem | `kruskal_katona` | `enumerative_combinatorics`, `combinatorial_structures` | | planned |
+
+### 7B: Statements only (open, or not yet formalized)
+
+These can be stated precisely in Lean but not proved here: four are open problems, and Fermat's Last Theorem is proved (Wiles, 1995) but the proof is not yet formalized in Lean. They would be added with `status: statement_only`, which `AGENTS.md` allows only when the owner explicitly asks for it. **Not started until the owner approves.**
+
+| Problem | Planned id | Areas | Connects to | Status |
+|---|---|---|---|---|
+| Fermat's Last Theorem: xⁿ + yⁿ = zⁿ has no positive integer solutions for n ≥ 3 | `fermat_last_theorem` | `diophantine_equations` | generalizes `fermat_last_theorem_three`, `fermat_last_theorem_four` | needs approval |
+| Riemann hypothesis | `riemann_hypothesis` | `analytic_number_theory` | related `basel_problem`, `dirichlet_primes_in_ap` | needs approval |
+| Goldbach's conjecture: every even number greater than 2 is a sum of two primes | `goldbach_conjecture` | `elementary_number_theory` | | needs approval |
+| Twin prime conjecture: there are infinitely many primes p with p + 2 also prime | `twin_prime_conjecture` | `elementary_number_theory` | related `infinitely_many_primes` | needs approval |
+| Collatz conjecture | `collatz_conjecture` | `elementary_number_theory` | | needs approval |
+

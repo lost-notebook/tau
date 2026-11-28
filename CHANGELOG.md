@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the Level 6 and Level 7 roadmaps
+
+- **Type:** docs
+- **Changed:** `ROADMAP.md`, `BACKLOG.md`
+- **What:** Added a Level 6 (graduate) table of 19 theorems and a Level 7 (research) section in two parts: 7A, 9 research results with complete Lean proofs in Mathlib (Fermat's Last Theorem for n = 3 and 4, Ax–Grothendieck, Erdős–Ginzburg–Ziv, Cauchy–Davenport, Szemerédi's regularity lemma, the corners theorem, Roth's theorem, Kruskal–Katona); 7B, 5 statement-only entries (Fermat's Last Theorem in general, the Riemann hypothesis, Goldbach, twin primes, Collatz). Added three chains to test. `BACKLOG.md` now names Level 6 as the current batch, in two groups.
+- **Why:** The owner asked to plan Levels 6 and 7 once Level 5 was done. Every Level 6 and 7A entry was checked to have its building blocks or proof in the pinned Mathlib (v4.36.0).
+- **Impact:** 7B entries are marked "needs approval": `AGENTS.md` allows `status: statement_only` only when the owner explicitly asks, so they are not started until then.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the fundamental theorem of algebra; Level 5 complete
 
 - **Type:** theorem
