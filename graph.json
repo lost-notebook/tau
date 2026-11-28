@@ -67,6 +67,19 @@
       ]
     },
     {
+      "id": "euclid_lemma",
+      "title": "Euclid's lemma",
+      "level": 1,
+      "categories": [
+        "elementary_number_theory"
+      ],
+      "path": "theorems/number_theory/elementary_number_theory/euclid_lemma",
+      "status": "proven",
+      "proofs": [
+        "bezout"
+      ]
+    },
+    {
       "id": "even_add_even",
       "title": "The sum of two even numbers is even",
       "level": 1,
@@ -137,6 +150,11 @@
       "source": "contrapositive_equivalence",
       "target": "de_morgan_laws",
       "type": "related"
+    },
+    {
+      "source": "euclid_lemma",
+      "target": "bezout_identity",
+      "type": "uses"
     },
     {
       "source": "exists_prime_factor",

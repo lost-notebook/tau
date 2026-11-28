@@ -55,6 +55,7 @@ Read in plain English:
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
+- **Used by:** [Euclid's lemma](../euclid_lemma/README.md)
 - **Wanted (not in the library yet):** gcd(a, b) is the smallest positive number of the form a·x + b·y
 - **Wanted (not in the library yet):** The Euclidean algorithm computes gcd(a, b) and always stops
 <!-- END GENERATED: connections -->

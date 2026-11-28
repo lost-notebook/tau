@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Euclid's lemma (Level 1)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/elementary_number_theory/euclid_lemma/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** If a prime p divides a*b then p divides a or b. Proof: if p does not divide a, Bezout gives 1 = p*x + a*y, so b = p*(b*x) + (a*b)*y is a multiple of p. Imports bezout_identity. The README shows why 'prime' is needed (6 | 4*9 but 6 divides neither).
+- **Why:** Level 1 of the roadmap, easy to hard.
+- **Impact:** Uses `bezout_identity` through a real Lean import. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Bezout's identity (Level 1)
 
 - **Type:** theorem

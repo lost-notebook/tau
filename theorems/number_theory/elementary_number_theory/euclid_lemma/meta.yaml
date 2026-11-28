@@ -1,0 +1,47 @@
+id: euclid_lemma
+title: Euclid's lemma
+aliases: ["Euclid's first theorem", "prime divides product", "if a prime divides ab it divides a or b"]
+status: proven
+
+statement:
+  informal: >-
+    If a prime p divides a product a·b of natural numbers, then p divides a or
+    p divides b.
+  lean_reading: >-
+    For all natural numbers p, a and b: if p is prime and p divides a * b, then
+    p divides a or p divides b.
+
+categories: [elementary_number_theory]
+level: 1
+
+primary_proof: bezout
+proofs:
+  - id: bezout
+    title: Proof using Bézout's identity
+    style: explanatory
+    techniques: [case_analysis, algebraic_manipulation]
+    difficulty: 2
+
+relations:
+  uses: [bezout_identity]
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Euclid's lemma for integers (a and b allowed to be negative)"
+  - "Generalized Euclid's lemma: if n divides a·b and gcd(n, a) = 1, then n divides b"
+
+mathlib: [Nat.Prime.dvd_mul, Prime.dvd_or_dvd]
+
+sources:
+  - url: https://proofwiki.org/wiki/Euclid%27s_Lemma_for_Prime_Divisors
+    supports: statement (for integers a and b) and its generalization to products of several factors
+  - url: https://en.wikipedia.org/wiki/Euclid%27s_lemma
+    supports: statement, proof via Bézout's identity, and history
+
+review:
+  statement: pending
+  explanation: pending
