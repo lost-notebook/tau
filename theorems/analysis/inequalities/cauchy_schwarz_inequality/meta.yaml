@@ -1,0 +1,52 @@
+id: cauchy_schwarz_inequality
+title: Cauchy–Schwarz inequality
+aliases: ["Cauchy-Schwarz inequality", "Cauchy's inequality", "Cauchy-Bunyakovsky-Schwarz inequality", "CBS inequality", "Schwarz inequality", "(Σ aᵢbᵢ)² ≤ (Σ aᵢ²)(Σ bᵢ²)"]
+status: proven
+
+statement:
+  informal: >-
+    For all real numbers a₁, ..., aₙ and b₁, ..., bₙ,
+    (a₁b₁ + ⋯ + aₙbₙ)² ≤ (a₁² + ⋯ + aₙ²)(b₁² + ⋯ + bₙ²).
+  lean_reading: >-
+    For every natural number n and all functions a and b from Fin n (the
+    indices 0, 1, ..., n − 1) to the real numbers: the square of the sum of
+    a i · b i over all indices i is less than or equal to the sum of (a i)²
+    over all i times the sum of (b i)² over all i.
+
+categories: [inequalities, linear_algebra]
+level: 3
+
+primary_proof: lagrange_identity
+proofs:
+  - id: lagrange_identity
+    title: Lagrange's identity proof
+    style: explanatory
+    techniques: [algebraic_manipulation]
+    difficulty: 3
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [am_gm_two]
+
+wanted:
+  - "Cauchy–Schwarz inequality in inner product spaces: |⟨u, v⟩|² ≤ ⟨u, u⟩⟨v, v⟩"
+  - "Equality in Cauchy–Schwarz holds exactly when one list is a multiple of the other"
+  - "Triangle inequality for vectors: ‖u + v‖ ≤ ‖u‖ + ‖v‖ (follows from Cauchy–Schwarz)"
+
+mathlib: [Finset.sum_mul_sq_le_sq_mul_sq, norm_inner_le_norm, Finset.sum_mul_sum, Finset.sum_comm]
+
+sources:
+  - url: https://proofwiki.org/wiki/Cauchy%27s_Inequality
+    supports: statement for real numbers rᵢ, sᵢ, (Σ rᵢ²)(Σ sᵢ²) ≥ (Σ rᵢsᵢ)², and the proof by the discriminant of the quadratic Σ (rᵢ + λsᵢ)²
+  - url: https://en.wikipedia.org/wiki/Lagrange%27s_identity
+    supports: Lagrange's identity (Σ aᵢ²)(Σ bᵢ²) − (Σ aᵢbᵢ)² = Σ_{i<j} (aᵢbⱼ − aⱼbᵢ)², and that it implies Cauchy's inequality in ℝⁿ
+  - url: https://en.wikipedia.org/wiki/Cauchy%E2%80%93Schwarz_inequality
+    supports: the general statement for inner product spaces, the case of ℝⁿ, history (Cauchy, Bunyakovsky, Schwarz), and applications such as the triangle inequality
+
+review:
+  statement: pending
+  explanation: pending

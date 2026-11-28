@@ -55,6 +55,20 @@
       ]
     },
     {
+      "id": "cauchy_schwarz_inequality",
+      "title": "Cauchy–Schwarz inequality",
+      "level": 3,
+      "categories": [
+        "inequalities",
+        "linear_algebra"
+      ],
+      "path": "theorems/analysis/inequalities/cauchy_schwarz_inequality",
+      "status": "proven",
+      "proofs": [
+        "lagrange_identity"
+      ]
+    },
+    {
       "id": "contrapositive_equivalence",
       "title": "A statement is equivalent to its contrapositive",
       "level": 0,
@@ -387,6 +401,11 @@
       "source": "binomial_theorem",
       "target": "square_of_sum",
       "type": "generalizes"
+    },
+    {
+      "source": "cauchy_schwarz_inequality",
+      "target": "am_gm_two",
+      "type": "related"
     },
     {
       "source": "contrapositive_equivalence",

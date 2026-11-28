@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the Cauchy–Schwarz inequality (Level 3)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/analysis/inequalities/cauchy_schwarz_inequality/`; generated pages (including the connections section of `am_gm_two`); `ROADMAP.md`; `README.md`
+- **What:** Added `cauchy_schwarz_inequality`: for lists a, b of n real numbers, (Σ aᵢbᵢ)² ≤ (Σ aᵢ²)(Σ bᵢ²). The `explanatory` proof uses Lagrange's identity: summing (aᵢbⱼ − aⱼbᵢ)² over all pairs gives 2·((Σ aᵢ²)(Σ bᵢ²) − (Σ aᵢbᵢ)²), which is a sum of squares and so not negative. A diagram shows the geometric meaning (a · b = ‖a‖‖b‖ cos θ); three allowlisted sources.
+- **Why:** Next Level 3 theorem.
+- **Impact:** No id change. Statement choice: the finite-sum form over ℝ (Cauchy's inequality), indexed by `Fin n`, rather than the general inner product space form, which is listed under `wanted:`. `related` to `am_gm_two` as planned. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the law of cosines (Level 3)
 
 - **Type:** theorem

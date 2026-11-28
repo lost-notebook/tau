@@ -66,7 +66,7 @@ Some sources state the theorem for strictly positive numbers. This version also 
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
-- **Related:** [Square of a sum](../../../algebra/elementary_algebra/square_of_sum/README.md)
+- **Related:** [Cauchy–Schwarz inequality](../cauchy_schwarz_inequality/README.md) · [Square of a sum](../../../algebra/elementary_algebra/square_of_sum/README.md)
 - **Wanted (not in the library yet):** AM–GM for n numbers: (x₁ + ⋯ + xₙ)/n ≥ (x₁ ⋯ xₙ)^(1/n)
 - **Wanted (not in the library yet):** Equality case: √(ab) = (a + b)/2 exactly when a = b
 <!-- END GENERATED: connections -->

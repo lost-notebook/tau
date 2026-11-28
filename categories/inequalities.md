@@ -12,3 +12,4 @@ AM-GM, Cauchy-Schwarz and other classical inequalities.
 |---|---|---|---|
 | [AM–GM inequality for two numbers](../theorems/analysis/inequalities/am_gm_two/README.md) | 2 | Inequalities | For all real numbers a ≥ 0 and b ≥ 0, the geometric mean √(ab) is at most the arithmetic mean (a + b)/2. |
 | [Triangle inequality for real numbers](../theorems/analysis/inequalities/triangle_inequality_real/README.md) | 2 | Inequalities | For all real numbers a and b, |a + b| ≤ |a| + |b|. |
+| [Cauchy–Schwarz inequality](../theorems/analysis/inequalities/cauchy_schwarz_inequality/README.md) | 3 | Inequalities, Linear algebra | For all real numbers a₁, ..., aₙ and b₁, ..., bₙ, (a₁b₁ + ⋯ + aₙbₙ)² ≤ (a₁² + ⋯ + aₙ²)(b₁² + ⋯ + bₙ²). |
