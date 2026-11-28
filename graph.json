@@ -708,6 +708,20 @@
       ]
     },
     {
+      "id": "kruskal_katona",
+      "title": "Kruskal–Katona theorem",
+      "level": 7,
+      "categories": [
+        "enumerative_combinatorics",
+        "combinatorial_structures"
+      ],
+      "path": "theorems/combinatorics/enumerative_combinatorics/kruskal_katona",
+      "status": "proven",
+      "proofs": [
+        "compression"
+      ]
+    },
+    {
       "id": "lagrange_four_squares",
       "title": "Lagrange's four-square theorem",
       "level": 6,

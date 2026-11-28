@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the Kruskal–Katona theorem (Level 7)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/combinatorics/enumerative_combinatorics/kruskal_katona/`; generated pages; `ROADMAP.md` (its row); `README.md` (81 theorems)
+- **What:** Added `kruskal_katona`: for all n, r and families 𝒜, 𝒞 of subsets of Fin n, if every set of 𝒜 has r elements, 𝒞 is an initial segment of the colex order on r-sets (`Finset.Colex.IsInitSeg 𝒞 r`) and |𝒞| = |𝒜|, then |∂𝒞| ≤ |∂𝒜| (`Finset.shadow`). The README explains shadows and the colex order with examples, states the numerical (cascade) form and how it relates to the colex form, and sketches the proof by UV-compressions (compressions keep the size, move the family earlier in colex and, applied with the smallest possible |U|, do not enlarge the shadow; a family compressed for all useful pairs is an initial segment). Includes a figure of the colex order on 2-sets and two families of four 2-sets with shadows of size 4 and 5. The Lean proof applies Mathlib's `Finset.kruskal_katona`.
+- **Why:** Next Level 7A theorem of the roadmap. Built on the `level-5` branch.
+- **Impact:** No id change. No planned connections. Style is `mathlib`, stated at the top of the proof README, which marks the shadow estimate as sketched. Statement choice: the colex form with |𝒞| = |𝒜| (Mathlib allows |𝒞| ≤ |𝒜|); the numerical cascade form and Lovász's form are listed under `wanted`. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the corners theorem (Level 7)
 
 - **Type:** theorem

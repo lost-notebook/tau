@@ -11,13 +11,13 @@ Every proof, by the method it uses.
 - [Strong induction](strong_induction.md) (9): Use all smaller cases to prove the next one.
 - [Infinite descent](infinite_descent.md) (3): Show a solution would give a smaller one forever, which is impossible.
 - [Case analysis](case_analysis.md) (10): Split into cases and prove each.
-- [Construction](construction.md) (16): Prove existence by building the object explicitly.
+- [Construction](construction.md) (17): Prove existence by building the object explicitly.
 - Counterexample (0): Disprove a claim with one specific example.
 - [Algebraic manipulation](algebraic_manipulation.md) (19): The proof is mainly a calculation or rearrangement of expressions.
 - [Double counting](double_counting.md) (4): Count the same set in two ways.
 - [Bijection](bijection.md) (7): Match two sets one-to-one to show they have the same size.
 - [Pigeonhole principle](pigeonhole.md) (2): More objects than boxes forces two objects into one box.
-- [Extremal principle](extremal_principle.md) (4): Consider the smallest or largest object and derive a property.
+- [Extremal principle](extremal_principle.md) (5): Consider the smallest or largest object and derive a property.
 - Invariant (0): Find a quantity that never changes.
 - Area argument (0): Compare areas of figures.
 - [Rearrangement / dissection](rearrangement.md) (1): Cut and rearrange figures to compare them.

@@ -19,4 +19,5 @@ Designs, extremal and Ramsey-type results.
 
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
+| [Kruskal–Katona theorem](../theorems/combinatorics/enumerative_combinatorics/kruskal_katona/README.md) | 7 | Counting, Combinatorial structures | Among all families of r-element subsets of {0, …, n − 1} with a given number of sets, the family formed by the first sets in the colexicographic order has the smallest shadow, where the shadow of a family is the family of all sets obtained by removing one element from a member. |
 | [Szemerédi's regularity lemma](../theorems/combinatorics/graph_theory/szemeredi_regularity_lemma/README.md) | 7 | Graph theory, Combinatorial structures | For every ε > 0 and every positive integer l there is a number M, depending only on ε and l, such that the vertex set of every finite graph with at least l vertices can be split into k parts, with l ≤ k ≤ M, whose sizes differ by at most 1, so that all but at most an ε fraction of the pairs of parts are ε-uniform (ε-regular). |

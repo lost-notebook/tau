@@ -1,0 +1,60 @@
+id: kruskal_katona
+title: Kruskal–Katona theorem
+aliases: ["Kruskal-Katona theorem", "Kruskal–Katona", "minimum shadow theorem", "shadows of set families", "colex initial segments minimize the shadow"]
+status: proven
+
+statement:
+  informal: >-
+    Among all families of r-element subsets of {0, …, n − 1} with a given
+    number of sets, the family formed by the first sets in the
+    colexicographic order has the smallest shadow, where the shadow of a
+    family is the family of all sets obtained by removing one element from a
+    member.
+  lean_reading: >-
+    For all natural numbers n and r and all families 𝒜 and 𝒞 of finite subsets
+    of Fin n (that is, of {0, …, n − 1}): if every set in 𝒜 has exactly r
+    elements, 𝒞 is an initial segment of the colexicographic order on r-element
+    sets (Finset.Colex.IsInitSeg 𝒞 r: every set in 𝒞 has r elements, and every
+    r-element set that comes before a member of 𝒞 in colex order is also in
+    𝒞), and 𝒞 has as many sets as 𝒜, then the shadow of 𝒞 (Finset.shadow, the
+    family of all sets obtained by erasing one element from a set of the
+    family) has at most as many sets as the shadow of 𝒜.
+
+categories: [enumerative_combinatorics, combinatorial_structures]
+level: 7
+
+primary_proof: compression
+proofs:
+  - id: compression
+    title: Proof by UV-compressions
+    style: mathlib
+    techniques: [extremal_principle, construction]
+    difficulty: 4
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Numerical form of the Kruskal–Katona theorem: if |𝒜| = C(a_r, r) + C(a_(r−1), r − 1) + ⋯ + C(a_t, t) with a_r > a_(r−1) > ⋯ > a_t ≥ t ≥ 1, then |∂𝒜| ≥ C(a_r, r − 1) + ⋯ + C(a_t, t − 1)"
+  - "Lovász's form: if |𝒜| = C(x, r) for a real x ≥ r, then |∂𝒜| ≥ C(x, r − 1)"
+  - "Erdős–Ko–Rado theorem: a family of pairwise intersecting r-element subsets of an n-element set, n ≥ 2r, has at most C(n − 1, r − 1) members"
+  - "Sperner's theorem: an antichain of subsets of an n-element set has at most C(n, ⌊n/2⌋) members"
+
+mathlib: [Finset.kruskal_katona, Finset.iterated_kk, Finset.kruskal_katona_lovasz_form, Finset.shadow, Finset.Colex.IsInitSeg, Finset.Colex.shadow_initSeg, UV.compress, Finset.erdos_ko_rado]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Kruskal%E2%80%93Katona_theorem
+    supports: statement in the numerical form with the expansion N = C(n_i, i) + ⋯ + C(n_j, j) and the bound for the shadow, Lovász's simplified form, the colex order and the role of its initial segments in the proof, that the Erdős–Ko–Rado theorem is a special case, and the history (Kruskal 1963, Katona 1968, Schützenberger 1959, Harper 1966, Clements and Lindström 1969)
+  - url: https://en.wikipedia.org/wiki/Lexicographic_order
+    supports: the definition of the colexicographic order (compare at the last position where two increasing sequences differ) and its use in the proof of the Kruskal–Katona theorem
+  - url: https://github.com/leanprover-community/mathlib4/blob/master/Mathlib/Combinatorics/SetFamily/KruskalKatona.lean
+    supports: the colex form proved here (an initial segment of colex no larger than an r-uniform family has a shadow no larger), the proof by UV-compressions that decrease the family in colex while keeping its size and not increasing its shadow, and the corollaries (iterated shadows, Lovász's form, Erdős–Ko–Rado)
+
+review:
+  statement: pending
+  explanation: pending

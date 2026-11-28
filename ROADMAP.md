@@ -173,7 +173,7 @@ Each of these has a full proof in Mathlib, so it can be added with a verified pr
 | Szemerédi's regularity lemma | `szemeredi_regularity_lemma` | `graph_theory`, `combinatorial_structures` | | [done](theorems/combinatorics/graph_theory/szemeredi_regularity_lemma/) |
 | Corners theorem: dense sets in a grid contain a corner (x, y), (x + d, y), (x, y + d) | `corners_theorem` | `combinatorial_structures` | related `szemeredi_regularity_lemma` | [done](theorems/combinatorics/combinatorial_structures/corners_theorem/) |
 | Roth's theorem: dense sets of integers contain three-term arithmetic progressions | `roth_theorem_3ap` | `combinatorial_structures` | special case of `corners_theorem` | planned |
-| Kruskal–Katona theorem | `kruskal_katona` | `enumerative_combinatorics`, `combinatorial_structures` | | planned |
+| Kruskal–Katona theorem | `kruskal_katona` | `enumerative_combinatorics`, `combinatorial_structures` | | [done](theorems/combinatorics/enumerative_combinatorics/kruskal_katona/) |
 
 ### 7B: Statements only (open, or not yet formalized)
 
