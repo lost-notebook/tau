@@ -22,7 +22,7 @@ Logic and sets.
 
 | Theorem | Planned id | Areas | Connects to | Status |
 |---|---|---|---|---|
-| De Morgan's laws: "not (A and B)" = "not A or not B" | `de_morgan_laws` | `logic` | | planned |
+| De Morgan's laws: "not (A and B)" = "not A or not B" | `de_morgan_laws` | `logic` | related `contrapositive_equivalence` | [done](theorems/foundations/logic/de_morgan_laws/) |
 | A statement is equivalent to its contrapositive | `contrapositive_equivalence` | `logic` | | planned |
 | The composition of two one-to-one functions is one-to-one | `injective_comp` | `set_theory` | | planned |
 | A set with n elements has 2ⁿ subsets | `card_powerset` | `set_theory`, `enumerative_combinatorics` | | planned |

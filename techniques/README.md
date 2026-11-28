@@ -4,13 +4,13 @@
 
 Every proof, by the method it uses.
 
-- Direct proof (0): Assume the hypotheses and derive the conclusion step by step.
+- [Direct proof](direct.md) (1): Assume the hypotheses and derive the conclusion step by step.
 - Proof by contradiction (0): Assume the statement is false and derive an impossibility.
 - Contrapositive (0): Prove 'not B implies not A' instead of 'A implies B'.
 - Induction (0): Prove a base case and that each case implies the next.
 - Strong induction (0): Use all smaller cases to prove the next one.
 - Infinite descent (0): Show a solution would give a smaller one forever, which is impossible.
-- Case analysis (0): Split into cases and prove each.
+- [Case analysis](case_analysis.md) (1): Split into cases and prove each.
 - Construction (0): Prove existence by building the object explicitly.
 - Counterexample (0): Disprove a claim with one specific example.
 - Algebraic manipulation (0): The proof is mainly a calculation or rearrangement of expressions.

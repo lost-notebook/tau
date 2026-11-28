@@ -2,6 +2,15 @@
 
 Every change to LeanBook, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add De Morgan's laws (Level 0)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/foundations/logic/de_morgan_laws/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** Both laws for propositions: not (p and q) iff (not p or not q), and not (p or q) iff (not p and not q). Includes the Lean statement, an explanatory case-analysis proof, the theorem and proof READMEs with a step-to-Lean table, a Venn diagram, and ProofWiki/Wikipedia sources. The README notes that one direction needs the law of excluded middle.
+- **Why:** Level 0 of the roadmap, easy to hard.
+- **Impact:** None. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Build the infrastructure (Phase 1)
 
 - **Type:** tooling

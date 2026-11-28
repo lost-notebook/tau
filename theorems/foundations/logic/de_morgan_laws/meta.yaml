@@ -1,0 +1,47 @@
+id: de_morgan_laws
+title: De Morgan's laws
+aliases: ["De Morgan's theorem", "De Morgan laws", "negation of a conjunction", "negation of a disjunction"]
+status: proven
+
+statement:
+  informal: >-
+    For any two statements p and q: "not (p and q)" is equivalent to "not p or not q",
+    and "not (p or q)" is equivalent to "not p and not q".
+  lean_reading: >-
+    For all propositions p and q, both of the following hold: (1) "not (p and q)" holds
+    if and only if "(not p) or (not q)" holds; (2) "not (p or q)" holds if and only if
+    "(not p) and (not q)" holds.
+
+categories: [logic]
+level: 0
+
+primary_proof: case_analysis
+proofs:
+  - id: case_analysis
+    title: Case analysis proof
+    style: explanatory
+    techniques: [case_analysis, direct]
+    difficulty: 1
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "De Morgan's laws for sets: the complement of A ∩ B is (complement of A) ∪ (complement of B), and vice versa"
+
+mathlib: [not_and_or, not_or]
+
+sources:
+  - url: https://proofwiki.org/wiki/De_Morgan%27s_Laws_(Logic)
+    supports: statement of both laws, and the note that one direction fails in intuitionistic logic
+  - url: https://en.wikipedia.org/wiki/De_Morgan%27s_laws
+    supports: statement, history and examples
+
+review:
+  statement: pending
+  explanation: pending

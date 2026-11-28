@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" width="560" height="260" font-family="Helvetica, Arial, sans-serif">
+  <title>Venn diagrams of De Morgan's laws</title>
+  <desc>Left: the shaded region, everything except the overlap of p and q, is "not (p and q)", which is the same as "not p or not q". Right: the shaded region, everything outside both circles, is "not (p or q)", which is the same as "not p and not q".</desc>
+  <rect width="560" height="260" fill="#ffffff"/>
+  <defs>
+    <clipPath id="clipP1"><circle cx="110" cy="125" r="62"/></clipPath>
+    <clipPath id="clipP2"><circle cx="390" cy="125" r="62"/></clipPath>
+  </defs>
+
+  <!-- Left panel: not (p and q) -->
+  <text x="140" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#000">not (p and q)</text>
+  <rect x="20" y="45" width="240" height="160" fill="#7fb3e0" stroke="#000" stroke-width="1.5"/>
+  <circle cx="170" cy="125" r="62" fill="#ffffff" clip-path="url(#clipP1)"/>
+  <circle cx="110" cy="125" r="62" fill="none" stroke="#000" stroke-width="1.5"/>
+  <circle cx="170" cy="125" r="62" fill="none" stroke="#000" stroke-width="1.5"/>
+  <text x="80" y="130" text-anchor="middle" font-size="18" font-style="italic" fill="#000">p</text>
+  <text x="200" y="130" text-anchor="middle" font-size="18" font-style="italic" fill="#000">q</text>
+  <text x="140" y="232" text-anchor="middle" font-size="14" fill="#000">= not p, or not q</text>
+
+  <!-- Right panel: not (p or q) -->
+  <text x="420" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#000">not (p or q)</text>
+  <rect x="300" y="45" width="240" height="160" fill="#7fb3e0" stroke="#000" stroke-width="1.5"/>
+  <circle cx="390" cy="125" r="62" fill="#ffffff" stroke="#000" stroke-width="1.5"/>
+  <circle cx="450" cy="125" r="62" fill="#ffffff" stroke="#000" stroke-width="1.5"/>
+  <circle cx="390" cy="125" r="62" fill="none" stroke="#000" stroke-width="1.5"/>
+  <text x="360" y="130" text-anchor="middle" font-size="18" font-style="italic" fill="#000">p</text>
+  <text x="480" y="130" text-anchor="middle" font-size="18" font-style="italic" fill="#000">q</text>
+  <text x="420" y="232" text-anchor="middle" font-size="14" fill="#000">= not p, and not q</text>
+</svg>

@@ -1,4 +1,18 @@
 {
-  "nodes": [],
+  "nodes": [
+    {
+      "id": "de_morgan_laws",
+      "title": "De Morgan's laws",
+      "level": 0,
+      "categories": [
+        "logic"
+      ],
+      "path": "theorems/foundations/logic/de_morgan_laws",
+      "status": "proven",
+      "proofs": [
+        "case_analysis"
+      ]
+    }
+  ],
   "edges": []
 }

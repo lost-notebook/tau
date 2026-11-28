@@ -7,7 +7,7 @@ An open library of mathematical theorems. Each one is **explained for people** a
 - **Find** it: browse by subject, proof technique or level.
 - **Follow** it: every theorem links to what it builds on and what builds on it.
 
-> **Status:** design phase. The conventions are written; the Lean project and tooling come next. See [`PLAN.md`](PLAN.md).
+> **Status:** Level 0 (foundations) is in progress: 1 theorem, with a verified Lean proof. Browse by [category](categories/), [technique](techniques/) or [level](levels/). See [`ROADMAP.md`](ROADMAP.md) for what's next.
 
 ## Contributing
 
