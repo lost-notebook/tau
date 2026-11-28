@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add divisibility is transitive (Level 1)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/elementary_number_theory/divisibility_transitive/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** For integers, a | b and b | c give a | c, by substituting b = a*k into c = b*l. Uses the English id divisibility_transitive instead of the roadmap's Lean-style dvd_trans. Includes a block diagram 3 | 6 | 24.
+- **Why:** Level 1 of the roadmap, easy to hard.
+- **Impact:** The roadmap id `dvd_trans` became `divisibility_transitive`, following the naming rule (common English name, not Lean jargon). Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the sum of two odd numbers is even (Level 1)
 
 - **Type:** theorem

@@ -41,6 +41,19 @@
       ]
     },
     {
+      "id": "divisibility_transitive",
+      "title": "Divisibility is transitive",
+      "level": 1,
+      "categories": [
+        "elementary_number_theory"
+      ],
+      "path": "theorems/number_theory/elementary_number_theory/divisibility_transitive",
+      "status": "proven",
+      "proofs": [
+        "direct"
+      ]
+    },
+    {
       "id": "even_add_even",
       "title": "The sum of two even numbers is even",
       "level": 1,

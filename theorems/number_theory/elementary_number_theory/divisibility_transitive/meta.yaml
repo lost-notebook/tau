@@ -1,0 +1,44 @@
+id: divisibility_transitive
+title: Divisibility is transitive
+aliases: ["divisor relation is transitive", "if a divides b and b divides c then a divides c", "transitivity of divisibility", "dvd_trans"]
+status: proven
+
+statement:
+  informal: >-
+    For integers a, b and c: if a divides b and b divides c, then a divides c.
+  lean_reading: >-
+    For all integers a, b and c: if a divides b and b divides c, then a divides c.
+    In Lean, "a divides b" (written a ∣ b) means there is an integer k with b = a * k.
+
+categories: [elementary_number_theory]
+level: 1
+
+primary_proof: direct
+proofs:
+  - id: direct
+    title: Direct proof
+    style: explanatory
+    techniques: [direct]
+    difficulty: 1
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted: []
+
+mathlib: [dvd_trans]
+
+sources:
+  - url: https://proofwiki.org/wiki/Divisor_Relation_is_Transitive
+    supports: statement for integers and proof
+  - url: https://en.wikipedia.org/wiki/Divisor
+    supports: definition of divisibility and its basic properties
+
+review:
+  statement: pending
+  explanation: pending

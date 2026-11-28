@@ -35,7 +35,7 @@ Elementary number theory.
 |---|---|---|---|---|
 | The sum of two even numbers is even | `even_add_even` | `elementary_number_theory` | related `odd_add_odd` | [done](theorems/number_theory/elementary_number_theory/even_add_even/) |
 | The sum of two odd numbers is even | `odd_add_odd` | `elementary_number_theory` | related `even_add_even` | [done](theorems/number_theory/elementary_number_theory/odd_add_odd/) |
-| If a divides b and b divides c, then a divides c | `dvd_trans` | `elementary_number_theory` | | planned |
+| If a divides b and b divides c, then a divides c | `divisibility_transitive` | `elementary_number_theory` | related `exists_prime_factor` | [done](theorems/number_theory/elementary_number_theory/divisibility_transitive/) |
 | Every number greater than 1 has a prime factor | `exists_prime_factor` | `elementary_number_theory` | | planned |
 | There are infinitely many primes | `infinitely_many_primes` | `elementary_number_theory` | uses `exists_prime_factor` | planned |
 | √2 is irrational | `sqrt_two_irrational` | `elementary_number_theory` | | planned |
