@@ -442,6 +442,19 @@
       ]
     },
     {
+      "id": "hilbert_basis_theorem",
+      "title": "Hilbert's basis theorem",
+      "level": 6,
+      "categories": [
+        "ring_theory"
+      ],
+      "path": "theorems/algebra/ring_theory/hilbert_basis_theorem",
+      "status": "proven",
+      "proofs": [
+        "leading_coefficients"
+      ]
+    },
+    {
       "id": "infinitely_many_primes",
       "title": "There are infinitely many primes",
       "level": 1,

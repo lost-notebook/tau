@@ -6,6 +6,12 @@
 
 Rings, ideals, modules, commutative algebra.
 
+## Theorems in this area
+
+| Theorem | Level | Areas | Statement |
+|---|---|---|---|
+| [Hilbert's basis theorem](../theorems/algebra/ring_theory/hilbert_basis_theorem/README.md) | 6 | Rings and modules | If R is a commutative Noetherian ring, that is, every ideal of R is finitely generated, then the polynomial ring R[X] in one variable is also Noetherian. |
+
 ## Also related to this area
 
 | Theorem | Level | Areas | Statement |

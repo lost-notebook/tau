@@ -1,0 +1,52 @@
+id: hilbert_basis_theorem
+title: Hilbert's basis theorem
+aliases: ["Hilbert basis theorem", "Hilbert's Basissatz", "polynomial ring over a Noetherian ring is Noetherian", "R Noetherian implies R[X] Noetherian"]
+status: proven
+
+statement:
+  informal: >-
+    If R is a commutative Noetherian ring, that is, every ideal of R is
+    finitely generated, then the polynomial ring R[X] in one variable is also
+    Noetherian.
+  lean_reading: >-
+    For every type R (in the lowest universe) with the structure of a
+    commutative ring: if R is a Noetherian ring (IsNoetherianRing R, every
+    ideal of R is finitely generated), then the ring Polynomial R of
+    polynomials in one variable with coefficients in R is a Noetherian ring.
+
+categories: [ring_theory]
+level: 6
+
+primary_proof: leading_coefficients
+proofs:
+  - id: leading_coefficients
+    title: Proof with ideals of leading coefficients
+    style: explanatory
+    techniques: [strong_induction]
+    difficulty: 3
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Hilbert's basis theorem in several variables: R[X₁, …, Xₙ] is Noetherian when R is"
+  - "Every finitely generated module over a Noetherian ring is a Noetherian module"
+  - "A ring is Noetherian exactly when every increasing chain of ideals stops growing"
+  - "Every algebraic set in kⁿ is the zero set of finitely many polynomials"
+
+mathlib: [Polynomial.isNoetherianRing, Ideal.leadingCoeffNth, Ideal.leadingCoeffNth_mono, Ideal.mem_leadingCoeffNth, Ideal.is_fg_degreeLE, monotone_stabilizes_iff_noetherian, Polynomial.degree_sub_lt_left, Polynomial.leadingCoeff_mul_X_pow, MvPolynomial.isNoetherianRing]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Hilbert%27s_basis_theorem
+    supports: statement (if R is a Noetherian ring then R[X] is Noetherian, and the corollary for several variables), history (Hilbert 1890, in his work on invariant theory; the non-constructive character of the proof), the meaning in algebraic geometry (every algebraic set is the zero set of finitely many polynomials), and a proof with the ideals of leading coefficients of the members of the ideal of degree at most k
+  - url: https://stacks.math.columbia.edu/tag/00FN
+    supports: the proof that R[X] is Noetherian when R is, with the ideals of leading coefficients of the polynomials of a given degree, the ascending chain condition in R, and induction on the degree (subtract a polynomial with the same degree and leading coefficient)
+
+review:
+  statement: pending
+  explanation: pending
