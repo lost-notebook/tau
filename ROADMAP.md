@@ -165,7 +165,7 @@ Each of these has a full proof in Mathlib, so it can be added with a verified pr
 
 | Theorem | Planned id | Areas | Connects to | Status |
 |---|---|---|---|---|
-| Fermat's Last Theorem for n = 4: x⁴ + y⁴ = z⁴ has no solutions in positive integers | `fermat_last_theorem_four` | `diophantine_equations` | related `pythagorean_theorem` | planned |
+| Fermat's Last Theorem for n = 4: x⁴ + y⁴ = z⁴ has no solutions in positive integers | `fermat_last_theorem_four` | `diophantine_equations` | related `pythagorean_theorem` | [done](theorems/number_theory/diophantine_equations/fermat_last_theorem_four/) |
 | Fermat's Last Theorem for n = 3 | `fermat_last_theorem_three` | `diophantine_equations` | related `fermat_last_theorem_four` | planned |
 | Ax–Grothendieck theorem: a one-to-one polynomial map ℂⁿ → ℂⁿ is onto | `ax_grothendieck` | `algebraic_geometry`, `logic` | | planned |
 | Erdős–Ginzburg–Ziv theorem: any 2n − 1 integers include n whose sum is divisible by n | `erdos_ginzburg_ziv` | `combinatorial_structures`, `elementary_number_theory` | related `pigeonhole_principle` | planned |

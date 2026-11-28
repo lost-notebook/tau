@@ -12,3 +12,4 @@ Integer solutions of equations.
 |---|---|---|---|
 | [Fermat's theorem on sums of two squares](../theorems/number_theory/diophantine_equations/fermat_two_squares/README.md) | 6 | Diophantine equations, Elementary number theory | A prime number p is a sum of two squares of whole numbers, p = a² + b², if and only if p = 2 or p leaves remainder 1 when divided by 4. |
 | [Lagrange's four-square theorem](../theorems/number_theory/diophantine_equations/lagrange_four_squares/README.md) | 6 | Diophantine equations | Every natural number n can be written as a sum of four squares of whole numbers, n = a² + b² + c² + d². |
+| [Fermat's Last Theorem for n = 4](../theorems/number_theory/diophantine_equations/fermat_last_theorem_four/README.md) | 7 | Diophantine equations | There are no positive integers a, b and c with a⁴ + b⁴ = c⁴: the sum of two fourth powers of positive integers is never a fourth power. |

@@ -9,3 +9,4 @@ Show a solution would give a smaller one forever, which is impossible.
 | Theorem | Proof | Level |
 |---|---|---|
 | [Lagrange's four-square theorem](../theorems/number_theory/diophantine_equations/lagrange_four_squares/README.md) | [Lagrange's descent proof](../theorems/number_theory/diophantine_equations/lagrange_four_squares/proofs/lagrange_descent/README.md) | 6 |
+| [Fermat's Last Theorem for n = 4](../theorems/number_theory/diophantine_equations/fermat_last_theorem_four/README.md) | [Fermat's proof by infinite descent](../theorems/number_theory/diophantine_equations/fermat_last_theorem_four/proofs/infinite_descent/README.md) | 7 |

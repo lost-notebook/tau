@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Fermat's Last Theorem for n = 4 (Level 7)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/diophantine_equations/fermat_last_theorem_four/` (the first Level 7 theorem); generated pages (including the new `levels/level-7.md`); `pythagorean_theorem/README.md` (generated connections only); `ROADMAP.md` (its row); `README.md` (status: Level 7 in progress, 74 theorems)
+- **What:** Added `fermat_last_theorem_four`: for all natural numbers a, b, c that are nonzero, a⁴ + b⁴ ≠ c⁴. The explanatory Lean proof is Fermat's infinite descent, carried out in the file: it reduces to x⁴ + y⁴ = z² over the integers, proves by strong induction on |z| that there is no solution with x, y ≠ 0 (removing a common prime factor, normalizing x odd and z > 0, then parametrizing the primitive Pythagorean triples (x², y², z) and (x, n, m) and using that coprime factors of a square are squares up to sign to get j⁴ + k⁴ = i² with |i| < z). Includes a flow-chart figure of one descent step.
+- **Why:** First theorem of the Level 7A roadmap (research results with complete Lean proofs). Built on the `level-5` branch.
+- **Impact:** No id change. Planned connection `related: [pythagorean_theorem]` kept as planned (the proof uses Mathlib's classification of Pythagorean triples, not the library's Pythagorean theorem). Mathlib building blocks: `PythagoreanTriple.coprime_classification'` and `Int.sq_of_gcd_eq_one`; Mathlib's own `fermatLastTheoremFour` is not used. Fermat's Last Theorem in general (7B, awaiting the owner's approval) is listed under `wanted`. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the Picard–Lindelöf theorem (Level 6); Level 6 complete
 
 - **Type:** theorem

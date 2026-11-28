@@ -1,0 +1,50 @@
+id: fermat_last_theorem_four
+title: Fermat's Last Theorem for n = 4
+aliases: ["Fermat's Last Theorem for exponent 4", "FLT for n = 4", "biquadratic case of Fermat's Last Theorem", "a^4 + b^4 = c^4 has no solutions", "sum of two fourth powers cannot be a fourth power"]
+status: proven
+
+statement:
+  informal: >-
+    There are no positive integers a, b and c with a⁴ + b⁴ = c⁴: the sum of
+    two fourth powers of positive integers is never a fourth power.
+  lean_reading: >-
+    For all natural numbers a, b and c, if a is not 0, b is not 0 and c is not
+    0, then a^4 + b^4 is not equal to c^4 (computed in the natural numbers).
+
+categories: [diophantine_equations]
+level: 7
+
+primary_proof: infinite_descent
+proofs:
+  - id: infinite_descent
+    title: Fermat's proof by infinite descent
+    style: explanatory
+    techniques: [infinite_descent, strong_induction, case_analysis]
+    difficulty: 3
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [pythagorean_theorem]
+
+wanted:
+  - "Fermat's Last Theorem: xⁿ + yⁿ = zⁿ has no solutions in positive integers for n ≥ 3 (Wiles, 1995)"
+  - "Fermat's right triangle theorem: no right triangle with whole-number sides has an area that is a perfect square"
+  - "x⁴ − y⁴ = z² has no solutions in positive integers"
+
+mathlib: [fermatLastTheoremFour, not_fermat_42, FermatLastTheoremFor, PythagoreanTriple.coprime_classification', Int.sq_of_gcd_eq_one, Nat.Prime.not_coprime_iff_dvd, Int.pow_dvd_pow_iff, Int.Prime.dvd_pow']
+
+sources:
+  - url: https://proofwiki.org/wiki/Fermat%27s_Right_Triangle_Theorem
+    supports: the statement that x⁴ + y⁴ = z² has no solutions in positive integers, and Fermat's proof by infinite descent used here (reduce to a primitive solution; x² = 2mn, y² = m² − n², z = m² + n² from the Pythagorean triple; then n = 2rs, y = r² − s², m = r² + s²; coprime factors of a square are squares; m = r² + s² gives a smaller solution of the same equation)
+  - url: https://proofwiki.org/wiki/Sum_of_two_Fourth_Powers_cannot_be_Fourth_Power
+    supports: statement (a⁴ + b⁴ = c⁴ has no solutions in positive integers), that it follows from the result on x⁴ + y⁴ = z², and the history (Fermat outlined a proof by infinite descent, Euler gave a full proof)
+  - url: https://en.wikipedia.org/wiki/Proof_of_Fermat%27s_Last_Theorem_for_specific_exponents
+    supports: the case n = 4 as Fermat's only surviving proof and an early example of infinite descent, the reduction of Fermat's Last Theorem to n = 4 and the odd primes, and the later proofs of the case n = 4 by Frénicle de Bessy, Euler and others
+
+review:
+  statement: pending
+  explanation: pending
