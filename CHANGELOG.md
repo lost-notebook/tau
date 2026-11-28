@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the Level 5 roadmap
+
+- **Type:** docs
+- **Changed:** `ROADMAP.md`
+- **What:** Added a Level 5 (upper undergraduate) table with 16 planned theorems: four from group theory (Lagrange, Cayley, first isomorphism theorem, Euler's theorem), four from number theory (Wilson, Chinese remainder theorem, infinitely many primes 4k + 3, quadratic reciprocity), Cantor's theorem, five from real analysis and topology (intermediate value theorem, Bolzano–Weierstrass, extreme value theorem, Heine–Borel, Basel problem), Cayley–Hamilton, and the fundamental theorem of algebra. Added two new chains to test, and changed the closing section to say Levels 6 and 7 come later.
+- **Why:** The owner asked for the Level 5 roadmap now that Levels 0–4 are built.
+- **Impact:** All entries are `planned`. Their planned connections point to existing theorems (e.g. `euler_totient_theorem` generalizes `fermat_little_theorem`, `chinese_remainder_theorem` uses `bezout_identity`) and will be confirmed when each proof is written.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the real numbers are uncountable ; Level 4 complete
 
 - **Type:** theorem

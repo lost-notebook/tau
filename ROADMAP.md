@@ -89,6 +89,29 @@ Calculus, discrete mathematics.
 | Handshake lemma: the sum of all vertex degrees in a graph is even | `handshake_lemma` | `graph_theory` | | [done](theorems/combinatorics/graph_theory/handshake_lemma/) |
 | The real numbers are uncountable (Cantor's diagonal argument) | `reals_uncountable` | `set_theory` | | [done](theorems/foundations/set_theory/reals_uncountable/) |
 
+## Level 5: Upper undergraduate
+
+Abstract algebra, number theory, real analysis, topology.
+
+| Theorem | Planned id | Areas | Connects to | Status |
+|---|---|---|---|---|
+| Lagrange's theorem: the order of a subgroup divides the order of the group | `lagrange_theorem` | `group_theory` | related `fermat_little_theorem` | planned |
+| Cayley's theorem: every group is a group of permutations | `cayley_theorem` | `group_theory` | | planned |
+| First isomorphism theorem for groups | `first_isomorphism_theorem` | `group_theory` | | planned |
+| Euler's theorem: a^φ(n) ≡ 1 (mod n) when gcd(a, n) = 1 | `euler_totient_theorem` | `elementary_number_theory`, `group_theory` | generalizes `fermat_little_theorem`; uses `lagrange_theorem` | planned |
+| Wilson's theorem: (p − 1)! ≡ −1 (mod p) for every prime p | `wilson_theorem` | `elementary_number_theory` | related `fermat_little_theorem` | planned |
+| Chinese remainder theorem | `chinese_remainder_theorem` | `elementary_number_theory`, `ring_theory` | uses `bezout_identity` | planned |
+| There are infinitely many primes of the form 4k + 3 | `infinitely_many_primes_3_mod_4` | `elementary_number_theory` | related `infinitely_many_primes` | planned |
+| Quadratic reciprocity | `quadratic_reciprocity` | `elementary_number_theory` | related `fermat_little_theorem` | planned |
+| Cantor's theorem: no set maps onto its own power set | `cantor_theorem` | `set_theory` | related `card_powerset`, `reals_uncountable` | planned |
+| Intermediate value theorem | `intermediate_value_theorem` | `real_analysis` | | planned |
+| Bolzano–Weierstrass: every bounded sequence of reals has a convergent subsequence | `bolzano_weierstrass` | `real_analysis`, `sequences_and_series` | | planned |
+| Extreme value theorem: a continuous function on [a, b] attains a maximum and a minimum | `extreme_value_theorem` | `real_analysis`, `general_topology` | uses `bolzano_weierstrass`; related `mean_value_theorem` | planned |
+| Heine–Borel: a closed bounded interval [a, b] is compact | `heine_borel` | `general_topology`, `real_analysis` | related `bolzano_weierstrass` | planned |
+| Basel problem: 1 + 1/4 + 1/9 + … = π²/6 | `basel_problem` | `sequences_and_series` | related `harmonic_series_diverges` | planned |
+| Cayley–Hamilton theorem: every square matrix satisfies its own characteristic polynomial | `cayley_hamilton` | `linear_algebra` | | planned |
+| Fundamental theorem of algebra: every non-constant complex polynomial has a root | `fundamental_theorem_of_algebra` | `complex_analysis`, `polynomials` | related `quadratic_formula` | planned |
+
 The "Connects to" column shows the planned links. They will be confirmed when each theorem is written, because the actual proof decides what it uses.
 
 ## Chains to test
@@ -100,7 +123,9 @@ Some of these form natural chains. They will be used later to test that the conn
 - **Sums into series:** `sum_first_n_naturals` → `geometric_series_sum`. In Level 3 this is only a *related* link: the telescoping proof of `geometric_series_sum` doesn't need the earlier sum.
 - **Algebra into counting into calculus:** `square_of_sum` → `binomial_theorem` → `derivative_of_power`. In Level 3, `binomial_theorem` *generalizes* `square_of_sum` (n = 2) and *uses* `pascal_rule` through a real import; `fermat_little_theorem` uses `binomial_theorem` and `euclid_lemma`. ✅ `pascal_rule` → `binomial_theorem` → `fermat_little_theorem` built and verified. In Level 4, `derivative_of_power` was proved by induction with `product_rule` instead, so the link from `binomial_theorem` is recorded under `wanted`.
 - **Calculus:** `product_rule` → `derivative_of_power`, and `mean_value_theorem` → `fundamental_theorem_of_calculus`. ✅ Built and verified in Level 4.
+- **Groups into number theory (Level 5):** `lagrange_theorem` → `euler_totient_theorem`, which generalizes `fermat_little_theorem`.
+- **Completeness of the reals (Level 5):** `bolzano_weierstrass` → `extreme_value_theorem`, the fact behind Rolle's theorem and so behind `mean_value_theorem`; `heine_borel` gives the same compactness in topological form.
 
-## Levels 5 to 7
+## Levels 6 and 7
 
-Levels 5 to 7 (upper undergraduate, graduate and research) will be added later, once the format has been tested on the easier material above.
+Levels 6 and 7 (graduate and research) will be added later, once Level 5 has been built.
