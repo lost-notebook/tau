@@ -8,7 +8,7 @@ How much background a reader needs. See docs/categorization.md.
 - [Level 1: Arithmetic](level-1.md) (9): Integers, divisibility, primes.
 - [Level 2: School mathematics](level-2.md) (9): School algebra, geometry, simple inequalities.
 - [Level 3: Pre-university](level-3.md) (8): Sequences, series, trigonometry, basic combinatorics, olympiad-style problems.
-- [Level 4: Undergraduate core](level-4.md) (4): Calculus, linear algebra, discrete mathematics, basic probability.
+- [Level 4: Undergraduate core](level-4.md) (5): Calculus, linear algebra, discrete mathematics, basic probability.
 - Level 5: Upper undergraduate (0): Abstract algebra, real analysis, topology, number theory courses.
 - Level 6: Graduate (0): Graduate courses in any area.
 - Level 7: Research (0): Recent research results and major theorems.

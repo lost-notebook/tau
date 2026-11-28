@@ -225,6 +225,19 @@
       ]
     },
     {
+      "id": "harmonic_series_diverges",
+      "title": "The harmonic series diverges",
+      "level": 4,
+      "categories": [
+        "sequences_and_series"
+      ],
+      "path": "theorems/analysis/sequences_and_series/harmonic_series_diverges",
+      "status": "proven",
+      "proofs": [
+        "oresme_grouping"
+      ]
+    },
+    {
       "id": "infinitely_many_primes",
       "title": "There are infinitely many primes",
       "level": 1,

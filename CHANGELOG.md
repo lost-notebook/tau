@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the harmonic series diverges (Level 4)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/analysis/sequences_and_series/harmonic_series_diverges/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** Added `harmonic_series_diverges`: the partial sums ∑_{i<n} 1/(i + 1) = 1 + 1/2 + ⋯ + 1/n tend to +∞. The explanatory Lean proof is Oresme's grouping: each block 1/(2ᵏ + 1) + ⋯ + 1/2ᵏ⁺¹ is at least 1/2, so the partial sum up to 2ᵏ is at least 1 + k/2 (by induction), and the partial sums increase. Includes a diagram of the grouped terms.
+- **Why:** Next Level 4 theorem of the roadmap. Built on the separate `level-4` branch while Level 3 is written elsewhere.
+- **Impact:** No id change. Statement choice: "diverges" is stated as "the partial sums tend to +∞" (stronger than "has no finite sum", and equivalent for positive terms); terms are written 1/(i + 1) from i = 0 so no 1/0 appears. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the fundamental theorem of calculus (Level 4)
 
 - **Type:** theorem
