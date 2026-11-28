@@ -77,7 +77,7 @@ Both hypotheses are needed, because of how Lean handles impossible operations:
 ## Connections
 
 - **Builds on:** [Square of a sum](../square_of_sum/README.md)
-- **Related:** [Fundamental theorem of algebra](../../../analysis/complex_analysis/fundamental_theorem_of_algebra/README.md)
+- **Related:** [Fundamental theorem of algebra](../../../analysis/complex_analysis/fundamental_theorem_of_algebra/README.md) · [Galois's criterion for solvability by radicals](../../field_theory/galois_solvability_criterion/README.md)
 - **Wanted (not in the library yet):** A real quadratic with negative discriminant has no real roots
 - **Wanted (not in the library yet):** The quadratic formula over the complex numbers (every quadratic has two complex roots)
 - **Wanted (not in the library yet):** Vieta's formulas: the roots of ax² + bx + c add up to −b/a and multiply to c/a

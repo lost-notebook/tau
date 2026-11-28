@@ -1,0 +1,58 @@
+id: galois_solvability_criterion
+title: Galois's criterion for solvability by radicals
+aliases: ["Galois's theorem on solvability by radicals", "solvable by radicals implies solvable Galois group", "Galois's theorem", "Abel–Ruffini theorem (Galois's direction)"]
+status: proven
+
+statement:
+  informal: >-
+    If a root of an irreducible polynomial q over a field F can be written
+    using the elements of F, the four arithmetic operations and n-th roots,
+    then the Galois group of q is solvable. (Only this direction is stated;
+    the converse holds in characteristic 0.)
+  lean_reading: >-
+    For all types F and E (in the lowest universe) that are fields, with E an
+    algebra over F, every polynomial q with coefficients in F and every
+    element x of E: if q is irreducible, q evaluated at x is 0, and x belongs
+    to solvableByRad F E, then the group q.Gal is solvable (Group.IsSolvable).
+    Here solvableByRad F E is the smallest intermediate field between F and E
+    that contains y whenever it contains yⁿ for some n ≠ 0, and q.Gal is the
+    group of automorphisms over F of the splitting field of q over F.
+
+categories: [field_theory, group_theory]
+level: 6
+
+primary_proof: induction_on_radicals
+proofs:
+  - id: induction_on_radicals
+    title: Proof by induction on radical expressions
+    style: mathlib
+    techniques: [induction]
+    difficulty: 4
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [quadratic_formula, fundamental_theorem_of_galois_theory]
+
+wanted:
+  - "Abel–Ruffini theorem: the general polynomial equation of degree 5 or more cannot be solved by radicals"
+  - "The symmetric group Sₙ is not solvable for n ≥ 5"
+  - "The polynomial x⁵ − x − 1 is not solvable by radicals over ℚ"
+  - "Converse of Galois's criterion in characteristic 0: a polynomial with a solvable Galois group is solvable by radicals"
+
+mathlib: [isSolvable_gal_of_irreducible, isSolvable_gal_minpoly, solvableByRad, solvableByRad.induction, gal_X_pow_sub_C_isSolvable, gal_X_pow_sub_one_isSolvable, gal_mul_isSolvable, gal_isSolvable_of_splits, gal_isSolvable_tower, Polynomial.Gal]
+
+sources:
+  - url: https://mathworld.wolfram.com/GaloissTheorem.html
+    supports: statement of Galois's theorem (over a field of characteristic zero, a polynomial equation is solvable by radicals if and only if the Galois group of its splitting field is solvable) and the meaning of solvability by radicals (roots expressed with additions, subtractions, multiplications, divisions and extractions of radicals)
+  - url: https://en.wikipedia.org/wiki/Galois_theory
+    supports: the link between solvable groups and solution by radicals (cyclic steps of a composition series correspond to radical extensions when roots of unity are present), the consequence that for n > 4 some polynomials of degree n are not solvable by radicals (Sₙ has the simple non-abelian normal subgroup Aₙ), the example x⁵ − x − 1, and the history (Galois's memoir of 1830)
+  - url: https://en.wikipedia.org/wiki/Abel%E2%80%93Ruffini_theorem
+    supports: the meaning of solution in radicals, the steps of the Galois-theoretic proof (a solution in radicals gives a tower of fields, each normal over the previous with cyclic Galois group, translated into a solvable group by the Galois correspondence; Sₙ not solvable for n ≥ 5), and the history (Ruffini 1799, Abel, then Galois)
+
+review:
+  statement: pending
+  explanation: pending

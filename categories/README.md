@@ -22,9 +22,9 @@ Every theorem, by subject. A theorem appears under each of its areas.
 - [Elementary algebra](elementary_algebra.md) (7)
 - [Polynomials](polynomials.md) (2)
 - [Linear algebra](linear_algebra.md) (2)
-- [Group theory](group_theory.md) (6)
+- [Group theory](group_theory.md) (7)
 - [Rings and modules](ring_theory.md) (1)
-- [Field theory](field_theory.md) (1)
+- [Field theory](field_theory.md) (2)
 - Order and lattices (0)
 
 ## Geometry

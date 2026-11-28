@@ -375,6 +375,20 @@
       ]
     },
     {
+      "id": "galois_solvability_criterion",
+      "title": "Galois's criterion for solvability by radicals",
+      "level": 6,
+      "categories": [
+        "field_theory",
+        "group_theory"
+      ],
+      "path": "theorems/algebra/field_theory/galois_solvability_criterion",
+      "status": "proven",
+      "proofs": [
+        "induction_on_radicals"
+      ]
+    },
+    {
       "id": "geometric_series_sum",
       "title": "Sum of a geometric series",
       "level": 3,
@@ -884,6 +898,16 @@
     {
       "source": "fundamental_theorem_of_galois_theory",
       "target": "first_isomorphism_theorem",
+      "type": "related"
+    },
+    {
+      "source": "galois_solvability_criterion",
+      "target": "fundamental_theorem_of_galois_theory",
+      "type": "related"
+    },
+    {
+      "source": "galois_solvability_criterion",
+      "target": "quadratic_formula",
       "type": "related"
     },
     {

@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Galois's criterion for solvability by radicals (Level 6)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/algebra/field_theory/galois_solvability_criterion/`; generated pages; `quadratic_formula/README.md` and `fundamental_theorem_of_galois_theory/README.md` (generated connections only); `ROADMAP.md`; `README.md`
+- **What:** Added `galois_solvability_criterion`, one direction only: for fields F ⊆ E (in `Type`), an irreducible q over F with a root x ∈ E that lies in `solvableByRad F E` (built from F by arithmetic and n-th roots), the Galois group `q.Gal` is solvable (`Group.IsSolvable`). The README explains the induction on radical expressions that Mathlib uses (solvable groups survive quotients, products and towers of splitting fields; the group of xⁿ − a is solvable), works through x³ − 2 and names x⁵ − x − 1 as a polynomial with no root by radicals. The Lean proof applies Mathlib's `isSolvable_gal_of_irreducible`. Includes a diagram of the radical tower for x³ − 2 and the chain S₃ ⊃ A₃ ⊃ {e}.
+- **Why:** Next Level 6 theorem of the roadmap (group 1). Built on the `level-5` branch.
+- **Impact:** No id change. Confirms the planned connections `related: [quadratic_formula, fundamental_theorem_of_galois_theory]` (no Lean import). Style is `mathlib`, stated at the top of the proof README. Statement choice: only the direction "solvable by radicals ⇒ solvable group", as the roadmap says; one root of an irreducible q suffices; no characteristic hypothesis is needed (this direction holds over every field, as Mathlib proves). Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the fundamental theorem of Galois theory (Level 6)
 
 - **Type:** theorem
