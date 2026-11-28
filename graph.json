@@ -953,6 +953,17 @@
       ]
     },
     {
+      "id": "riemann_hypothesis",
+      "title": "Riemann hypothesis",
+      "level": 7,
+      "categories": [
+        "analytic_number_theory"
+      ],
+      "path": "theorems/number_theory/analytic_number_theory/riemann_hypothesis",
+      "status": "statement_only",
+      "proofs": []
+    },
+    {
       "id": "roth_theorem_3ap",
       "title": "Roth's theorem on arithmetic progressions",
       "level": 7,
@@ -1461,6 +1472,16 @@
     {
       "source": "quadratic_reciprocity",
       "target": "fermat_little_theorem",
+      "type": "related"
+    },
+    {
+      "source": "riemann_hypothesis",
+      "target": "basel_problem",
+      "type": "related"
+    },
+    {
+      "source": "riemann_hypothesis",
+      "target": "dirichlet_primes_in_ap",
       "type": "related"
     },
     {

@@ -11,3 +11,4 @@ Distribution of primes, zeta and L-functions.
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
 | [Dirichlet's theorem on primes in arithmetic progressions](../theorems/number_theory/analytic_number_theory/dirichlet_primes_in_ap/README.md) | 6 | Analytic number theory | If d ≥ 1 and a are whole numbers with gcd(a, d) = 1, then the arithmetic progression a, a + d, a + 2d, … contains infinitely many prime numbers; that is, there are infinitely many primes p ≡ a (mod d). |
+| [Riemann hypothesis](../theorems/number_theory/analytic_number_theory/riemann_hypothesis/README.md) *(statement only, not proven)* | 7 | Analytic number theory | Every zero of the Riemann zeta function other than the trivial zeros −2, −4, −6, … has real part 1/2. |

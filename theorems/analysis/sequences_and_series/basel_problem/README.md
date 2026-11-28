@@ -63,7 +63,7 @@ Read in plain English:
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
-- **Related:** [The harmonic series diverges](../harmonic_series_diverges/README.md)
+- **Related:** [The harmonic series diverges](../harmonic_series_diverges/README.md) · [Riemann hypothesis](../../../number_theory/analytic_number_theory/riemann_hypothesis/README.md)
 - **Wanted (not in the library yet):** 1 + 1/2⁴ + 1/3⁴ + ⋯ = π⁴/90
 - **Wanted (not in the library yet):** The series 1 + 1/2ᵖ + 1/3ᵖ + ⋯ converges exactly when p > 1
 - **Wanted (not in the library yet):** Euler's product for the sine: sin(πx) = πx (1 − x²)(1 − x²/4)(1 − x²/9) ⋯

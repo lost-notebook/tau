@@ -14,7 +14,7 @@ This list will change. New ideas can be added at any time: place each one under 
 
 One row is one theorem. If an idea contains two results (e.g. "even + even and odd + odd"), give each its own row.
 
-**Status values:** `planned` → `in progress` → `done` (link to the theorem folder).
+**Status values:** `planned` → `in progress` → `done` (link to the theorem folder). Level 7B entries, stated but not proved here, are marked `statement only` instead of `done`.
 
 ## Level 0: Foundations
 
@@ -177,12 +177,12 @@ Each of these has a full proof in Mathlib, so it can be added with a verified pr
 
 ### 7B: Statements only (open, or not yet formalized)
 
-These can be stated precisely in Lean but not proved here: four are open problems, and Fermat's Last Theorem is proved (Wiles, 1995) but the proof is not yet formalized in Lean. They are added with `status: statement_only`, which `AGENTS.md` allows only when the owner explicitly asks for it; the owner approved these five. Each entry has a `Statement.lean` checked by Lean, a README explaining what is known, and no proof.
+These are stated precisely in Lean but not proved in this library. Three are open problems: Goldbach's conjecture, the twin prime conjecture and the Collatz conjecture. Two are proved elsewhere but not in this library: Fermat's Last Theorem (Wiles, with Taylor, 1994–95; the proof is not yet formalized in Lean) and the Riemann hypothesis (a Lean proof by Levent Alpöge, 2026, far too large to include). Each is added with `status: statement_only`, which `AGENTS.md` allows only when the owner explicitly asks for it; the owner approved these five. Each entry has a `Statement.lean` checked by Lean, a README explaining what is known, and no proof.
 
 | Problem | Planned id | Areas | Connects to | Status |
 |---|---|---|---|---|
 | Fermat's Last Theorem: xⁿ + yⁿ = zⁿ has no positive integer solutions for n ≥ 3 | `fermat_last_theorem` | `diophantine_equations` | generalizes `fermat_last_theorem_three`, `fermat_last_theorem_four` | [statement only](theorems/number_theory/diophantine_equations/fermat_last_theorem/) |
-| Riemann hypothesis | `riemann_hypothesis` | `analytic_number_theory` | related `basel_problem`, `dirichlet_primes_in_ap` | planned |
+| Riemann hypothesis | `riemann_hypothesis` | `analytic_number_theory` | related `basel_problem`, `dirichlet_primes_in_ap` | [statement only](theorems/number_theory/analytic_number_theory/riemann_hypothesis/) |
 | Goldbach's conjecture: every even number greater than 2 is a sum of two primes | `goldbach_conjecture` | `elementary_number_theory` | | [statement only](theorems/number_theory/elementary_number_theory/goldbach_conjecture/) |
 | Twin prime conjecture: there are infinitely many primes p with p + 2 also prime | `twin_prime_conjecture` | `elementary_number_theory` | related `infinitely_many_primes` | [statement only](theorems/number_theory/elementary_number_theory/twin_prime_conjecture/) |
 | Collatz conjecture | `collatz_conjecture` | `elementary_number_theory` | | [statement only](theorems/number_theory/elementary_number_theory/collatz_conjecture/) |

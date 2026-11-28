@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 600" width="650" height="600" font-family="Helvetica, Arial, sans-serif">
+  <title>Zeros of the Riemann zeta function in the complex plane</title>
+  <desc>The complex plane, with real part horizontal and imaginary part vertical (the two axes use different scales). The critical strip, where the real part is between 0 and 1, is shaded, and the critical line, real part 1/2, is drawn dashed through its middle. The trivial zeros −2, −4, −6 and −8 are marked as dots on the negative real axis. The pole at s = 1 is marked with a cross. The first nontrivial zeros, 1/2 ± 14.135i, 1/2 ± 21.022i and 1/2 ± 25.011i, are marked as dots on the critical line. The Riemann hypothesis says that every nontrivial zero lies on this line.</desc>
+  <rect width="650" height="600" fill="#ffffff"/>
+  <text x="325.0" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#000">Where the zeros of ζ(s) lie</text>
+  <rect x="470" y="74.29999999999998" width="48" height="481.40000000000003" fill="#e8f1fa" stroke="#7fb3e0"/>
+  <line x1="23.599999999999966" y1="315" x2="623.6" y2="315" stroke="#000" stroke-width="1"/>
+  <line x1="470" y1="65.99999999999997" x2="470" y2="564.0" stroke="#000" stroke-width="1"/>
+  <line x1="494.0" y1="74.29999999999998" x2="494.0" y2="555.7" stroke="#e07b00" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="623.6" y="333" text-anchor="end" font-size="12" fill="#000">real part</text>
+  <text x="464" y="78.29999999999998" text-anchor="end" font-size="12" fill="#000">imaginary part</text>
+  <line x1="86" y1="311" x2="86" y2="319" stroke="#000"/>
+  <text x="86" y="335" text-anchor="middle" font-size="11" fill="#000">-8</text>
+  <line x1="134" y1="311" x2="134" y2="319" stroke="#000"/>
+  <text x="134" y="335" text-anchor="middle" font-size="11" fill="#000">-7</text>
+  <line x1="182" y1="311" x2="182" y2="319" stroke="#000"/>
+  <text x="182" y="335" text-anchor="middle" font-size="11" fill="#000">-6</text>
+  <line x1="230" y1="311" x2="230" y2="319" stroke="#000"/>
+  <text x="230" y="335" text-anchor="middle" font-size="11" fill="#000">-5</text>
+  <line x1="278" y1="311" x2="278" y2="319" stroke="#000"/>
+  <text x="278" y="335" text-anchor="middle" font-size="11" fill="#000">-4</text>
+  <line x1="326" y1="311" x2="326" y2="319" stroke="#000"/>
+  <text x="326" y="335" text-anchor="middle" font-size="11" fill="#000">-3</text>
+  <line x1="374" y1="311" x2="374" y2="319" stroke="#000"/>
+  <text x="374" y="335" text-anchor="middle" font-size="11" fill="#000">-2</text>
+  <line x1="422" y1="311" x2="422" y2="319" stroke="#000"/>
+  <text x="422" y="335" text-anchor="middle" font-size="11" fill="#000">-1</text>
+  <line x1="470" y1="311" x2="470" y2="319" stroke="#000"/>
+  <line x1="518" y1="311" x2="518" y2="319" stroke="#000"/>
+  <text x="518" y="335" text-anchor="middle" font-size="11" fill="#000">1</text>
+  <line x1="566" y1="311" x2="566" y2="319" stroke="#000"/>
+  <text x="566" y="335" text-anchor="middle" font-size="11" fill="#000">2</text>
+  <line x1="466" y1="481.0" x2="474" y2="481.0" stroke="#000"/>
+  <line x1="466" y1="398.0" x2="474" y2="398.0" stroke="#000"/>
+  <line x1="466" y1="232.0" x2="474" y2="232.0" stroke="#000"/>
+  <line x1="466" y1="149.0" x2="474" y2="149.0" stroke="#000"/>
+  <circle cx="374" cy="315" r="5" fill="#7fb3e0" stroke="#000"/>
+  <circle cx="278" cy="315" r="5" fill="#7fb3e0" stroke="#000"/>
+  <circle cx="182" cy="315" r="5" fill="#7fb3e0" stroke="#000"/>
+  <circle cx="86" cy="315" r="5" fill="#7fb3e0" stroke="#000"/>
+  <text x="230" y="301" text-anchor="middle" font-size="12" fill="#000">trivial zeros −2, −4, −6, …</text>
+  <path d="M 513 310 L 523 320 M 513 320 L 523 310" stroke="#000" stroke-width="2"/>
+  <text x="526" y="307" font-size="12" fill="#000">pole at 1</text>
+  <circle cx="494.0" cy="197.7" r="5" fill="#f2b880" stroke="#000"/>
+  <circle cx="494.0" cy="432.3" r="5" fill="#f2b880" stroke="#000"/>
+  <text x="506.0" y="201.7" font-size="11" fill="#000">½ + 14.135i</text>
+  <text x="506.0" y="436.3" font-size="11" fill="#000">½ − 14.135i</text>
+  <circle cx="494.0" cy="140.5" r="5" fill="#f2b880" stroke="#000"/>
+  <circle cx="494.0" cy="489.5" r="5" fill="#f2b880" stroke="#000"/>
+  <text x="506.0" y="144.5" font-size="11" fill="#000">½ + 21.022i</text>
+  <text x="506.0" y="493.5" font-size="11" fill="#000">½ − 21.022i</text>
+  <circle cx="494.0" cy="107.4" r="5" fill="#f2b880" stroke="#000"/>
+  <circle cx="494.0" cy="522.6" r="5" fill="#f2b880" stroke="#000"/>
+  <text x="506.0" y="111.4" font-size="11" fill="#000">½ + 25.011i</text>
+  <text x="506.0" y="526.6" font-size="11" fill="#000">½ − 25.011i</text>
+  <text x="526" y="82.44999999999999" font-size="12" fill="#e07b00">critical line:</text>
+  <text x="526" y="97.44999999999999" font-size="12" fill="#e07b00">real part ½</text>
+  <rect x="30" y="544" width="14" height="14" fill="#e8f1fa" stroke="#7fb3e0"/><text x="50" y="555" font-size="11" fill="#000">critical strip: real part between 0 and 1</text>
+  <circle cx="37" cy="576" r="5" fill="#f2b880" stroke="#000"/><text x="50" y="580" font-size="11" fill="#000">first nontrivial zeros (all on the critical line; the hypothesis says every one is)</text>
+  <text x="30" y="530" font-size="10" fill="#555">Axes not to the same scale.</text>
+</svg>

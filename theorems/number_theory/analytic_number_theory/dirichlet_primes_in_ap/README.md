@@ -60,6 +60,7 @@ The statement does not require $a < d$: only the remainder of $a$ matters. It do
 ## Connections
 
 - **Generalizes:** [There are infinitely many primes](../../elementary_number_theory/infinitely_many_primes/README.md) · [There are infinitely many primes of the form 4k + 3](../../elementary_number_theory/infinitely_many_primes_3_mod_4/README.md)
+- **Related:** [Riemann hypothesis](../riemann_hypothesis/README.md)
 - **Wanted (not in the library yet):** Orthogonality of Dirichlet characters: summing χ(a)⁻¹χ(n) over the characters modulo d picks out n ≡ a (mod d)
 - **Wanted (not in the library yet):** The L-function of a non-trivial Dirichlet character does not vanish at s = 1
 - **Wanted (not in the library yet):** The sum of 1/p over the primes p ≡ a (mod d) diverges, and the primes are evenly distributed among the φ(d) classes

@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the Riemann hypothesis as a statement (Level 7); Level 7 complete
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/analytic_number_theory/riemann_hypothesis/` (no `proofs/`) with a figure; generated pages; `basel_problem/README.md` and `dirichlet_primes_in_ap/README.md` (generated connections only); `ROADMAP.md` (7B intro rewritten; RH row → statement only; the status values mention `statement only`); `README.md` (status: Levels 0–7 complete, 82 proven theorems plus 5 statement-only problems); `BACKLOG.md` (whole roadmap built; next: review and new roadmap entries)
+- **What:** Added `riemann_hypothesis` with `status: statement_only`: for every complex s with `riemannZeta s = 0`, s not of the form −2(n + 1) and s ≠ 1, the real part of s is 1/2. This is Mathlib's `RiemannHypothesis` unfolded (checked to be the same by `Iff.rfl` in a scratch file outside the repository); the condition s ≠ 1 only removes Mathlib's conventional value at the pole, which is not 0. The README explains the zeta function, the Euler product, the link with ζ(2) = π²/6, trivial zeros, the critical strip and line (figure with the first zeros), the connection with counting primes, the classical partial results, and the November 2026 Lean proof by Levent Alpöge, with its checks, its endorsement by the Lean FRO and the Mathlib Initiative, and the note that it is not yet fully understood by mathematicians. It says clearly that the proof is not part of this library. `related: [basel_problem, dirichlet_primes_in_ap]`. The ROADMAP 7B intro now says that three entries are open problems and two are proved elsewhere but not here. The "Fermat (Levels 2 → 7)" chain was already marked as built in the Fermat's Last Theorem entry.
+- **Why:** Last Level 7B entry, approved by the owner. The ROADMAP planned it as an open problem, but both Wikipedia and MathWorld (fetched 2026-11-28) report a Lean proof released on 20 November 2026, so the owner chose a status note that says so. Including that proof is not practical (about 17 million lines; a 76,000-line version exists), and it is not in Mathlib.
+- **Impact:** No id change. Nothing `uses` this entry, and validation forbids it. No Lean proof was added. This completes Level 7 (7A: 9 proven; 7B: 5 statement-only) and the whole roadmap: 82 proven theorems plus 5 statement-only entries. If the Alpöge proof (or a shorter one) later reaches Mathlib, this entry could become `proven` with a `mathlib`-style proof. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the Collatz conjecture as a statement (Level 7)
 
 - **Type:** theorem

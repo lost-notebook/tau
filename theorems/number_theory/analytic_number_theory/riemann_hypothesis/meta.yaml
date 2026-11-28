@@ -1,0 +1,50 @@
+id: riemann_hypothesis
+title: Riemann hypothesis
+aliases: ["RH", "Riemann's hypothesis", "Riemann conjecture", "zeros of the Riemann zeta function", "nontrivial zeros have real part 1/2", "Hilbert's eighth problem (Riemann hypothesis)"]
+status: statement_only
+status_note: >-
+  Posed by Riemann in 1859. In November 2026 Levent Alpöge released a
+  formal proof in Lean (about 17 million lines), which the Lean FRO and the
+  Mathlib Initiative endorsed after confirming that it proves Mathlib's
+  statement of the hypothesis. That proof is not part of this library, so
+  here the hypothesis is stated, not proved.
+
+statement:
+  informal: >-
+    Every zero of the Riemann zeta function other than the trivial zeros
+    −2, −4, −6, … has real part 1/2.
+  lean_reading: >-
+    For every complex number s, if riemannZeta s = 0 (Mathlib's Riemann zeta
+    function, defined on all of ℂ, with some value at the pole s = 1), and s
+    is not equal to −2(n + 1) for any natural number n (s is not one of
+    −2, −4, −6, …), and s is not 1, then the real part of s equals 1/2.
+
+categories: [analytic_number_theory]
+level: 7
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [basel_problem, dirichlet_primes_in_ap]
+
+wanted:
+  - "The prime number theorem: the number of primes up to x is asymptotic to x / ln x (Hadamard and de la Vallée-Poussin, 1896)"
+  - "The zeta function has no zeros on the line Re(s) = 1"
+  - "The generalized Riemann hypothesis for Dirichlet L-functions"
+
+mathlib: [RiemannHypothesis, riemannZeta, riemannZeta_neg_two_mul_nat_add_one, zeta_eq_tsum_one_div_nat_add_one_cpow, riemannZeta_one_sub, riemannZeta_one, riemannZeta_two]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Riemann_hypothesis
+    supports: statement (zeros only at the negative even integers and on the line of real part 1/2), the series and Euler product for Re(s) > 1 and Euler's link with the Basel problem, the analytic continuation and functional equation, trivial zeros, the critical strip and line, the first zeros at heights 14.135, 21.022 and 25.011, Riemann's 1859 paper and explicit formula, von Koch's and Schoenfeld's bound |π(x) − li(x)| < √x log x / (8π) under the hypothesis, no zeros on Re(s) = 1 (Hadamard, de la Vallée-Poussin), the results on zeros on the critical line (Hardy 1914, Selberg, Levinson, Conrey, 5/12 in 2020), the computer verification for |t| ≤ 3.0001753328 × 10¹², its place among Hilbert's and the Millennium Prize problems, and Alpöge's November 2026 release of a Lean proof (with the GRH for Dirichlet L-functions), its checks by Sutherland and Rubinstein, the endorsement by the Lean FRO and the Mathlib Initiative, the shorter version of 25 November 2026, the absence of a natural-language proof in the release and Rubinstein's expository papers, Hardy and Littlewood's 1917 consequence of the generalized hypothesis for primes 3 mod 4 and 1 mod 4, and that the proof is not yet fully understood by mathematicians
+  - url: https://mathworld.wolfram.com/RiemannHypothesis.html
+    supports: statement (every nontrivial zero lies on the critical line; the trivial zeros are the negative even integers), Alpöge's proof released in Lean on 20 November 2026 (about 17 million lines), the joint statement of the Lean FRO and the Mathlib Initiative that comparison tools confirmed the theorem matches Mathlib's statement of the hypothesis, the checks with only Lean's three standard axioms, that the proof also covers Dirichlet L-functions, and that the extended hypothesis for all number fields remains open
+  - url: https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/LSeries/RiemannZeta.html
+    supports: Mathlib's definition RiemannHypothesis (∀ s, riemannZeta s = 0 → s is not −2(n + 1) → s ≠ 1 → s.re = 1/2), the trivial zeros riemannZeta_neg_two_mul_nat_add_one, the functional equation riemannZeta_one_sub, and the series formula for Re(s) > 1
+
+review:
+  statement: pending
+  explanation: pending
