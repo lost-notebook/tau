@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the difference of two squares (Level 2)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/algebra/elementary_algebra/difference_of_squares/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** For all real numbers a and b, a^2 - b^2 = (a + b)(a - b). The proof multiplies out (a + b)(a - b) with the distributive law; the middle terms -ab and +ba cancel. Related to square_of_sum. Includes a cut-and-move diagram turning the L-shape a^2 - b^2 into an (a + b) by (a - b) rectangle.
+- **Why:** Level 2 of the roadmap, easy to hard.
+- **Impact:** Adds a `related` link to `square_of_sum`. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the square of a sum (Level 2)
 
 - **Type:** theorem

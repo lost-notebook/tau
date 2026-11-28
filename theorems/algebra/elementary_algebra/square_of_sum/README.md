@@ -52,6 +52,7 @@ Read in plain English:
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
+- **Related:** [Difference of two squares](../difference_of_squares/README.md)
 - **Wanted (not in the library yet):** Square of a difference: (a − b)² = a² − 2ab + b²
 - **Wanted (not in the library yet):** The binomial theorem: (a + b)ⁿ expanded with binomial coefficients (generalizes this theorem)
 <!-- END GENERATED: connections -->

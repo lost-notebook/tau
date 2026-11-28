@@ -10,4 +10,5 @@ School algebra, identities, equations, manipulation of expressions.
 
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
+| [Difference of two squares](../theorems/algebra/elementary_algebra/difference_of_squares/README.md) | 2 | Elementary algebra | For all real numbers a and b, a² − b² = (a + b)(a − b). |
 | [Square of a sum](../theorems/algebra/elementary_algebra/square_of_sum/README.md) | 2 | Elementary algebra | For all real numbers a and b, (a + b)² = a² + 2ab + b². |

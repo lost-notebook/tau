@@ -1,0 +1,45 @@
+id: difference_of_squares
+title: Difference of two squares
+aliases: ["a^2 - b^2 = (a + b)(a - b)", "difference of squares factorization", "third binomial formula"]
+status: proven
+
+statement:
+  informal: >-
+    For all real numbers a and b, a² − b² = (a + b)(a − b).
+  lean_reading: >-
+    For all real numbers a and b, a to the power 2 minus b to the power 2 equals
+    (a + b) times (a − b).
+
+categories: [elementary_algebra]
+level: 2
+
+primary_proof: distributive_law
+proofs:
+  - id: distributive_law
+    title: Distributive law proof
+    style: explanatory
+    techniques: [algebraic_manipulation]
+    difficulty: 1
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [square_of_sum]
+
+wanted:
+  - "Difference of two n-th powers: aⁿ − bⁿ = (a − b)(aⁿ⁻¹ + aⁿ⁻²b + … + bⁿ⁻¹)"
+
+mathlib: [sq_sub_sq, mul_self_sub_mul_self, add_mul, mul_sub]
+
+sources:
+  - url: https://proofwiki.org/wiki/Difference_of_Two_Squares
+    supports: statement (in any commutative ring, in particular for real numbers) and the algebraic proof by distributivity
+  - url: https://en.wikipedia.org/wiki/Difference_of_two_squares
+    supports: statement, the proof where the middle terms cancel, the geometric cut-and-move proof, and uses such as mental arithmetic
+
+review:
+  statement: pending
+  explanation: pending

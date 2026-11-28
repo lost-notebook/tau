@@ -54,6 +54,19 @@
       ]
     },
     {
+      "id": "difference_of_squares",
+      "title": "Difference of two squares",
+      "level": 2,
+      "categories": [
+        "elementary_algebra"
+      ],
+      "path": "theorems/algebra/elementary_algebra/difference_of_squares",
+      "status": "proven",
+      "proofs": [
+        "distributive_law"
+      ]
+    },
+    {
       "id": "divisibility_transitive",
       "title": "Divisibility is transitive",
       "level": 1,
@@ -188,6 +201,11 @@
     {
       "source": "contrapositive_equivalence",
       "target": "de_morgan_laws",
+      "type": "related"
+    },
+    {
+      "source": "difference_of_squares",
+      "target": "square_of_sum",
       "type": "related"
     },
     {
