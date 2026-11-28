@@ -69,7 +69,10 @@ def badges_block(t: Theorem, tax: Taxonomy) -> str:
         if c in tax.areas
     )
     review = t.meta.get("review") or {}
-    return (
+    warning = ""
+    if t.meta.get("status") == "statement_only":
+        warning = (f"> **Statement only: not proven in this library.** {t.meta.get('status_note', '').strip()}\n\n")
+    return warning + (
         f"**Level:** [{level} · {level_name}]({rel_link(t.path, ROOT / 'levels' / f'level-{level}.md')})"
         f" · **Areas:** {areas}"
         f" · **Statement review:** {review.get('statement', 'pending')}"
@@ -108,7 +111,8 @@ def replace_block(text: str, name: str, content: str) -> str:
 def theorem_row(from_dir: Path, t: Theorem, tax: Taxonomy) -> str:
     level = t.meta["level"]
     areas = ", ".join(tax.areas[c]["name"] for c in t.meta["categories"] if c in tax.areas)
-    return f"| {theorem_link(from_dir, t)} | {level} | {areas} | {t.meta['statement']['informal'].strip()} |"
+    mark = " *(statement only, not proven)*" if t.meta.get("status") == "statement_only" else ""
+    return f"| {theorem_link(from_dir, t)}{mark} | {level} | {areas} | {t.meta['statement']['informal'].strip()} |"
 
 
 TABLE_HEAD = "| Theorem | Level | Areas | Statement |\n|---|---|---|---|"

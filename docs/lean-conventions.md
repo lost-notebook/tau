@@ -103,6 +103,18 @@ and use `Tau.area_of_square.direct`. Import the proof listed as `primary_proof` 
 
 `python3 scripts/check_axioms.py` checks every proof with `#print axioms`. It allows only `propext`, `Classical.choice` and `Quot.sound`. These are the standard axioms Mathlib itself uses.
 
+## Statement-only entries
+
+Some entries state a result precisely without proving it: open problems (e.g. the Riemann hypothesis), or results proved by mathematicians but not yet formalized in Lean (e.g. Fermat's Last Theorem). They are allowed only when the owner explicitly asks for them, and they must never look like proven theorems:
+
+- `status: statement_only` in `meta.yaml`, plus a `status_note` saying why (for example "Open problem since 1742." or "Proved by Wiles in 1995; the proof is not yet formalized in Lean.").
+- A `Statement.lean`, written and reviewed exactly like any other statement. It must compile.
+- **No `proofs/` folder**, no `proofs:` entries and no `primary_proof`.
+- **No other theorem may list it under `uses`**, so nothing in the library depends on an unproven statement. `related`, `generalizes` and `special_case_of` are fine.
+- The README explains the statement, why it matters and what is known (partial results, numerical evidence), and says clearly that it is unproven.
+
+`scripts/validate.py` enforces these rules, and the generated pages mark such entries "statement only, not proven".
+
 ## Proof styles
 
 Each proof in `meta.yaml` has a `style`:

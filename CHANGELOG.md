@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Support statement-only entries safely
+
+- **Type:** tooling
+- **Changed:** `scripts/validate.py`, `scripts/generate.py`, `AGENTS.md`, `docs/lean-conventions.md`, `templates/theorem/meta.yaml`
+- **What:** `validate.py` now requires a `statement_only` entry to have no proofs, no `primary_proof`, no `proofs/` folder and a non-empty `status_note`, and rejects any `uses` link to a statement-only entry. `generate.py` puts a "Statement only: not proven in this library" warning at the top of such a README and marks it "statement only, not proven" in every category and level table. The Lean conventions gain a "Statement-only entries" section, and the template mentions `status_note`.
+- **Why:** The owner approved adding the Level 7B problems (Fermat's Last Theorem in general, the Riemann hypothesis, Goldbach, twin primes, Collatz) as statements. They must never be mistaken for proven theorems, and no proof may depend on them.
+- **Impact:** No existing entry is affected (all 82 are `proven`).
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Roth's theorem on arithmetic progressions (Level 7); Level 7A complete
 
 - **Type:** theorem

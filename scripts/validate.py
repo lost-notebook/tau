@@ -40,7 +40,8 @@ def strip_lean_comments(text: str) -> str:
     return re.sub(r"--.*", "", text)
 
 
-def check_theorem(t: Theorem, tax: Taxonomy, ids: set[str], prefixes: list[str], errors: list[str]) -> None:
+def check_theorem(t: Theorem, tax: Taxonomy, ids: set[str], prefixes: list[str], errors: list[str],
+                  statuses: dict[str, str]) -> None:
     m = t.meta
     where = t.rel_path
 
@@ -106,6 +107,13 @@ def check_theorem(t: Theorem, tax: Taxonomy, ids: set[str], prefixes: list[str],
             err("status is `proven` but no proofs are listed")
         if m.get("primary_proof") not in proof_ids:
             err("`primary_proof` must be one of the listed proofs")
+    if m.get("status") == "statement_only":
+        # An unproven statement must never look like a proven one.
+        if proofs or m.get("primary_proof") or (t.path / "proofs").exists():
+            err("status is `statement_only`, so it must have no proofs, no `primary_proof` and no `proofs/` folder")
+        note = m.get("status_note")
+        if not (isinstance(note, str) and note.strip()):
+            err("status is `statement_only`, so `status_note` must say why (e.g. open problem, or proved but not yet formalized)")
     for p in proofs:
         pid = p.get("id")
         pwhere = f"proof `{pid}`"
@@ -143,6 +151,8 @@ def check_theorem(t: Theorem, tax: Taxonomy, ids: set[str], prefixes: list[str],
                 err(f"`{key}` points to itself")
             elif target not in ids:
                 err(f"`{key}` points to `{target}`, which is not in the library (use `wanted:` instead)")
+            elif key == "uses" and statuses.get(target) == "statement_only":
+                err(f"`uses` points to `{target}`, which is statement-only: a proof can't depend on an unproven statement")
 
     # Lean files: forbidden constructs and namespace.
     lean_files = [t.path / "Statement.lean", *t.proof_files()]
@@ -207,8 +217,9 @@ def main() -> int:
         seen[t.id] = t.rel_path
     ids = set(seen)
 
+    statuses = {t.id: t.meta.get("status") for t in theorems}
     for t in theorems:
-        check_theorem(t, tax, ids, prefixes, errors)
+        check_theorem(t, tax, ids, prefixes, errors, statuses)
 
     if errors:
         print(f"{len(errors)} problem(s) found:\n")

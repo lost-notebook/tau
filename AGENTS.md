@@ -60,7 +60,7 @@ Read these before adding or editing a theorem:
 - Read the errors, fix them, and repeat until it compiles.
 - Check axioms: the proof may use only `propext`, `Classical.choice` and `Quot.sound`.
 - Prefer an **explanatory** proof whose Lean steps follow the human proof in the README. Use Mathlib for building blocks, not to replace the whole argument (see `docs/lean-conventions.md`, "Proof styles").
-- If you cannot finish the proof, do not submit it. A theorem may be submitted as `status: statement_only` only when the user explicitly asks for that (e.g. for open problems).
+- If you cannot finish the proof, do not submit it. A theorem may be submitted as `status: statement_only` only when the user explicitly asks for that (e.g. for open problems). Such an entry has a `Statement.lean`, no `proofs/` folder, and a `status_note` saying why it is unproven; no other theorem may `use` it. See `docs/lean-conventions.md`, "Statement-only entries".
 
 ### Step 5: Explain it
 - Write the theorem `README.md` and the proof `README.md` following `docs/writing-guide.md`.

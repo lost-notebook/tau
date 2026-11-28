@@ -5,6 +5,7 @@ id: <theorem_id>                    # snake_case, permanent, same as the folder 
 title: <Theorem name>
 aliases: []                         # other common names, used for duplicate search
 status: proven                      # proven | statement_only
+# status_note: <only for statement_only: why it is unproven>
 
 statement:
   informal: >-
