@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the AM-GM inequality for two numbers (Level 2)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/analysis/inequalities/am_gm_two/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** For real a, b >= 0, sqrt(ab) <= (a + b)/2. Proof: with x = sqrt a and y = sqrt b, (x - y)^2 >= 0 expands to a - 2 sqrt(ab) + b >= 0. The square of a difference is checked with ring rather than by importing square_of_sum (which is listed as related, not used). Includes the semicircle picture for a = 4, b = 1.
+- **Why:** Level 2 of the roadmap, easy to hard.
+- **Impact:** Allows a, b ≥ 0 (some sources require > 0). Only `related` to `square_of_sum`, although the roadmap planned `uses`: the proof expands the square of a difference with `ring`. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the quadratic formula (Level 2)
 
 - **Type:** theorem

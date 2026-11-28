@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 330" width="440" height="330" font-family="Helvetica, Arial, sans-serif">
+  <title>The arithmetic and geometric means of 4 and 1 in a semicircle</title>
+  <desc>A semicircle whose diameter is made of two pieces of lengths a = 4 and b = 1. The radius, drawn in orange, has length (a + b)/2 = 2.5, the arithmetic mean. A vertical segment, drawn in blue, rises from the point where the two pieces meet up to the circle; it has length the square root of ab = 2, the geometric mean. The vertical segment can never be longer than the radius.</desc>
+  <rect width="440" height="330" fill="#ffffff"/>
+  <text x="220.0" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#000">√(ab) ≤ (a + b)/2  for  a = 4, b = 1</text>
+  <path d="M60,250 A150.0,150.0 0 0 1 360,250" fill="none" stroke="#000" stroke-width="1.6"/>
+  <line x1="60" y1="250" x2="360" y2="250" stroke="#000" stroke-width="1.6"/>
+  <line x1="210.0" y1="250" x2="210.0" y2="100.0" stroke="#f2b880" stroke-width="4"/>
+  <line x1="300" y1="250" x2="300" y2="130.0" stroke="#7fb3e0" stroke-width="4"/>
+  <circle cx="210.0" cy="250" r="3.5" fill="#000"/>
+  <circle cx="300" cy="250" r="3.5" fill="#000"/>
+  <text x="202.0" y="175.0" text-anchor="end" font-size="15" fill="#000">(a + b)/2 = 2.5</text>
+  <text x="292" y="220" text-anchor="end" font-size="15" fill="#000">√(ab) = 2</text>
+  <text x="180.0" y="274" text-anchor="middle" font-size="16" font-style="italic" fill="#000">a = 4</text>
+  <text x="330.0" y="274" text-anchor="middle" font-size="16" font-style="italic" fill="#000">b = 1</text>
+  <path d="M60,284 L60,290 L300,290 L300,284" fill="none" stroke="#000" stroke-width="1"/>
+  <path d="M300,284 L300,290 L360,290 L360,284" fill="none" stroke="#000" stroke-width="1"/>
+  <text x="220.0" y="318" text-anchor="middle" font-size="13" fill="#000">the blue segment is never longer than the orange radius</text>
+</svg>

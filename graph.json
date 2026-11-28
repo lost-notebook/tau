@@ -1,6 +1,19 @@
 {
   "nodes": [
     {
+      "id": "am_gm_two",
+      "title": "AM–GM inequality for two numbers",
+      "level": 2,
+      "categories": [
+        "inequalities"
+      ],
+      "path": "theorems/analysis/inequalities/am_gm_two",
+      "status": "proven",
+      "proofs": [
+        "square_nonnegative"
+      ]
+    },
+    {
       "id": "bezout_identity",
       "title": "Bézout's identity",
       "level": 1,
@@ -240,6 +253,11 @@
     }
   ],
   "edges": [
+    {
+      "source": "am_gm_two",
+      "target": "square_of_sum",
+      "type": "related"
+    },
     {
       "source": "contrapositive_equivalence",
       "target": "de_morgan_laws",

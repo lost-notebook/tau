@@ -1,0 +1,47 @@
+id: am_gm_two
+title: AM–GM inequality for two numbers
+aliases: ["arithmetic mean-geometric mean inequality for two numbers", "(a + b)/2 ≥ √(ab)", "AM-GM", "inequality of arithmetic and geometric means"]
+status: proven
+
+statement:
+  informal: >-
+    For all real numbers a ≥ 0 and b ≥ 0, the geometric mean √(ab) is at most the
+    arithmetic mean (a + b)/2.
+  lean_reading: >-
+    For all real numbers a and b: if 0 ≤ a and 0 ≤ b, then Real.sqrt (a · b),
+    the non-negative square root of a · b, is less than or equal to (a + b) / 2.
+
+categories: [inequalities]
+level: 2
+
+primary_proof: square_nonnegative
+proofs:
+  - id: square_nonnegative
+    title: Square is non-negative proof
+    style: explanatory
+    techniques: [algebraic_manipulation]
+    difficulty: 2
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [square_of_sum]
+
+wanted:
+  - "AM–GM for n numbers: (x₁ + ⋯ + xₙ)/n ≥ (x₁ ⋯ xₙ)^(1/n)"
+  - "Equality case: √(ab) = (a + b)/2 exactly when a = b"
+
+mathlib: [Real.geom_mean_le_arith_mean2_weighted, four_mul_le_sq_add, Real.sqrt_mul, Real.sq_sqrt, sq_nonneg]
+
+sources:
+  - url: https://proofwiki.org/wiki/Cauchy%27s_Mean_Theorem
+    supports: the case of two numbers, (x₁ + x₂)/2 ≥ √(x₁x₂), stated for strictly positive numbers, proved from (√x₁ − √x₂)² ≥ 0
+  - url: https://en.wikipedia.org/wiki/AM%E2%80%93GM_inequality
+    supports: statement for two non-negative numbers with the equality case, the proof from (x − y)² ≥ 0, and the semicircle picture
+
+review:
+  statement: pending
+  explanation: pending
