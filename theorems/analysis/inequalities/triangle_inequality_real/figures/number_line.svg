@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 230" width="600" height="230" font-family="Helvetica, Arial, sans-serif">
+  <title>Walking a = 3 then b = −5 on the number line</title>
+  <desc>A number line from −5 to 5. A blue arrow goes from 0 to 3 (the step a = 3, of length 3). An orange arrow goes from 3 back to −2 (the step b = −5, of length 5). The walk ends at a + b = −2, only 2 away from 0, although 3 + 5 = 8 was walked in total. So |a + b| = 2 is at most |a| + |b| = 8.</desc>
+  <defs>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3a7fc0"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9822b"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker>
+  </defs>
+  <rect width="600" height="230" fill="#ffffff"/>
+  <text x="300.0" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#000">a = 3, b = −5:  |a + b| = 2 ≤ 8 = |a| + |b|</text>
+  <line x1="20.0" y1="150" x2="580.0" y2="150" stroke="#000" stroke-width="1.4"/>
+  <line x1="50" y1="145" x2="50" y2="155" stroke="#000" stroke-width="1"/>
+  <text x="50" y="174" text-anchor="middle" font-size="14" fill="#000">−5</text>
+  <line x1="100" y1="145" x2="100" y2="155" stroke="#000" stroke-width="1"/>
+  <text x="100" y="174" text-anchor="middle" font-size="14" fill="#000">−4</text>
+  <line x1="150" y1="145" x2="150" y2="155" stroke="#000" stroke-width="1"/>
+  <text x="150" y="174" text-anchor="middle" font-size="14" fill="#000">−3</text>
+  <line x1="200" y1="145" x2="200" y2="155" stroke="#000" stroke-width="1"/>
+  <text x="200" y="174" text-anchor="middle" font-size="14" fill="#000">−2</text>
+  <line x1="250" y1="145" x2="250" y2="155" stroke="#000" stroke-width="1"/>
+  <text x="250" y="174" text-anchor="middle" font-size="14" fill="#000">−1</text>
+  <line x1="300" y1="145" x2="300" y2="155" stroke="#000" stroke-width="1"/>
+  <text x="300" y="174" text-anchor="middle" font-size="14" fill="#000">0</text>
+  <line x1="350" y1="145" x2="350" y2="155" stroke="#000" stroke-width="1"/>
+  <text x="350" y="174" text-anchor="middle" font-size="14" fill="#000">1</text>
+  <line x1="400" y1="145" x2="400" y2="155" stroke="#000" stroke-width="1"/>
+  <text x="400" y="174" text-anchor="middle" font-size="14" fill="#000">2</text>
+  <line x1="450" y1="145" x2="450" y2="155" stroke="#000" stroke-width="1"/>
+  <text x="450" y="174" text-anchor="middle" font-size="14" fill="#000">3</text>
+  <line x1="500" y1="145" x2="500" y2="155" stroke="#000" stroke-width="1"/>
+  <text x="500" y="174" text-anchor="middle" font-size="14" fill="#000">4</text>
+  <line x1="550" y1="145" x2="550" y2="155" stroke="#000" stroke-width="1"/>
+  <text x="550" y="174" text-anchor="middle" font-size="14" fill="#000">5</text>
+  <line x1="300" y1="90" x2="448" y2="90" stroke="#3a7fc0" stroke-width="3" marker-end="url(#ab)"/>
+  <text x="375.0" y="82" text-anchor="middle" font-size="15" fill="#000">a = 3  (length 3)</text>
+  <line x1="450" y1="120" x2="202" y2="120" stroke="#d9822b" stroke-width="3" marker-end="url(#ao)"/>
+  <text x="140.0" y="116" text-anchor="middle" font-size="15" fill="#000">b = −5  (length 5)</text>
+  <line x1="300" y1="90" x2="300" y2="150" stroke="#3a7fc0" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="450" y1="90" x2="450" y2="150" stroke="#999" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="200" y1="120" x2="200" y2="150" stroke="#d9822b" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="200" cy="150" r="5" fill="#000"/>
+  <line x1="300" y1="194" x2="202" y2="194" stroke="#000" stroke-width="2" marker-end="url(#ak)"/>
+  <text x="310" y="199" font-size="15" fill="#000">a + b = −2, distance |a + b| = 2 from 0</text>
+</svg>

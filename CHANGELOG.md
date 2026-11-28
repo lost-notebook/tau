@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the triangle inequality for real numbers (Level 2)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/analysis/inequalities/triangle_inequality_real/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** For all real a and b, |a + b| <= |a| + |b|. Proof without cases: add -|a| <= a <= |a| and -|b| <= b <= |b| to get -(|a| + |b|) <= a + b <= |a| + |b|, then use abs_le. Includes a number-line diagram of the steps a = 3 and b = -5.
+- **Why:** Level 2 of the roadmap, easy to hard.
+- **Impact:** None. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the AM-GM inequality for two numbers (Level 2)
 
 - **Type:** theorem

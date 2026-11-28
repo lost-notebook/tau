@@ -1,0 +1,47 @@
+id: triangle_inequality_real
+title: Triangle inequality for real numbers
+aliases: ["|a + b| ≤ |a| + |b|", "triangle inequality for absolute value", "absolute value of a sum"]
+status: proven
+
+statement:
+  informal: >-
+    For all real numbers a and b, |a + b| ≤ |a| + |b|.
+  lean_reading: >-
+    For all real numbers a and b, the absolute value of a + b is less than or
+    equal to the absolute value of a plus the absolute value of b.
+
+categories: [inequalities]
+level: 2
+
+primary_proof: two_sided_bound
+proofs:
+  - id: two_sided_bound
+    title: Two-sided bound proof
+    style: explanatory
+    techniques: [direct]
+    difficulty: 1
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Reverse triangle inequality: ||a| − |b|| ≤ |a − b|"
+  - "Triangle inequality for vectors and in the plane: one side of a triangle is at most the sum of the other two"
+  - "Triangle inequality for sums of n real numbers"
+
+mathlib: [abs_add_le, abs_le, neg_abs_le, le_abs_self]
+
+sources:
+  - url: https://proofwiki.org/wiki/Triangle_Inequality_for_Real_Numbers
+    supports: statement for real numbers, the general result for n numbers, and several proofs including one by cases on signs
+  - url: https://en.wikipedia.org/wiki/Triangle_inequality
+    supports: the absolute value satisfies the triangle inequality on the real line, and the proof without cases from −|u| ≤ u ≤ |u| and −|v| ≤ v ≤ |v|
+
+review:
+  statement: pending
+  explanation: pending

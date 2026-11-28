@@ -250,6 +250,19 @@
       "proofs": [
         "induction"
       ]
+    },
+    {
+      "id": "triangle_inequality_real",
+      "title": "Triangle inequality for real numbers",
+      "level": 2,
+      "categories": [
+        "inequalities"
+      ],
+      "path": "theorems/analysis/inequalities/triangle_inequality_real",
+      "status": "proven",
+      "proofs": [
+        "two_sided_bound"
+      ]
     }
   ],
   "edges": [

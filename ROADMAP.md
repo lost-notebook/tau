@@ -55,7 +55,7 @@ Algebra, geometry, inequalities.
 | 1 + 3 + 5 + … + (2n − 1) = n² | `sum_first_n_odds` | `sequences_and_series`, `elementary_algebra` | related `sum_first_n_naturals` | [done](theorems/analysis/sequences_and_series/sum_first_n_odds/) |
 | The quadratic formula | `quadratic_formula` | `elementary_algebra`, `polynomials` | uses `square_of_sum` | [done](theorems/algebra/elementary_algebra/quadratic_formula/) |
 | AM–GM for two numbers: (a + b)/2 ≥ √(ab) | `am_gm_two` | `inequalities` | related `square_of_sum` | [done](theorems/analysis/inequalities/am_gm_two/) |
-| Triangle inequality: \|a + b\| ≤ \|a\| + \|b\| | `triangle_inequality_real` | `inequalities` | | planned |
+| Triangle inequality: \|a + b\| ≤ \|a\| + \|b\| | `triangle_inequality_real` | `inequalities` | | [done](theorems/analysis/inequalities/triangle_inequality_real/) |
 | The angles of a triangle add up to 180° | `triangle_angle_sum` | `euclidean_geometry` | | planned |
 | The Pythagorean theorem | `pythagorean_theorem` | `euclidean_geometry`, `elementary_algebra` | uses `square_of_sum` | planned |
 
