@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Pascal's rule (Level 3)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/combinatorics/enumerative_combinatorics/pascal_rule/`; generated pages (including the connections section of `card_powerset`); `ROADMAP.md`; `README.md`
+- **What:** Added `pascal_rule`, stated by counting subsets: the (k+1)-element subsets of {0, …, n} are as many as the k-element plus the (k+1)-element subsets of {0, …, n − 1}, i.e. C(n+1, k+1) = C(n, k) + C(n, k+1). The `explanatory` proof splits the subsets by whether they contain the new element n and counts each group with a one-to-one map, like the `card_powerset` proof. Two diagrams (Pascal's triangle; the split of the 2-element subsets of {0, 1, 2, 3}) and three allowlisted sources.
+- **Why:** Next Level 3 theorem; needed by the binomial theorem.
+- **Impact:** No id change. Statement choice: Mathlib's `Nat.choose` is defined by Pascal's recursion, so a statement with `Nat.choose` would hold by definition; the subset-counting form makes it a real theorem. It also uses the shifted form C(n+1, k+1) to avoid natural-number subtraction (textbook: C(n, k) = C(n−1, k−1) + C(n−1, k) for 1 ≤ k ≤ n). `related` to `card_powerset` (the roadmap listed no connection). Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the sum of a geometric series (Level 3)
 
 - **Type:** theorem

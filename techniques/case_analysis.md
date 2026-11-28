@@ -11,3 +11,4 @@ Split into cases and prove each.
 | [De Morgan's laws](../theorems/foundations/logic/de_morgan_laws/README.md) | [Case analysis proof](../theorems/foundations/logic/de_morgan_laws/proofs/case_analysis/README.md) | 0 |
 | [Euclid's lemma](../theorems/number_theory/elementary_number_theory/euclid_lemma/README.md) | [Proof using Bézout's identity](../theorems/number_theory/elementary_number_theory/euclid_lemma/proofs/bezout/README.md) | 1 |
 | [Every number greater than 1 has a prime factor](../theorems/number_theory/elementary_number_theory/exists_prime_factor/README.md) | [Strong induction proof](../theorems/number_theory/elementary_number_theory/exists_prime_factor/proofs/strong_induction/README.md) | 1 |
+| [Pascal's rule](../theorems/combinatorics/enumerative_combinatorics/pascal_rule/README.md) | [Splitting by the new element proof](../theorems/combinatorics/enumerative_combinatorics/pascal_rule/proofs/split_by_new_element/README.md) | 3 |

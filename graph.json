@@ -197,6 +197,19 @@
       ]
     },
     {
+      "id": "pascal_rule",
+      "title": "Pascal's rule",
+      "level": 3,
+      "categories": [
+        "enumerative_combinatorics"
+      ],
+      "path": "theorems/combinatorics/enumerative_combinatorics/pascal_rule",
+      "status": "proven",
+      "proofs": [
+        "split_by_new_element"
+      ]
+    },
+    {
       "id": "pythagorean_theorem",
       "title": "Pythagorean theorem",
       "level": 2,
@@ -354,6 +367,11 @@
     {
       "source": "odd_add_odd",
       "target": "even_add_even",
+      "type": "related"
+    },
+    {
+      "source": "pascal_rule",
+      "target": "card_powerset",
       "type": "related"
     },
     {

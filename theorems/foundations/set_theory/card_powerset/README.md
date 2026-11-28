@@ -62,6 +62,7 @@ Read in plain English:
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
+- **Related:** [Pascal's rule](../../../combinatorics/enumerative_combinatorics/pascal_rule/README.md)
 - **Wanted (not in the library yet):** Sum of binomial coefficients: C(n,0) + C(n,1) + ... + C(n,n) = 2ⁿ (counts the same subsets by size)
 - **Wanted (not in the library yet):** Cantor's theorem: every set has more subsets than elements
 <!-- END GENERATED: connections -->

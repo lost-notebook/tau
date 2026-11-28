@@ -1,0 +1,55 @@
+id: pascal_rule
+title: Pascal's rule
+aliases: ["Pascal's formula", "Pascal's identity", "Pascal's triangle rule", "C(n+1, k+1) = C(n, k) + C(n, k+1)", "addition formula for binomial coefficients"]
+status: proven
+
+statement:
+  informal: >-
+    For all natural numbers n and k, C(n + 1, k + 1) = C(n, k) + C(n, k + 1),
+    where C(m, j) is the number of j-element subsets of a set with m elements.
+    In words: the (k+1)-element subsets of a set with n + 1 elements are as
+    many as the k-element subsets plus the (k+1)-element subsets of a set with
+    n elements.
+  lean_reading: >-
+    For all natural numbers n and k: the number of subsets with exactly k + 1
+    elements of the finite set {0, 1, ..., n} (range (n + 1)) equals the number
+    of subsets with exactly k elements of {0, 1, ..., n − 1} (range n) plus the
+    number of subsets with exactly k + 1 elements of {0, 1, ..., n − 1}.
+
+categories: [enumerative_combinatorics]
+level: 3
+
+primary_proof: split_by_new_element
+proofs:
+  - id: split_by_new_element
+    title: Splitting by the new element proof
+    style: explanatory
+    techniques: [case_analysis, bijection]
+    difficulty: 2
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [card_powerset]
+
+wanted:
+  - "Formula for binomial coefficients: C(n, k) = n! / (k! (n − k)!)"
+  - "Symmetry of binomial coefficients: C(n, k) = C(n, n − k)"
+  - "Vandermonde's identity: C(m + n, k) = Σ C(m, i) C(n, k − i)"
+
+mathlib: [Nat.choose_succ_succ', Finset.card_powersetCard, Finset.powersetCard_succ_insert]
+
+sources:
+  - url: https://proofwiki.org/wiki/Pascal%27s_Rule
+    supports: statement (C(n, k − 1) + C(n, k) = C(n + 1, k) for 1 ≤ k ≤ n), and the combinatorial proof that splits the committees of a club by whether one particular member is on them
+  - url: https://en.wikipedia.org/wiki/Pascal%27s_rule
+    supports: statement, C(n, k) as the number of k-element subsets of an n-element set, the counting proof with one labelled element, and the link to Pascal's triangle
+  - url: https://en.wikipedia.org/wiki/Binomial_theorem
+    supports: history (al-Karajī's table of binomial coefficients, recorded by al-Samawʾal in the 12th century with a rule equivalent to Pascal's rule)
+
+review:
+  statement: pending
+  explanation: pending

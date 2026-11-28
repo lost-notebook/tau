@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320" font-family="Helvetica, Arial, sans-serif">
+  <title>The 2-element subsets of {0, 1, 2, 3}, split by whether they contain 3</title>
+  <desc>Left column, in blue: the three 2-element subsets without 3, namely {0, 1}, {0, 2} and {1, 2}; these are the 2-element subsets of {0, 1, 2}. Right column, in orange: the three subsets that contain 3, namely {0, 3}, {1, 3} and {2, 3}, each obtained from a 1-element subset {0}, {1} or {2} by adding 3. In total C(4, 2) = 6 = C(3, 2) + C(3, 1).</desc>
+  <rect width="600" height="320" fill="#ffffff"/>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9822b"/></marker></defs>
+  <text x="300.0" y="28.0" text-anchor="middle" font-size="17" fill="#000" font-weight="bold">The 2-element subsets of {0, 1, 2, 3}</text>
+  <text x="150.0" y="62.0" text-anchor="middle" font-size="15" fill="#000" font-weight="bold">without 3</text>
+  <text x="150.0" y="80.0" text-anchor="middle" font-size="13" fill="#000" font-weight="normal">(2-element subsets of {0, 1, 2})</text>
+  <text x="450.0" y="62.0" text-anchor="middle" font-size="15" fill="#000" font-weight="bold">with 3</text>
+  <text x="450.0" y="80.0" text-anchor="middle" font-size="13" fill="#000" font-weight="normal">(1-element subsets of {0, 1, 2}, plus 3)</text>
+  <rect x="90.0" y="100.0" width="120.0" height="36.0" rx="6" fill="#dbe9f6" stroke="#000" stroke-width="1.5"/>
+  <text x="150.0" y="124.0" text-anchor="middle" font-size="17" fill="#000" font-weight="normal">{0, 1}</text>
+  <rect x="330.0" y="100.0" width="70.0" height="36.0" rx="6" fill="#ffffff" stroke="#000" stroke-width="1.5"/>
+  <text x="365.0" y="124.0" text-anchor="middle" font-size="17" fill="#000" font-weight="normal">{0}</text>
+  <line x1="404.0" y1="118.0" x2="446.0" y2="118.0" stroke="#d9822b" stroke-width="1.8" marker-end="url(#ar)"/>
+  <text x="425.0" y="110.0" text-anchor="middle" font-size="11" fill="#d9822b" font-weight="normal">add 3</text>
+  <rect x="450.0" y="100.0" width="110.0" height="36.0" rx="6" fill="#f8e0c8" stroke="#000" stroke-width="1.5"/>
+  <text x="505.0" y="124.0" text-anchor="middle" font-size="17" fill="#000" font-weight="normal">{0, 3}</text>
+  <rect x="90.0" y="150.0" width="120.0" height="36.0" rx="6" fill="#dbe9f6" stroke="#000" stroke-width="1.5"/>
+  <text x="150.0" y="174.0" text-anchor="middle" font-size="17" fill="#000" font-weight="normal">{0, 2}</text>
+  <rect x="330.0" y="150.0" width="70.0" height="36.0" rx="6" fill="#ffffff" stroke="#000" stroke-width="1.5"/>
+  <text x="365.0" y="174.0" text-anchor="middle" font-size="17" fill="#000" font-weight="normal">{1}</text>
+  <line x1="404.0" y1="168.0" x2="446.0" y2="168.0" stroke="#d9822b" stroke-width="1.8" marker-end="url(#ar)"/>
+  <text x="425.0" y="160.0" text-anchor="middle" font-size="11" fill="#d9822b" font-weight="normal">add 3</text>
+  <rect x="450.0" y="150.0" width="110.0" height="36.0" rx="6" fill="#f8e0c8" stroke="#000" stroke-width="1.5"/>
+  <text x="505.0" y="174.0" text-anchor="middle" font-size="17" fill="#000" font-weight="normal">{1, 3}</text>
+  <rect x="90.0" y="200.0" width="120.0" height="36.0" rx="6" fill="#dbe9f6" stroke="#000" stroke-width="1.5"/>
+  <text x="150.0" y="224.0" text-anchor="middle" font-size="17" fill="#000" font-weight="normal">{1, 2}</text>
+  <rect x="330.0" y="200.0" width="70.0" height="36.0" rx="6" fill="#ffffff" stroke="#000" stroke-width="1.5"/>
+  <text x="365.0" y="224.0" text-anchor="middle" font-size="17" fill="#000" font-weight="normal">{2}</text>
+  <line x1="404.0" y1="218.0" x2="446.0" y2="218.0" stroke="#d9822b" stroke-width="1.8" marker-end="url(#ar)"/>
+  <text x="425.0" y="210.0" text-anchor="middle" font-size="11" fill="#d9822b" font-weight="normal">add 3</text>
+  <rect x="450.0" y="200.0" width="110.0" height="36.0" rx="6" fill="#f8e0c8" stroke="#000" stroke-width="1.5"/>
+  <text x="505.0" y="224.0" text-anchor="middle" font-size="17" fill="#000" font-weight="normal">{2, 3}</text>
+  <text x="150.0" y="275.0" text-anchor="middle" font-size="16" fill="#000" font-weight="normal">C(3, 2) = 3</text>
+  <text x="450.0" y="275.0" text-anchor="middle" font-size="16" fill="#000" font-weight="normal">C(3, 1) = 3</text>
+  <text x="300.0" y="275.0" text-anchor="middle" font-size="20" fill="#000" font-weight="bold">+</text>
+  <text x="300.0" y="308.0" text-anchor="middle" font-size="16" fill="#000" font-weight="bold">C(4, 2) = 6 = 3 + 3</text>
+</svg>
