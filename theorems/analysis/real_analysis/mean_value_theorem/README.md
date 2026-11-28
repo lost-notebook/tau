@@ -64,6 +64,7 @@ Read in plain English:
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
+- **Used by:** [Fundamental theorem of calculus](../fundamental_theorem_of_calculus/README.md)
 - **Wanted (not in the library yet):** Rolle's theorem: if f is continuous on [a, b], differentiable on (a, b) and f(a) = f(b), then f'(c) = 0 for some c in (a, b) (a special case of this theorem, used in its proof)
 - **Wanted (not in the library yet):** Extreme value theorem: a continuous function on [a, b] has a largest and a smallest value
 - **Wanted (not in the library yet):** Cauchy's mean value theorem, for two functions f and g

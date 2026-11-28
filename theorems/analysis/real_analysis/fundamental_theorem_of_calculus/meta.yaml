@@ -1,0 +1,52 @@
+id: fundamental_theorem_of_calculus
+title: Fundamental theorem of calculus
+aliases: ["FTC", "Newton–Leibniz theorem", "second fundamental theorem of calculus", "evaluation theorem", "integral of a derivative"]
+status: proven
+
+statement:
+  informal: >-
+    Let a ≤ b, let f be continuous on [a, b] and differentiable on (a, b), and
+    let its derivative f' be continuous on [a, b]. Then the integral of f' from
+    a to b equals f(b) − f(a).
+  lean_reading: >-
+    For all functions f and f' from the real numbers to the real numbers and all
+    real numbers a and b: if a ≤ b, f is continuous on the closed interval
+    [a, b], f has derivative f'(x) at every x with a < x < b, and f' is
+    continuous on [a, b], then the integral of f' over the interval from a to b
+    equals f(b) − f(a).
+
+categories: [real_analysis]
+level: 4
+
+primary_proof: antiderivative_difference
+proofs:
+  - id: antiderivative_difference
+    title: Proof through the area function and the mean value theorem
+    style: explanatory
+    techniques: [direct, construction]
+    difficulty: 3
+
+relations:
+  uses: [mean_value_theorem]
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "First part of the fundamental theorem of calculus as a theorem of its own: for continuous f, x ↦ ∫ₐˣ f has derivative f(x)"
+  - "The fundamental theorem for a Riemann integrable f' that need not be continuous"
+  - "Integration by parts: ∫ f g' = f g − ∫ f' g (from the product rule)"
+
+mathlib: [intervalIntegral.integral_eq_sub_of_hasDerivAt_of_le, intervalIntegral.integral_hasDerivAt_right, intervalIntegral.continuousOn_primitive_interval, ContinuousOn.intervalIntegrable]
+
+sources:
+  - url: https://proofwiki.org/wiki/Fundamental_Theorem_of_Calculus
+    supports: statement of both parts (the area function is a primitive of a continuous f; the integral of f from a to b equals F(b) − F(a) for any primitive F)
+  - url: https://en.wikipedia.org/wiki/Fundamental_theorem_of_calculus
+    supports: statement of both parts and the corollary for continuous f, the proof of the corollary through G(x) = ∫ₐˣ f and the mean value theorem, and the varying names of the parts
+
+review:
+  statement: pending
+  explanation: pending

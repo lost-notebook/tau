@@ -9,4 +9,5 @@ Prove existence by building the object explicitly.
 | Theorem | Proof | Level |
 |---|---|---|
 | [There are infinitely many primes](../theorems/number_theory/elementary_number_theory/infinitely_many_primes/README.md) | [Euclid's proof](../theorems/number_theory/elementary_number_theory/infinitely_many_primes/proofs/euclid/README.md) | 1 |
+| [Fundamental theorem of calculus](../theorems/analysis/real_analysis/fundamental_theorem_of_calculus/README.md) | [Proof through the area function and the mean value theorem](../theorems/analysis/real_analysis/fundamental_theorem_of_calculus/proofs/antiderivative_difference/README.md) | 4 |
 | [Mean value theorem](../theorems/analysis/real_analysis/mean_value_theorem/README.md) | [Proof from Rolle's theorem](../theorems/analysis/real_analysis/mean_value_theorem/proofs/rolle/README.md) | 4 |

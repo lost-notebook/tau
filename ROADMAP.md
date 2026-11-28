@@ -83,7 +83,7 @@ Calculus, discrete mathematics.
 | The derivative of xⁿ is nxⁿ⁻¹ | `derivative_of_power` | `real_analysis` | uses `product_rule` | [done](theorems/analysis/real_analysis/derivative_of_power/) |
 | The product rule for derivatives | `product_rule` | `real_analysis` | | [done](theorems/analysis/real_analysis/product_rule/) |
 | Mean value theorem | `mean_value_theorem` | `real_analysis` | | [done](theorems/analysis/real_analysis/mean_value_theorem/) |
-| Fundamental theorem of calculus | `fundamental_theorem_of_calculus` | `real_analysis` | uses `mean_value_theorem` | planned |
+| Fundamental theorem of calculus | `fundamental_theorem_of_calculus` | `real_analysis` | uses `mean_value_theorem` | [done](theorems/analysis/real_analysis/fundamental_theorem_of_calculus/) |
 | The harmonic series 1 + ½ + ⅓ + … diverges | `harmonic_series_diverges` | `sequences_and_series` | | planned |
 | e is irrational | `e_irrational` | `elementary_number_theory`, `real_analysis` | related `sqrt_two_irrational` | planned |
 | Handshake lemma: the sum of all vertex degrees in a graph is even | `handshake_lemma` | `graph_theory` | | planned |

@@ -199,6 +199,19 @@
       ]
     },
     {
+      "id": "fundamental_theorem_of_calculus",
+      "title": "Fundamental theorem of calculus",
+      "level": 4,
+      "categories": [
+        "real_analysis"
+      ],
+      "path": "theorems/analysis/real_analysis/fundamental_theorem_of_calculus",
+      "status": "proven",
+      "proofs": [
+        "antiderivative_difference"
+      ]
+    },
+    {
       "id": "geometric_series_sum",
       "title": "Sum of a geometric series",
       "level": 3,
@@ -502,6 +515,11 @@
     {
       "source": "fundamental_theorem_of_arithmetic",
       "target": "exists_prime_factor",
+      "type": "uses"
+    },
+    {
+      "source": "fundamental_theorem_of_calculus",
+      "target": "mean_value_theorem",
       "type": "uses"
     },
     {

@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the fundamental theorem of calculus (Level 4)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/analysis/real_analysis/fundamental_theorem_of_calculus/`; generated pages; `theorems/analysis/real_analysis/mean_value_theorem/README.md` (generated connections only); `ROADMAP.md`; `README.md`
+- **What:** Added `fundamental_theorem_of_calculus`, in its second-part form: if a ≤ b, f is continuous on [a, b] with derivative f'(x) at every x in (a, b), and f' is continuous on [a, b], then ∫ x in a..b, f' x = f(b) − f(a). The explanatory Lean proof follows the standard textbook route: the area function G(x) = ∫ₐˣ f' has G' = f' (first part, Mathlib's `intervalIntegral.integral_hasDerivAt_right`), so f − G has derivative 0, and Tau's `mean_value_theorem` (imported) shows f − G takes the same value at a and b. Includes an area diagram.
+- **Why:** Next Level 4 theorem of the roadmap. Built on the separate `level-4` branch while Level 3 is written elsewhere.
+- **Impact:** No id change. Confirms the planned connection: `uses: [mean_value_theorem]`, through a real Lean import. Statement choice: only the second part is stated, with f' continuous on [a, b] and a derivative required only inside (a, b); the more general version for a Riemann-integrable f' and the first part as a theorem of its own are listed under `wanted`. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the mean value theorem (Level 4)
 
 - **Type:** theorem
