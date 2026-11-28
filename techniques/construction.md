@@ -12,3 +12,4 @@ Prove existence by building the object explicitly.
 | [Fundamental theorem of calculus](../theorems/analysis/real_analysis/fundamental_theorem_of_calculus/README.md) | [Proof through the area function and the mean value theorem](../theorems/analysis/real_analysis/fundamental_theorem_of_calculus/proofs/antiderivative_difference/README.md) | 4 |
 | [Mean value theorem](../theorems/analysis/real_analysis/mean_value_theorem/README.md) | [Proof from Rolle's theorem](../theorems/analysis/real_analysis/mean_value_theorem/proofs/rolle/README.md) | 4 |
 | [Cayley's theorem](../theorems/algebra/group_theory/cayley_theorem/README.md) | [Left multiplication proof](../theorems/algebra/group_theory/cayley_theorem/proofs/left_multiplication/README.md) | 5 |
+| [First isomorphism theorem for groups](../theorems/algebra/group_theory/first_isomorphism_theorem/README.md) | [Induced map proof](../theorems/algebra/group_theory/first_isomorphism_theorem/proofs/induced_map/README.md) | 5 |

@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the first isomorphism theorem for groups (Level 5)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/algebra/group_theory/first_isomorphism_theorem/`; generated pages; `lagrange_theorem/README.md` (generated connections only); `ROADMAP.md` (its row, with the new `related` link); `README.md`
+- **What:** Added `first_isomorphism_theorem`: for every group homomorphism φ : G →* H, `Nonempty (G ⧸ φ.ker ≃* φ.range)`. The explanatory Lean proof builds the map gK ↦ φ(g) with `QuotientGroup.lift`, proves it injective (φ x = φ y gives x⁻¹y ∈ ker φ), restricts its values to the image and shows it is onto, then combines with `MulEquiv.ofBijective`. It does not use Mathlib's `QuotientGroup.quotientKerEquivRange`. Includes a diagram of φ(x) = 3x on the 12-hour clock.
+- **Why:** Next Level 5 theorem of the roadmap. Built on the `level-5` branch.
+- **Impact:** No id change. Adds `related: [lagrange_theorem]` (not planned in the roadmap, which listed no connection): both are about cosets, and for finite groups this theorem gives |G| = |ker φ|·|im φ|. Statement choice: the statement says an isomorphism exists (`Nonempty`); the README notes that the proof builds the standard one. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Cayley's theorem (Level 5)
 
 - **Type:** theorem

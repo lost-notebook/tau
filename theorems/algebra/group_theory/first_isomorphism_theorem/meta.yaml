@@ -1,0 +1,51 @@
+id: first_isomorphism_theorem
+title: First isomorphism theorem for groups
+aliases: ["first isomorphism theorem", "homomorphism theorem", "fundamental theorem on homomorphisms", "G/ker φ ≅ im φ", "Noether's first isomorphism theorem"]
+status: proven
+
+statement:
+  informal: >-
+    If φ is a homomorphism from a group G to a group H, then the quotient group
+    G/ker φ is isomorphic to the image of φ, through gK ↦ φ(g).
+  lean_reading: >-
+    For all types G and H (in the lowest universe) with group structures, and
+    every group homomorphism φ from G to H, there exists a group isomorphism
+    between the quotient group G ⧸ φ.ker (G divided by the kernel of φ, the
+    elements sent to 1) and φ.range (the subgroup of H of all values φ(g)).
+
+categories: [group_theory]
+level: 5
+
+primary_proof: induced_map
+proofs:
+  - id: induced_map
+    title: Induced map proof
+    style: explanatory
+    techniques: [construction, bijection]
+    difficulty: 2
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [lagrange_theorem]
+
+wanted:
+  - "The kernel of a group homomorphism is a normal subgroup"
+  - "Second and third isomorphism theorems for groups"
+  - "First isomorphism theorem for rings: R/ker φ ≅ im φ"
+  - "Rank–nullity theorem for linear maps"
+
+mathlib: [QuotientGroup.quotientKerEquivRange, QuotientGroup.lift, QuotientGroup.lift_mk, QuotientGroup.eq, MonoidHom.codRestrict, MulEquiv.ofBijective]
+
+sources:
+  - url: https://proofwiki.org/wiki/First_Isomorphism_Theorem_for_Groups
+    supports: statement (Img φ ≅ G₁/ker φ) and the proof that θ(xK) = φ(x) is well defined, injective, a homomorphism, and has the same image as φ
+  - url: https://en.wikipedia.org/wiki/Isomorphism_theorems
+    supports: statement (Theorem A for groups, the image of φ is isomorphic to G/ker φ, called the first isomorphism theorem) and the history (Emmy Noether, 1927; van der Waerden's Moderne Algebra)
+
+review:
+  statement: pending
+  explanation: pending

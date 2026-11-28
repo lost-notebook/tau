@@ -10,4 +10,5 @@ Abstract algebra, real analysis, topology, number theory courses.
 |---|---|---|---|
 | [Cayley's theorem](../theorems/algebra/group_theory/cayley_theorem/README.md) | 5 | Group theory | Every group G is isomorphic to a group of permutations: to a subgroup of the symmetric group Sym(G) of all bijections from G to itself. |
 | [Euler's theorem](../theorems/number_theory/elementary_number_theory/euler_totient_theorem/README.md) | 5 | Elementary number theory, Group theory | If a and n are coprime positive integers, then a^φ(n) ≡ 1 (mod n), where φ(n), Euler's totient, is the number of integers from 1 to n that are coprime to n. |
+| [First isomorphism theorem for groups](../theorems/algebra/group_theory/first_isomorphism_theorem/README.md) | 5 | Group theory | If φ is a homomorphism from a group G to a group H, then the quotient group G/ker φ is isomorphic to the image of φ, through gK ↦ φ(g). |
 | [Lagrange's theorem](../theorems/algebra/group_theory/lagrange_theorem/README.md) | 5 | Group theory | If H is a subgroup of a finite group G, then the number of elements of H divides the number of elements of G. |

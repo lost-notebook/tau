@@ -227,6 +227,19 @@
       ]
     },
     {
+      "id": "first_isomorphism_theorem",
+      "title": "First isomorphism theorem for groups",
+      "level": 5,
+      "categories": [
+        "group_theory"
+      ],
+      "path": "theorems/algebra/group_theory/first_isomorphism_theorem",
+      "status": "proven",
+      "proofs": [
+        "induced_map"
+      ]
+    },
+    {
       "id": "fundamental_theorem_of_arithmetic",
       "title": "Fundamental theorem of arithmetic",
       "level": 1,
@@ -619,6 +632,11 @@
       "source": "fermat_little_theorem",
       "target": "euclid_lemma",
       "type": "uses"
+    },
+    {
+      "source": "first_isomorphism_theorem",
+      "target": "lagrange_theorem",
+      "type": "related"
     },
     {
       "source": "fundamental_theorem_of_arithmetic",

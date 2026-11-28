@@ -57,7 +57,7 @@ The group operation is written multiplicatively in Mathlib's `Group`, but the st
 ## Connections
 
 - **Used by:** [Euler's theorem](../../../number_theory/elementary_number_theory/euler_totient_theorem/README.md)
-- **Related:** [Fermat's little theorem](../../../number_theory/elementary_number_theory/fermat_little_theorem/README.md)
+- **Related:** [Fermat's little theorem](../../../number_theory/elementary_number_theory/fermat_little_theorem/README.md) · [First isomorphism theorem for groups](../first_isomorphism_theorem/README.md)
 - **Wanted (not in the library yet):** The order of an element of a finite group divides the order of the group
 - **Wanted (not in the library yet):** Every group of prime order is cyclic
 - **Wanted (not in the library yet):** Cauchy's theorem: if a prime p divides |G|, then G has an element of order p
