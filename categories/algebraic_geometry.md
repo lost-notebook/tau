@@ -11,3 +11,4 @@ Solution sets of polynomial equations, varieties, schemes.
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
 | [Hilbert's Nullstellensatz](../theorems/geometry/algebraic_geometry/hilbert_nullstellensatz/README.md) | 6 | Algebraic geometry, Rings and modules | Let k be an algebraically closed field and I an ideal of the polynomial ring k[x₁, …, xₙ]. A polynomial f vanishes at every common zero of the polynomials in I if and only if some power of f lies in I; that is, the ideal of polynomials vanishing on the zero set of I is the radical of I. |
+| [Ax–Grothendieck theorem](../theorems/geometry/algebraic_geometry/ax_grothendieck/README.md) | 7 | Algebraic geometry, Logic | Let K be an algebraically closed field, for example the complex numbers, and let P = (p₁, …, pₙ) be a polynomial map from Kⁿ to Kⁿ, each pᵢ a polynomial in n variables with coefficients in K. If P is one-to-one, then P is onto (so P is a bijection). |

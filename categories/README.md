@@ -6,7 +6,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 
 ## Foundations
 
-- [Logic](logic.md) (2)
+- [Logic](logic.md) (3)
 - [Set theory](set_theory.md) (4)
 - Category theory (0)
 
@@ -34,7 +34,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 - Coordinate geometry (0)
 - Convex and discrete geometry (0)
 - Differential geometry (0)
-- [Algebraic geometry](algebraic_geometry.md) (1)
+- [Algebraic geometry](algebraic_geometry.md) (2)
 
 ## Topology
 

@@ -16,7 +16,7 @@ Every proof, by the method it uses.
 - [Algebraic manipulation](algebraic_manipulation.md) (19): The proof is mainly a calculation or rearrangement of expressions.
 - [Double counting](double_counting.md) (4): Count the same set in two ways.
 - [Bijection](bijection.md) (7): Match two sets one-to-one to show they have the same size.
-- [Pigeonhole principle](pigeonhole.md) (1): More objects than boxes forces two objects into one box.
+- [Pigeonhole principle](pigeonhole.md) (2): More objects than boxes forces two objects into one box.
 - [Extremal principle](extremal_principle.md) (4): Consider the smallest or largest object and derive a property.
 - Invariant (0): Find a quantity that never changes.
 - Area argument (0): Compare areas of figures.
@@ -25,7 +25,7 @@ Every proof, by the method it uses.
 - Coordinates (0): Place the figure in coordinates and compute.
 - [Vectors](vectors.md) (2): Represent objects as vectors and use vector algebra.
 - [Epsilon-delta](epsilon_delta.md) (1): Direct use of the limit definition.
-- [Compactness](compactness.md) (3): Use compactness to extract finite or convergent pieces.
+- [Compactness](compactness.md) (4): Use compactness to extract finite or convergent pieces.
 - [Diagonalization](diagonalization.md) (2): Build an object that differs from every item in a list.
 - Probabilistic method (0): Show existence by proving a random object works with positive probability.
 - Generating functions (0): Encode a sequence as a power series.

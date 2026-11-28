@@ -8,5 +8,6 @@ Recent research results and major theorems.
 
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
+| [Ax–Grothendieck theorem](../theorems/geometry/algebraic_geometry/ax_grothendieck/README.md) | 7 | Algebraic geometry, Logic | Let K be an algebraically closed field, for example the complex numbers, and let P = (p₁, …, pₙ) be a polynomial map from Kⁿ to Kⁿ, each pᵢ a polynomial in n variables with coefficients in K. If P is one-to-one, then P is onto (so P is a bijection). |
 | [Fermat's Last Theorem for n = 3](../theorems/number_theory/diophantine_equations/fermat_last_theorem_three/README.md) | 7 | Diophantine equations | There are no positive integers a, b and c with a³ + b³ = c³: the sum of two cubes of positive integers is never a cube. |
 | [Fermat's Last Theorem for n = 4](../theorems/number_theory/diophantine_equations/fermat_last_theorem_four/README.md) | 7 | Diophantine equations | There are no positive integers a, b and c with a⁴ + b⁴ = c⁴: the sum of two fourth powers of positive integers is never a fourth power. |

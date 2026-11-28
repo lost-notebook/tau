@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the Ax–Grothendieck theorem (Level 7)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/geometry/algebraic_geometry/ax_grothendieck/`; generated pages; `ROADMAP.md` (its row); `README.md` (76 theorems)
+- **What:** Added `ax_grothendieck`: for every algebraically closed field K, every n and every n polynomials p 0, …, p (n − 1) in n variables over K, if the polynomial map x ↦ (i ↦ p i evaluated at x) from Kⁿ to Kⁿ is injective, then it is surjective. The README explains Ax's proof (finite fields by counting, the algebraic closure of 𝔽_p as a union of finite fields, one first-order sentence for each n and degree bound, completeness of the theory of algebraically closed fields of characteristic p, and the Lefschetz principle for characteristic 0), with a figure of the four stages and a table showing that the conclusion fails over ℚ. The Lean proof applies Mathlib's `ax_grothendieck_univ`.
+- **Why:** Next Level 7A theorem of the roadmap. Built on the `level-5` branch.
+- **Impact:** No id change. No planned connections. Style is `mathlib`, stated at the top of the proof README, which also says that the two model-theoretic facts (completeness of ACF_p, compactness) are used but not proved there. Statement choice: every algebraically closed field rather than only ℂ (ℂ is the main example; the README points to the fundamental theorem of algebra for `IsAlgClosed ℂ`). Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Fermat's Last Theorem for n = 3 (Level 7)
 
 - **Type:** theorem

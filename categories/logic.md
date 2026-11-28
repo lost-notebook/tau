@@ -12,3 +12,9 @@ Propositional and predicate logic, proof rules.
 |---|---|---|---|
 | [A statement is equivalent to its contrapositive](../theorems/foundations/logic/contrapositive_equivalence/README.md) | 0 | Logic | For any two statements p and q, "if p then q" is equivalent to "if not q then not p". |
 | [De Morgan's laws](../theorems/foundations/logic/de_morgan_laws/README.md) | 0 | Logic | For any two statements p and q: "not (p and q)" is equivalent to "not p or not q", and "not (p or q)" is equivalent to "not p and not q". |
+
+## Also related to this area
+
+| Theorem | Level | Areas | Statement |
+|---|---|---|---|
+| [Ax–Grothendieck theorem](../theorems/geometry/algebraic_geometry/ax_grothendieck/README.md) | 7 | Algebraic geometry, Logic | Let K be an algebraically closed field, for example the complex numbers, and let P = (p₁, …, pₙ) be a polynomial map from Kⁿ to Kⁿ, each pᵢ a polynomial in n variables with coefficients in K. If P is one-to-one, then P is onto (so P is a bijection). |

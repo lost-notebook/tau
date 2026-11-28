@@ -1,0 +1,57 @@
+id: ax_grothendieck
+title: Ax–Grothendieck theorem
+aliases: ["Ax-Grothendieck theorem", "Ax–Grothendieck", "an injective polynomial map from C^n to itself is surjective", "injective polynomial maps are bijective", "Ax's theorem on polynomial maps"]
+status: proven
+
+statement:
+  informal: >-
+    Let K be an algebraically closed field, for example the complex numbers,
+    and let P = (p₁, …, pₙ) be a polynomial map from Kⁿ to Kⁿ, each pᵢ a
+    polynomial in n variables with coefficients in K. If P is one-to-one, then
+    P is onto (so P is a bijection).
+  lean_reading: >-
+    For every type K (in the lowest universe) with a field structure that is
+    algebraically closed, every natural number n, and every family p of n
+    multivariable polynomials p 0, …, p (n − 1) with coefficients in K in the
+    variables indexed by Fin n: if the function sending x : Fin n → K to the
+    tuple (i ↦ the value of p i at x) is injective, then the same function is
+    surjective.
+
+categories: [algebraic_geometry, logic]
+level: 7
+
+primary_proof: finite_fields_transfer
+proofs:
+  - id: finite_fields_transfer
+    title: Proof through finite fields and the Lefschetz principle
+    style: mathlib
+    techniques: [compactness, pigeonhole]
+    difficulty: 4
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Lefschetz principle: a first-order sentence in the language of rings holds in ℂ exactly when it holds in algebraically closed fields of characteristic p for all large primes p"
+  - "Completeness of the theory of algebraically closed fields of a fixed characteristic"
+  - "Every one-to-one map from a finite set to itself is onto"
+  - "Jacobian conjecture (open): a polynomial map ℂⁿ → ℂⁿ whose Jacobian determinant is a nonzero constant has a polynomial inverse"
+
+mathlib: [ax_grothendieck_univ, ax_grothendieck_zeroLocus, ax_grothendieck_of_definable, ax_grothendieck_of_locally_finite, FirstOrder.Field.ACF_isComplete, FirstOrder.Field.ACF_zero_realize_iff_infinite_ACF_prime_realize, Finite.injective_iff_surjective]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Ax%E2%80%93Grothendieck_theorem
+    supports: statement (an injective polynomial map from ℂⁿ to itself is bijective, generalizing to algebraically closed fields), the proof via finite fields and their algebraic closures with the transfer to characteristic 0 by model theory, the history (Ax 1968, Grothendieck in EGA IV, 1966), the case n = 1, and the link to the Garden of Eden theorem
+  - url: https://proofwiki.org/wiki/Ax-Grothendieck_Theorem
+    supports: statement for polynomial maps ℂⁿ → ℂⁿ, and the three-step proof used here (for fixed n and degree bound d a first-order sentence in the language of rings; true for the algebraic closure of 𝔽_p because finitely many elements lie in a finite subfield, where injective implies surjective; the Lefschetz principle)
+  - url: https://proofwiki.org/wiki/Lefschetz_Principle_(First-Order)
+    supports: the Lefschetz principle (a sentence in the language of rings is true in ℂ iff true in algebraically closed fields of characteristic p for all sufficiently large p), with its proof from the completeness of the theories ACF_p and ACF_0 and the finiteness of proofs
+
+review:
+  statement: pending
+  explanation: pending

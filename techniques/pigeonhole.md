@@ -9,3 +9,4 @@ More objects than boxes forces two objects into one box.
 | Theorem | Proof | Level |
 |---|---|---|
 | [Fermat's theorem on sums of two squares](../theorems/number_theory/diophantine_equations/fermat_two_squares/README.md) | [Proof with Thue's lemma](../theorems/number_theory/diophantine_equations/fermat_two_squares/proofs/thue_lemma/README.md) | 6 |
+| [Ax–Grothendieck theorem](../theorems/geometry/algebraic_geometry/ax_grothendieck/README.md) | [Proof through finite fields and the Lefschetz principle](../theorems/geometry/algebraic_geometry/ax_grothendieck/proofs/finite_fields_transfer/README.md) | 7 |

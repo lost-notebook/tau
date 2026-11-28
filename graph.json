@@ -14,6 +14,20 @@
       ]
     },
     {
+      "id": "ax_grothendieck",
+      "title": "Ax–Grothendieck theorem",
+      "level": 7,
+      "categories": [
+        "algebraic_geometry",
+        "logic"
+      ],
+      "path": "theorems/geometry/algebraic_geometry/ax_grothendieck",
+      "status": "proven",
+      "proofs": [
+        "finite_fields_transfer"
+      ]
+    },
+    {
       "id": "baire_category_theorem",
       "title": "Baire category theorem",
       "level": 6,
