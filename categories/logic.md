@@ -10,4 +10,5 @@ Propositional and predicate logic, proof rules.
 
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
+| [A statement is equivalent to its contrapositive](../theorems/foundations/logic/contrapositive_equivalence/README.md) | 0 | Logic | For any two statements p and q, "if p then q" is equivalent to "if not q then not p". |
 | [De Morgan's laws](../theorems/foundations/logic/de_morgan_laws/README.md) | 0 | Logic | For any two statements p and q: "not (p and q)" is equivalent to "not p or not q", and "not (p or q)" is equivalent to "not p and not q". |

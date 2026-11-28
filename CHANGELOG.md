@@ -2,6 +2,15 @@
 
 Every change to LeanBook, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add contrapositive equivalence (Level 0)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/foundations/logic/contrapositive_equivalence/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** (p implies q) iff (not q implies not p), proved with modus tollens in both directions plus double-negation elimination. Includes the nested regions diagram, a warning not to confuse the contrapositive with the converse, and a related link to De Morgan's laws (the reverse link on De Morgan's page is generated).
+- **Why:** Level 0 of the roadmap, easy to hard.
+- **Impact:** Adds a `related` link to `de_morgan_laws`; the reverse link is generated. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add De Morgan's laws (Level 0)
 
 - **Type:** theorem

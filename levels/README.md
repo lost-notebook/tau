@@ -4,7 +4,7 @@
 
 How much background a reader needs. See docs/categorization.md.
 
-- [Level 0: Foundations](level-0.md) (1): Basic logic, sets, functions, induction.
+- [Level 0: Foundations](level-0.md) (2): Basic logic, sets, functions, induction.
 - Level 1: Arithmetic (0): Integers, divisibility, primes.
 - Level 2: School mathematics (0): School algebra, geometry, simple inequalities.
 - Level 3: Pre-university (0): Sequences, series, trigonometry, basic combinatorics, olympiad-style problems.

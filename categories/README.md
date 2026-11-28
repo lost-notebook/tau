@@ -6,7 +6,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 
 ## Foundations
 
-- [Logic](logic.md) (1)
+- [Logic](logic.md) (2)
 - Set theory (0)
 - Category theory (0)
 

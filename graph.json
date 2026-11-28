@@ -1,6 +1,19 @@
 {
   "nodes": [
     {
+      "id": "contrapositive_equivalence",
+      "title": "A statement is equivalent to its contrapositive",
+      "level": 0,
+      "categories": [
+        "logic"
+      ],
+      "path": "theorems/foundations/logic/contrapositive_equivalence",
+      "status": "proven",
+      "proofs": [
+        "modus_tollens"
+      ]
+    },
+    {
       "id": "de_morgan_laws",
       "title": "De Morgan's laws",
       "level": 0,
@@ -14,5 +27,11 @@
       ]
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "source": "contrapositive_equivalence",
+      "target": "de_morgan_laws",
+      "type": "related"
+    }
+  ]
 }

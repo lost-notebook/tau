@@ -1,0 +1,45 @@
+id: contrapositive_equivalence
+title: A statement is equivalent to its contrapositive
+aliases: ["contrapositive", "contraposition", "rule of transposition", "transposition"]
+status: proven
+
+statement:
+  informal: >-
+    For any two statements p and q, "if p then q" is equivalent to
+    "if not q then not p".
+  lean_reading: >-
+    For all propositions p and q: "p implies q" holds if and only if
+    "not q implies not p" holds.
+
+categories: [logic]
+level: 0
+
+primary_proof: modus_tollens
+proofs:
+  - id: modus_tollens
+    title: Modus tollens proof
+    style: explanatory
+    techniques: [direct]
+    difficulty: 1
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [de_morgan_laws]
+
+wanted: []
+
+mathlib: [not_imp_not, mt, not_not]
+
+sources:
+  - url: https://proofwiki.org/wiki/Rule_of_Transposition
+    supports: statement ((p implies q) is equivalent to (not q implies not p))
+  - url: https://en.wikipedia.org/wiki/Contraposition
+    supports: statement, terminology, difference from proof by contradiction, and failure in intuitionistic logic
+
+review:
+  statement: pending
+  explanation: pending

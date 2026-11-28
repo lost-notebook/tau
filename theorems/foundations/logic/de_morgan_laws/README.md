@@ -61,6 +61,7 @@ A note for the curious: one of the four directions, "not both, therefore one is 
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
+- **Related:** [A statement is equivalent to its contrapositive](../contrapositive_equivalence/README.md)
 - **Wanted (not in the library yet):** De Morgan's laws for sets: the complement of A ∩ B is (complement of A) ∪ (complement of B), and vice versa
 <!-- END GENERATED: connections -->
 

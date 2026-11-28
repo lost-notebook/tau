@@ -8,4 +8,5 @@ Assume the hypotheses and derive the conclusion step by step.
 
 | Theorem | Proof | Level |
 |---|---|---|
+| [A statement is equivalent to its contrapositive](../theorems/foundations/logic/contrapositive_equivalence/README.md) | [Modus tollens proof](../theorems/foundations/logic/contrapositive_equivalence/proofs/modus_tollens/README.md) | 0 |
 | [De Morgan's laws](../theorems/foundations/logic/de_morgan_laws/README.md) | [Case analysis proof](../theorems/foundations/logic/de_morgan_laws/proofs/case_analysis/README.md) | 0 |
