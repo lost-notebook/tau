@@ -80,7 +80,7 @@ Calculus, discrete mathematics.
 
 | Theorem | Planned id | Areas | Connects to | Status |
 |---|---|---|---|---|
-| The derivative of xⁿ is nxⁿ⁻¹ | `derivative_of_power` | `real_analysis` | uses `binomial_theorem` | planned |
+| The derivative of xⁿ is nxⁿ⁻¹ | `derivative_of_power` | `real_analysis` | uses `product_rule` | [done](theorems/analysis/real_analysis/derivative_of_power/) |
 | The product rule for derivatives | `product_rule` | `real_analysis` | | [done](theorems/analysis/real_analysis/product_rule/) |
 | Mean value theorem | `mean_value_theorem` | `real_analysis` | | planned |
 | Fundamental theorem of calculus | `fundamental_theorem_of_calculus` | `real_analysis` | uses `mean_value_theorem` | planned |

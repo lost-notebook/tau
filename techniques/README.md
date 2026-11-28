@@ -7,7 +7,7 @@ Every proof, by the method it uses.
 - [Direct proof](direct.md) (10): Assume the hypotheses and derive the conclusion step by step.
 - [Proof by contradiction](contradiction.md) (3): Assume the statement is false and derive an impossibility.
 - Contrapositive (0): Prove 'not B implies not A' instead of 'A implies B'.
-- [Induction](induction.md) (5): Prove a base case and that each case implies the next.
+- [Induction](induction.md) (6): Prove a base case and that each case implies the next.
 - [Strong induction](strong_induction.md) (3): Use all smaller cases to prove the next one.
 - Infinite descent (0): Show a solution would give a smaller one forever, which is impossible.
 - [Case analysis](case_analysis.md) (4): Split into cases and prove each.

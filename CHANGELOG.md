@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the derivative of xⁿ is nxⁿ⁻¹ (Level 4)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/analysis/real_analysis/derivative_of_power/`; generated pages; `theorems/analysis/real_analysis/product_rule/README.md` (generated connections only); `ROADMAP.md`; `README.md`
+- **What:** Added `derivative_of_power`: for every natural number n and real x, y ↦ yⁿ has derivative n·x^(n − 1) at x. The explanatory Lean proof is by induction on n, writing yᵏ⁺¹ = yᵏ · y and importing `product_rule` for the step. Includes a diagram of the tangents to x² and x³ at x = 1.
+- **Why:** Next Level 4 theorem of the roadmap. Built on the separate `level-4` branch while Level 3 is written elsewhere.
+- **Impact:** No id change. The roadmap planned "uses `binomial_theorem`", but that is a Level 3 theorem not on this branch and the induction proof doesn't need it; the binomial proof is listed under `wanted`, and the actual dependency is `uses: [product_rule]`. Only natural-number exponents are covered; n − 1 is natural-number subtraction, which is harmless because for n = 0 it is multiplied by 0 (the README explains this). Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the product rule for derivatives (Level 4)
 
 - **Type:** theorem

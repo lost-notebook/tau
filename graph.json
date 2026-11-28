@@ -95,6 +95,19 @@
       ]
     },
     {
+      "id": "derivative_of_power",
+      "title": "The derivative of xⁿ is nxⁿ⁻¹",
+      "level": 4,
+      "categories": [
+        "real_analysis"
+      ],
+      "path": "theorems/analysis/real_analysis/derivative_of_power",
+      "status": "proven",
+      "proofs": [
+        "induction"
+      ]
+    },
+    {
       "id": "difference_of_squares",
       "title": "Difference of two squares",
       "level": 2,
@@ -437,6 +450,11 @@
       "source": "contrapositive_equivalence",
       "target": "de_morgan_laws",
       "type": "related"
+    },
+    {
+      "source": "derivative_of_power",
+      "target": "product_rule",
+      "type": "uses"
     },
     {
       "source": "difference_of_squares",

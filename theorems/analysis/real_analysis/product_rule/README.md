@@ -61,6 +61,7 @@ Read in plain English:
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
+- **Used by:** [The derivative of xⁿ is nxⁿ⁻¹](../derivative_of_power/README.md)
 - **Wanted (not in the library yet):** A function that is differentiable at a point is continuous there
 - **Wanted (not in the library yet):** The quotient rule: (f/g)' = (f'g − fg')/g² where g ≠ 0
 - **Wanted (not in the library yet):** The general Leibniz rule for the n-th derivative of a product

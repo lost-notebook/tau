@@ -1,0 +1,52 @@
+id: derivative_of_power
+title: The derivative of xⁿ is nxⁿ⁻¹
+aliases: ["power rule", "power rule for derivatives", "derivative of x^n", "d/dx x^n = n x^(n-1)"]
+status: proven
+
+statement:
+  informal: >-
+    For every natural number n, the function x ↦ xⁿ on the real numbers is
+    differentiable everywhere, and its derivative at x is n·xⁿ⁻¹ (for n = 0 the
+    derivative is 0).
+  lean_reading: >-
+    For every natural number n and every real number x, the function y ↦ yⁿ
+    from the real numbers to the real numbers has derivative n·x^(n − 1) at x,
+    where n is turned into a real number and n − 1 is natural-number
+    subtraction (so for n = 0 the exponent is 0 and the derivative is
+    0·x⁰ = 0).
+
+categories: [real_analysis]
+level: 4
+
+primary_proof: induction
+proofs:
+  - id: induction
+    title: Induction with the product rule
+    style: explanatory
+    techniques: [induction]
+    difficulty: 2
+
+relations:
+  uses: [product_rule]
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Proof of the power rule from the binomial theorem: (x + h)ⁿ = xⁿ + n·xⁿ⁻¹·h + (terms with h², h³, …) (needs binomial_theorem)"
+  - "The power rule for negative integer exponents: (x⁻ⁿ)' = −n·x⁻ⁿ⁻¹ for x ≠ 0"
+  - "The power rule for real exponents: (xʳ)' = r·xʳ⁻¹ for x > 0"
+
+mathlib: [hasDerivAt_pow, deriv_pow, hasDerivAt_id, hasDerivAt_const]
+
+sources:
+  - url: https://proofwiki.org/wiki/Power_Rule_for_Derivatives
+    supports: statement (f(x) = xⁿ has derivative n·xⁿ⁻¹), and the proof for natural number exponents from the definition of the derivative with the binomial theorem
+  - url: https://en.wikipedia.org/wiki/Power_rule
+    supports: statement, and the proof by induction on n using the product rule with xᵏ⁺¹ = xᵏ · x, including the base case n = 0
+
+review:
+  statement: pending
+  explanation: pending

@@ -10,4 +10,5 @@ Limits, continuity, derivatives, integrals of real functions.
 
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
+| [The derivative of xⁿ is nxⁿ⁻¹](../theorems/analysis/real_analysis/derivative_of_power/README.md) | 4 | Real analysis and calculus | For every natural number n, the function x ↦ xⁿ on the real numbers is differentiable everywhere, and its derivative at x is n·xⁿ⁻¹ (for n = 0 the derivative is 0). |
 | [The product rule for derivatives](../theorems/analysis/real_analysis/product_rule/README.md) | 4 | Real analysis and calculus | If two real functions f and g are differentiable at a point x, then their product f·g is differentiable at x, and (f·g)'(x) = f'(x)·g(x) + f(x)·g'(x). |
