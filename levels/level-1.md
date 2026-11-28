@@ -15,3 +15,4 @@ Integers, divisibility, primes.
 | [The sum of two even numbers is even](../theorems/number_theory/elementary_number_theory/even_add_even/README.md) | 1 | Elementary number theory | If m and n are even integers, then m + n is even. |
 | [The sum of two odd numbers is even](../theorems/number_theory/elementary_number_theory/odd_add_odd/README.md) | 1 | Elementary number theory | If m and n are odd integers, then m + n is even. |
 | [There are infinitely many primes](../theorems/number_theory/elementary_number_theory/infinitely_many_primes/README.md) | 1 | Elementary number theory | There are infinitely many prime numbers. |
+| [√2 is irrational](../theorems/number_theory/elementary_number_theory/sqrt_two_irrational/README.md) | 1 | Elementary number theory | The square root of 2 is irrational: it cannot be written as a fraction a/b of integers. |

@@ -9,3 +9,4 @@ Assume the statement is false and derive an impossibility.
 | Theorem | Proof | Level |
 |---|---|---|
 | [There are infinitely many primes](../theorems/number_theory/elementary_number_theory/infinitely_many_primes/README.md) | [Euclid's proof](../theorems/number_theory/elementary_number_theory/infinitely_many_primes/proofs/euclid/README.md) | 1 |
+| [√2 is irrational](../theorems/number_theory/elementary_number_theory/sqrt_two_irrational/README.md) | [Lowest terms proof](../theorems/number_theory/elementary_number_theory/sqrt_two_irrational/proofs/lowest_terms/README.md) | 1 |

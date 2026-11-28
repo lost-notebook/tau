@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the square root of 2 is irrational (Level 1)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/elementary_number_theory/sqrt_two_irrational/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** Classic lowest-terms proof: sqrt 2 = a/b gives a^2 = 2b^2, so a and then b are even, contradicting gcd(a, b) = 1. The step '2 | n^2 implies 2 | n' uses this library's Euclid's lemma. Includes the unit-square diagonal diagram.
+- **Why:** Level 1 of the roadmap, easy to hard.
+- **Impact:** Uses `euclid_lemma` (with p = 2), a connection the roadmap hadn't predicted. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Euclid's lemma (Level 1)
 
 - **Type:** theorem

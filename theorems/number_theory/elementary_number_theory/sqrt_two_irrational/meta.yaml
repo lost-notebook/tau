@@ -1,0 +1,47 @@
+id: sqrt_two_irrational
+title: √2 is irrational
+aliases: ["square root of 2 is irrational", "irrationality of the square root of two", "Pythagoras' constant is irrational"]
+status: proven
+
+statement:
+  informal: >-
+    The square root of 2 is irrational: it cannot be written as a fraction a/b of
+    integers.
+  lean_reading: >-
+    The real number Real.sqrt 2 (the non-negative square root of 2) is irrational,
+    meaning it is not equal to any rational number.
+
+categories: [elementary_number_theory]
+level: 1
+
+primary_proof: lowest_terms
+proofs:
+  - id: lowest_terms
+    title: Lowest terms proof
+    style: explanatory
+    techniques: [contradiction]
+    difficulty: 2
+
+relations:
+  uses: [euclid_lemma]
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "The square root of any prime is irrational"
+  - "The square root of a natural number is either a whole number or irrational"
+
+mathlib: [irrational_sqrt_two, Rat.reduced]
+
+sources:
+  - url: https://proofwiki.org/wiki/Square_Root_of_2_is_Irrational
+    supports: statement and the classic proof using lowest terms
+  - url: https://en.wikipedia.org/wiki/Square_root_of_2
+    supports: statement, history and several proofs of irrationality
+
+review:
+  statement: pending
+  explanation: pending

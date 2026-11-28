@@ -56,6 +56,7 @@ Read in plain English:
 ## Connections
 
 - **Builds on:** [Bézout's identity](../bezout_identity/README.md)
+- **Used by:** [√2 is irrational](../sqrt_two_irrational/README.md)
 - **Wanted (not in the library yet):** Euclid's lemma for integers (a and b allowed to be negative)
 - **Wanted (not in the library yet):** Generalized Euclid's lemma: if n divides a·b and gcd(n, a) = 1, then n divides b
 <!-- END GENERATED: connections -->

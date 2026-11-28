@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 305" width="320" height="305" font-family="Helvetica, Arial, sans-serif">
+  <title>The square root of 2 as a length</title>
+  <desc>A square with sides of length 1. Its diagonal, by the Pythagorean theorem, has length the square root of 2.</desc>
+  <rect width="320" height="305" fill="#ffffff"/>
+  <text x="160" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#000">The diagonal of a unit square</text>
+  <rect x="70" y="60" width="180" height="180" fill="#7fb3e0" fill-opacity="0.35" stroke="#000" stroke-width="1.5"/>
+  <line x1="70" y1="240" x2="250" y2="60" stroke="#b5651d" stroke-width="3"/>
+  <text x="160" y="262" text-anchor="middle" font-size="16" font-weight="normal" fill="#000">1</text>
+  <text x="56" y="155" text-anchor="middle" font-size="16" font-weight="normal" fill="#000">1</text>
+  <text x="172" y="182" font-size="18" fill="#b5651d" font-weight="bold">√2</text>
+  <text x="160" y="290" text-anchor="middle" font-size="13" font-weight="normal" fill="#000">1² + 1² = 2, so the diagonal is √2</text>
+</svg>
