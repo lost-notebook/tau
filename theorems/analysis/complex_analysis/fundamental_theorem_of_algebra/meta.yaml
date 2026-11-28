@@ -1,0 +1,53 @@
+id: fundamental_theorem_of_algebra
+title: Fundamental theorem of algebra
+aliases: ["FTA", "d'Alembert's theorem", "d'Alembert–Gauss theorem", "every complex polynomial has a root", "the complex numbers are algebraically closed"]
+status: proven
+
+statement:
+  informal: >-
+    Every non-constant polynomial with complex coefficients has at least one
+    complex root: if p(z) = aₙzⁿ + ⋯ + a₁z + a₀ with n ≥ 1 and aₙ ≠ 0, then
+    p(z) = 0 for some complex number z.
+  lean_reading: >-
+    For every polynomial p in one variable with complex coefficients: if the
+    degree of p is greater than 0 (Mathlib's degree, which is −∞ for the zero
+    polynomial and 0 for a nonzero constant, so this says exactly that p is not
+    constant), then there is a complex number z that is a root of p, meaning
+    that evaluating p at z gives 0.
+
+categories: [complex_analysis, polynomials]
+level: 5
+
+primary_proof: minimum_modulus
+proofs:
+  - id: minimum_modulus
+    title: Minimum modulus proof (d'Alembert's lemma)
+    style: explanatory
+    techniques: [extremal_principle, contradiction, compactness]
+    difficulty: 3
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [quadratic_formula, extreme_value_theorem]
+
+wanted:
+  - "Every complex polynomial of degree n is a constant times a product of n factors z − zᵢ"
+  - "Every polynomial with real coefficients factors into real polynomials of degree 1 and 2"
+  - "Liouville's theorem: a bounded function that is complex differentiable on the whole plane is constant"
+  - "A polynomial of degree n has at most n roots"
+
+mathlib: [Complex.exists_root, Complex.isAlgClosed, Polynomial.tendsto_norm_atTop, Continuous.exists_forall_le, Polynomial.exists_eq_pow_rootMultiplicity_mul_and_not_dvd, Complex.cpow_nat_inv_pow, Metric.continuousAt_iff]
+
+sources:
+  - url: https://proofwiki.org/wiki/Fundamental_Theorem_of_Algebra
+    supports: statement (every non-constant complex polynomial has a complex root), the elementary proof (|p(z)| → ∞ as |z| → ∞, so |p| has a minimum at some z₀ on a large closed disk; if p(z₀) = a ≠ 0, write p(z₀ + ζ) = a + bζᵏ + ⋯ and choose ω with ωᵏ pointing opposite to a/b to make |p| smaller), the proof with Liouville's theorem, and the names d'Alembert's theorem and d'Alembert–Gauss theorem
+  - url: https://en.wikipedia.org/wiki/Fundamental_theorem_of_algebra
+    supports: statement, the minimum of |p| on a compact disk and the argument with a k-th root of −p(z₀)/c_k and small t giving |p(z₀ + ta)| < |p(z₀)|, the proof with Liouville's theorem, that the theorem cannot be proved by purely algebraic methods (it needs the intermediate value theorem), and the history (d'Alembert 1746, Gauss 1799, Argand's first rigorous proof 1806, Cauchy's textbook 1821)
+
+review:
+  statement: pending
+  explanation: pending

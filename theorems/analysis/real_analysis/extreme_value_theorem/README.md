@@ -60,7 +60,7 @@ The hypothesis `a ≤ b` matters: if `a > b`, the interval is empty and there is
 ## Connections
 
 - **Builds on:** [Bolzano–Weierstrass theorem](../bolzano_weierstrass/README.md)
-- **Related:** [Mean value theorem](../mean_value_theorem/README.md)
+- **Related:** [Fundamental theorem of algebra](../../complex_analysis/fundamental_theorem_of_algebra/README.md) · [Mean value theorem](../mean_value_theorem/README.md)
 - **Wanted (not in the library yet):** Boundedness theorem: a continuous function on [a, b] is bounded
 - **Wanted (not in the library yet):** A continuous function on a compact set attains a maximum and a minimum
 - **Wanted (not in the library yet):** Heine–Cantor theorem: a continuous function on [a, b] is uniformly continuous

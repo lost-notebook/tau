@@ -9,3 +9,4 @@ Use compactness to extract finite or convergent pieces.
 | Theorem | Proof | Level |
 |---|---|---|
 | [Extreme value theorem](../theorems/analysis/real_analysis/extreme_value_theorem/README.md) | [Proof with convergent subsequences](../theorems/analysis/real_analysis/extreme_value_theorem/proofs/subsequences/README.md) | 5 |
+| [Fundamental theorem of algebra](../theorems/analysis/complex_analysis/fundamental_theorem_of_algebra/README.md) | [Minimum modulus proof (d'Alembert's lemma)](../theorems/analysis/complex_analysis/fundamental_theorem_of_algebra/proofs/minimum_modulus/README.md) | 5 |

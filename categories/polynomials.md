@@ -11,3 +11,4 @@ Roots, factorization, coefficients of polynomials.
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
 | [The quadratic formula](../theorems/algebra/elementary_algebra/quadratic_formula/README.md) | 2 | Elementary algebra, Polynomials | Let a, b, c be real numbers with a ≠ 0 and b² − 4ac ≥ 0. A real number x solves ax² + bx + c = 0 if and only if x = (−b + √(b² − 4ac)) / (2a) or x = (−b − √(b² − 4ac)) / (2a). |
+| [Fundamental theorem of algebra](../theorems/analysis/complex_analysis/fundamental_theorem_of_algebra/README.md) | 5 | Complex analysis, Polynomials | Every non-constant polynomial with complex coefficients has at least one complex root: if p(z) = aₙzⁿ + ⋯ + a₁z + a₀ with n ≥ 1 and aₙ ≠ 0, then p(z) = 0 for some complex number z. |

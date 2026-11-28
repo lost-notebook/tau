@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the fundamental theorem of algebra; Level 5 complete
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/analysis/complex_analysis/fundamental_theorem_of_algebra/` (the first theorem under `complex_analysis`); generated pages (including the new `categories/complex_analysis.md` and `techniques/extremal_principle.md`); `quadratic_formula/README.md` and `extreme_value_theorem/README.md` (generated connections only); `ROADMAP.md` (its row, and the "Completeness of the reals" chain marked as built); `README.md` (Level 5 marked complete); `BACKLOG.md` (Level 5 batch marked done)
+- **What:** Added `fundamental_theorem_of_algebra`: every `p : Polynomial ℂ` with `0 < p.degree` has a root. The explanatory Lean proof is the minimum modulus argument: ‖p(z)‖ → ∞, so ‖p‖ has a smallest value at some z₀ (`Continuous.exists_forall_le`); if p(z₀) = a ≠ 0, write p(z₀ + w) = a + wᵏ s(w) with s(0) = b ≠ 0, take c with cᵏ = −a/b (from the complex power function) and a small real t, and the triangle inequality gives ‖p(z₀ + tc)‖ ≤ ‖a‖(1 − tᵏ/2) < ‖a‖ (d'Alembert's lemma, proved here). It does not use Mathlib's `Complex.exists_root` (proved there with Liouville's theorem) or anything that depends on it. Includes a two-panel diagram of d'Alembert's step for z³ − 1 at z₀ = i.
+- **Why:** Last Level 5 theorem of the roadmap. Built on the `level-5` branch. With this commit Level 5 is complete (16 of 16).
+- **Impact:** No id change. Confirms the planned connection `related: [quadratic_formula]` and adds `related: [extreme_value_theorem]` (Step 2 is the extreme value theorem in two dimensions, taken from Mathlib, not imported). The "Completeness of the reals" chain (`bolzano_weierstrass` → `extreme_value_theorem`) is marked as built in `ROADMAP.md`. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the Cayley–Hamilton theorem (Level 5)
 
 - **Type:** theorem

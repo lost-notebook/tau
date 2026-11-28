@@ -20,7 +20,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 ## Algebra
 
 - [Elementary algebra](elementary_algebra.md) (7)
-- [Polynomials](polynomials.md) (1)
+- [Polynomials](polynomials.md) (2)
 - [Linear algebra](linear_algebra.md) (2)
 - [Group theory](group_theory.md) (4)
 - [Rings and modules](ring_theory.md) (1)
@@ -47,7 +47,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 - [Inequalities](inequalities.md) (3)
 - [Real analysis and calculus](real_analysis.md) (9)
 - [Sequences and series](sequences_and_series.md) (6)
-- Complex analysis (0)
+- [Complex analysis](complex_analysis.md) (1)
 - Measure and integration (0)
 - Functional analysis (0)
 - Differential equations (0)

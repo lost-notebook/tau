@@ -321,6 +321,20 @@
       ]
     },
     {
+      "id": "fundamental_theorem_of_algebra",
+      "title": "Fundamental theorem of algebra",
+      "level": 5,
+      "categories": [
+        "complex_analysis",
+        "polynomials"
+      ],
+      "path": "theorems/analysis/complex_analysis/fundamental_theorem_of_algebra",
+      "status": "proven",
+      "proofs": [
+        "minimum_modulus"
+      ]
+    },
+    {
       "id": "fundamental_theorem_of_arithmetic",
       "title": "Fundamental theorem of arithmetic",
       "level": 1,
@@ -813,6 +827,16 @@
     {
       "source": "first_isomorphism_theorem",
       "target": "lagrange_theorem",
+      "type": "related"
+    },
+    {
+      "source": "fundamental_theorem_of_algebra",
+      "target": "extreme_value_theorem",
+      "type": "related"
+    },
+    {
+      "source": "fundamental_theorem_of_algebra",
+      "target": "quadratic_formula",
       "type": "related"
     },
     {
