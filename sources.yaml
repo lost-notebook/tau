@@ -1,0 +1,75 @@
+# LeanBook source allowlist, version 1
+#
+# Agents may research and cite ONLY these sites. CI rejects any other URL in
+# `sources` fields. To add a site, open a PR changing this file and explain why
+# it is trustworthy.
+#
+# Reminder: sources verify STATEMENTS and EXPLANATIONS. They never verify a
+# proof; only Lean does that. Cite sources; never copy their text.
+
+version: 1
+
+# Reference works for statements, definitions and human proofs.
+reference:
+  - domain: proofwiki.org
+    name: ProofWiki
+    licence: CC BY-SA 3.0
+    use: Statements and human proofs, often several proofs per theorem.
+  - domain: en.wikipedia.org
+    name: Wikipedia (English)
+    licence: CC BY-SA 4.0
+    use: Statements, history, context. Check statements against a second source.
+  - domain: encyclopediaofmath.org
+    name: Encyclopedia of Mathematics (EMS / Springer)
+    use: Precise definitions and statements, especially beyond school level.
+  - domain: mathworld.wolfram.com
+    name: Wolfram MathWorld
+    use: Statements and definitions. Copyrighted; cite only.
+  - domain: planetmath.org
+    name: PlanetMath
+    use: Statements and proofs.
+  - domain: ncatlab.org
+    name: nLab
+    use: Category theory, algebraic topology, higher mathematics.
+  - domain: stacks.math.columbia.edu
+    name: The Stacks Project
+    use: Algebraic geometry and commutative algebra.
+  - domain: oeis.org
+    name: OEIS
+    use: Integer sequences and their formulas.
+  - domain: zbmath.org
+    name: zbMATH Open
+    use: Literature search and the MSC 2020 classification.
+  - domain: arxiv.org
+    name: arXiv
+    use: Research-level results only (level 6-7). Prefer published, widely cited papers.
+
+# Lean and Mathlib: finding existing formal results and building blocks.
+lean:
+  - domain: leanprover-community.github.io
+    name: Mathlib documentation and community site
+    use: Mathlib API docs (mathlib4_docs), the 100 / 1000+ theorems lists, undergraduate topic list.
+  - domain: github.com/leanprover-community/mathlib4
+    name: Mathlib source
+    use: Reading Mathlib proofs and statements.
+  - domain: loogle.lean-lang.org
+    name: Loogle
+    use: Searching Mathlib by name or type signature.
+  - domain: leansearch.net
+    name: LeanSearch
+    use: Searching Mathlib in natural language.
+  - domain: lean-lang.org
+    name: Lean language site
+    use: Lean documentation and the Theorem Proving in Lean / Mathematics in Lean books.
+
+# Existing formal problem collections: cross-checking formal statements.
+formal_collections:
+  - domain: github.com/dwrensha/compfiles
+    name: Compfiles
+    use: Formalized competition problems (IMO, USAMO, ...).
+  - domain: github.com/trishullab/PutnamBench
+    name: PutnamBench
+    use: Formalized Putnam competition statements.
+  - domain: github.com/google-deepmind/formal-conjectures
+    name: Formal Conjectures
+    use: Formal statements of open problems (for statement_only entries).
