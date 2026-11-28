@@ -1,0 +1,47 @@
+id: collatz_conjecture
+title: Collatz conjecture
+aliases: ["3n + 1 problem", "3x + 1 problem", "Collatz problem", "Syracuse problem", "Ulam's conjecture", "Kakutani's problem", "Hasse's algorithm", "hailstone sequence conjecture"]
+status: statement_only
+status_note: >-
+  Open problem since 1937. Every starting value up to 2⁷¹ (about
+  2.36 × 10²¹) has been checked by computer to reach 1, but no proof is
+  known.
+
+statement:
+  informal: >-
+    Start from any positive whole number; if it is even, halve it, and if it
+    is odd, multiply it by 3 and add 1. Repeating this always reaches 1
+    eventually.
+  lean_reading: >-
+    Define collatzStep on natural numbers by: collatzStep n = n / 2 when n
+    leaves remainder 0 on division by 2 (n is even), and collatzStep n =
+    3 * n + 1 otherwise. The statement says: for every natural number n with
+    1 ≤ n, there is a natural number k such that applying collatzStep to n
+    exactly k times gives 1.
+
+categories: [elementary_number_theory]
+level: 7
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Tao's theorem (2019): almost all Collatz trajectories attain almost bounded values"
+  - "Conway's theorem (1972): a natural generalization of the Collatz problem is algorithmically undecidable"
+
+mathlib: [Nat.iterate, Function.iterate_succ_apply']
+
+sources:
+  - url: https://proofwiki.org/wiki/Collatz_Conjecture
+    supports: statement (the map n ↦ n/2 for even n, 3n + 1 for odd n; repeating it from any starting value eventually gives 1), the name Syracuse algorithm, the trajectories of 17 (12 steps) and 27 (111 steps), and the computer checks up to 2⁶⁰ (2017) and 10²⁰
+  - url: https://en.wikipedia.org/wiki/Collatz_conjecture
+    supports: statement for every positive integer, the map and its iterates, Lothar Collatz introducing the problem in 1937 and its other names, the trajectory of 27 (111 steps, maximum 9232), the computer verification up to 2⁷¹ ≈ 2.36 × 10²¹, the heuristic that odd terms shrink by a factor 3/4 on average, Tao's 2019 result on almost all orbits, Krasikov–Lagarias (at least x^0.84 starting values up to x reach 1), the results on cycles (any non-trivial cycle has more than 355504839929 steps of the unshortened map as of 2025; no k-cycle with k ≤ 91), Conway's undecidable generalization, and the remarks of Erdős and Lagarias on its difficulty
+
+review:
+  statement: pending
+  explanation: pending

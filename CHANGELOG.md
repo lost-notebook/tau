@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the Collatz conjecture as a statement (Level 7)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/elementary_number_theory/collatz_conjecture/` (no `proofs/`) with a figure; generated pages; `ROADMAP.md` (its 7B row); `README.md` (status: 4 of 5 Level 7B problems added); `BACKLOG.md` (added so far)
+- **What:** Added `collatz_conjecture` with `status: statement_only`. `Statement.lean` defines `collatzStep n` = n / 2 if n % 2 = 0, else 3n + 1 (Mathlib has no Collatz map), and states that for every natural number n ≥ 1 some iterate `collatzStep^[k] n` equals 1. n = 0 is excluded because 0 ↦ 0 forever; the division is exact because it is used only for even n. In a scratch file outside the repository, Lean checked by `decide` that 6 reaches 1 in 8 steps, 27 reaches 1 in 111 steps with peak 9232 at step 77, and 0 is a fixed point. The README explains the process with the trajectories of 6 and 27 (figure) and separates what is known (computer check up to 2⁷¹, the 3/4 heuristic, Tao 2019, Krasikov–Lagarias, bounds on cycles, Conway's undecidable generalization) from the open conjecture. It says plainly that there is no proof here.
+- **Why:** Fourth Level 7B entry, approved by the owner. Open since 1937.
+- **Impact:** No id change. No relations (none planned in the roadmap). Nothing `uses` this entry, and validation forbids it. No Lean proof was added. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the twin prime conjecture as a statement (Level 7)
 
 - **Type:** theorem
