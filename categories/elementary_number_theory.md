@@ -14,3 +14,4 @@ Divisibility, primes, GCD, congruences, irrationality.
 | [Every number greater than 1 has a prime factor](../theorems/number_theory/elementary_number_theory/exists_prime_factor/README.md) | 1 | Elementary number theory | Every natural number n ≥ 2 is divisible by at least one prime. |
 | [The sum of two even numbers is even](../theorems/number_theory/elementary_number_theory/even_add_even/README.md) | 1 | Elementary number theory | If m and n are even integers, then m + n is even. |
 | [The sum of two odd numbers is even](../theorems/number_theory/elementary_number_theory/odd_add_odd/README.md) | 1 | Elementary number theory | If m and n are odd integers, then m + n is even. |
+| [There are infinitely many primes](../theorems/number_theory/elementary_number_theory/infinitely_many_primes/README.md) | 1 | Elementary number theory | There are infinitely many prime numbers. |

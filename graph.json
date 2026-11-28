@@ -80,6 +80,19 @@
       ]
     },
     {
+      "id": "infinitely_many_primes",
+      "title": "There are infinitely many primes",
+      "level": 1,
+      "categories": [
+        "elementary_number_theory"
+      ],
+      "path": "theorems/number_theory/elementary_number_theory/infinitely_many_primes",
+      "status": "proven",
+      "proofs": [
+        "euclid"
+      ]
+    },
+    {
       "id": "injective_comp",
       "title": "The composition of one-to-one functions is one-to-one",
       "level": 0,
@@ -116,6 +129,11 @@
       "source": "exists_prime_factor",
       "target": "divisibility_transitive",
       "type": "related"
+    },
+    {
+      "source": "infinitely_many_primes",
+      "target": "exists_prime_factor",
+      "type": "uses"
     },
     {
       "source": "odd_add_odd",

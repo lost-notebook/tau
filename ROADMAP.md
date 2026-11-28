@@ -37,7 +37,7 @@ Elementary number theory.
 | The sum of two odd numbers is even | `odd_add_odd` | `elementary_number_theory` | related `even_add_even` | [done](theorems/number_theory/elementary_number_theory/odd_add_odd/) |
 | If a divides b and b divides c, then a divides c | `divisibility_transitive` | `elementary_number_theory` | related `exists_prime_factor` | [done](theorems/number_theory/elementary_number_theory/divisibility_transitive/) |
 | Every number greater than 1 has a prime factor | `exists_prime_factor` | `elementary_number_theory` | related `divisibility_transitive` | [done](theorems/number_theory/elementary_number_theory/exists_prime_factor/) |
-| There are infinitely many primes | `infinitely_many_primes` | `elementary_number_theory` | uses `exists_prime_factor` | planned |
+| There are infinitely many primes | `infinitely_many_primes` | `elementary_number_theory` | uses `exists_prime_factor` | [done](theorems/number_theory/elementary_number_theory/infinitely_many_primes/) |
 | √2 is irrational | `sqrt_two_irrational` | `elementary_number_theory` | | planned |
 | Euclid's lemma: if a prime divides ab, it divides a or b | `euclid_lemma` | `elementary_number_theory` | uses `bezout_identity` | planned |
 | Bézout's identity: gcd(a, b) = ax + by for some integers x, y | `bezout_identity` | `elementary_number_theory` | | planned |

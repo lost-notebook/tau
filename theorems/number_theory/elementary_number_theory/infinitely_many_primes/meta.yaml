@@ -1,0 +1,45 @@
+id: infinitely_many_primes
+title: There are infinitely many primes
+aliases: ["Euclid's theorem", "infinitude of primes", "infinitely many prime numbers"]
+status: proven
+
+statement:
+  informal: >-
+    There are infinitely many prime numbers.
+  lean_reading: >-
+    The set of natural numbers p such that p is prime is an infinite set.
+
+categories: [elementary_number_theory]
+level: 1
+
+primary_proof: euclid
+proofs:
+  - id: euclid
+    title: Euclid's proof
+    style: explanatory
+    techniques: [contradiction, construction]
+    difficulty: 2
+
+relations:
+  uses: [exists_prime_factor]
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "There are infinitely many primes of the form 4k + 3"
+  - "Dirichlet's theorem on primes in arithmetic progressions"
+
+mathlib: [Nat.infinite_setOfPred_prime, Nat.exists_infinite_primes]
+
+sources:
+  - url: https://proofwiki.org/wiki/Euclid%27s_Theorem
+    supports: statement (for any finite set of primes, there is a prime not in it) and proofs
+  - url: https://en.wikipedia.org/wiki/Euclid%27s_theorem
+    supports: statement, Euclid's proof, history, and the variant using n! + 1
+
+review:
+  statement: pending
+  explanation: pending

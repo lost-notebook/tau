@@ -55,6 +55,7 @@ The condition `2 ≤ n` matters: 1 has no prime factor, and 0 is divisible by ev
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
+- **Used by:** [There are infinitely many primes](../infinitely_many_primes/README.md)
 - **Related:** [Divisibility is transitive](../divisibility_transitive/README.md)
 - **Wanted (not in the library yet):** The smallest factor greater than 1 of any number is prime
 <!-- END GENERATED: connections -->

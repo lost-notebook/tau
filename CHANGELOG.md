@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add there are infinitely many primes (Level 1)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/elementary_number_theory/infinitely_many_primes/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** Euclid's proof in the n! + 1 form: if n bounded all primes, a prime factor of n! + 1 would divide both n! and n! + 1, hence 1. The Lean proof imports and uses exists_prime_factor, so the uses link is checked against the code.
+- **Why:** Level 1 of the roadmap, easy to hard.
+- **Impact:** Uses `exists_prime_factor` through a real Lean import. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add every number greater than 1 has a prime factor (Level 1)
 
 - **Type:** theorem
