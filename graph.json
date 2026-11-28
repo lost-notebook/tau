@@ -491,6 +491,19 @@
       ]
     },
     {
+      "id": "quadratic_reciprocity",
+      "title": "Law of quadratic reciprocity",
+      "level": 5,
+      "categories": [
+        "elementary_number_theory"
+      ],
+      "path": "theorems/number_theory/elementary_number_theory/quadratic_reciprocity",
+      "status": "proven",
+      "proofs": [
+        "eisenstein"
+      ]
+    },
+    {
       "id": "reals_uncountable",
       "title": "The real numbers are uncountable",
       "level": 4,
@@ -757,6 +770,11 @@
       "source": "quadratic_formula",
       "target": "square_of_sum",
       "type": "uses"
+    },
+    {
+      "source": "quadratic_reciprocity",
+      "target": "fermat_little_theorem",
+      "type": "related"
     },
     {
       "source": "sqrt_two_irrational",

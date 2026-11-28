@@ -14,7 +14,7 @@ Every proof, by the method it uses.
 - [Construction](construction.md) (6): Prove existence by building the object explicitly.
 - Counterexample (0): Disprove a claim with one specific example.
 - [Algebraic manipulation](algebraic_manipulation.md) (18): The proof is mainly a calculation or rearrangement of expressions.
-- [Double counting](double_counting.md) (2): Count the same set in two ways.
+- [Double counting](double_counting.md) (3): Count the same set in two ways.
 - [Bijection](bijection.md) (6): Match two sets one-to-one to show they have the same size.
 - Pigeonhole principle (0): More objects than boxes forces two objects into one box.
 - Extremal principle (0): Consider the smallest or largest object and derive a property.

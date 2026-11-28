@@ -1,0 +1,61 @@
+id: quadratic_reciprocity
+title: Law of quadratic reciprocity
+aliases: ["quadratic reciprocity", "quadratic reciprocity law", "Gauss's golden theorem", "fundamental theorem of quadratic residues"]
+status: proven
+
+statement:
+  informal: >-
+    For distinct odd primes p and q, the Legendre symbols satisfy
+    (p/q)(q/p) = (−1)^((p − 1)/2 · (q − 1)/2): p is a square modulo q exactly
+    when q is a square modulo p, unless both p and q leave remainder 3 when
+    divided by 4, in which case exactly one of them is a square modulo the other.
+  lean_reading: >-
+    For all natural numbers p and q that are prime (given as instance
+    arguments Fact p.Prime and Fact q.Prime), if p ≠ 2, q ≠ 2 and p ≠ q, then
+    the integer legendreSym q p times the integer legendreSym p q equals (−1)
+    raised to the power ((p − 1)/2) · ((q − 1)/2), with natural-number
+    subtraction and division rounding down. Here legendreSym q p is Mathlib's
+    Legendre symbol (p/q): 0 if p is 0 modulo q, 1 if p is a nonzero square
+    modulo q, and −1 otherwise; legendreSym p q is (q/p).
+
+categories: [elementary_number_theory]
+level: 5
+
+primary_proof: eisenstein
+proofs:
+  - id: eisenstein
+    title: Eisenstein's lattice point proof
+    style: explanatory
+    techniques: [double_counting]
+    difficulty: 4
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [fermat_little_theorem]
+
+wanted:
+  - "Euler's criterion: (a/p) ≡ a^((p − 1)/2) (mod p) for an odd prime p"
+  - "Gauss's lemma on the Legendre symbol"
+  - "First supplement: −1 is a square modulo an odd prime p exactly when p ≡ 1 (mod 4)"
+  - "Second supplement: 2 is a square modulo an odd prime p exactly when p ≡ ±1 (mod 8)"
+  - "Quadratic reciprocity for the Jacobi symbol"
+
+mathlib: [legendreSym.quadratic_reciprocity, legendreSym, ZMod.eisenstein_lemma, ZMod.gauss_lemma, ZMod.sum_mul_div_add_sum_mul_div_eq_mul, legendreSym.eq_pow]
+
+sources:
+  - url: https://proofwiki.org/wiki/Law_of_Quadratic_Reciprocity
+    supports: statement ((p/q)(q/p) = (−1)^((p−1)(q−1)/4) for distinct odd primes), Eisenstein's proof by counting the lattice points of the rectangle with corners (0, 0) and (p/2, q/2) on both sides of its diagonal, and the history (Euler, Legendre, Gauss 1801, Eisenstein 1844)
+  - url: https://proofwiki.org/wiki/Eisenstein%27s_Lemma
+    supports: Eisenstein's lemma in the form used here ((a/p) = (−1)^α with α the sum of ⌊ka/p⌋ for k = 1, …, (p − 1)/2, for odd a not divisible by p) and its proof from the ideas of Gauss's lemma
+  - url: https://en.wikipedia.org/wiki/Gauss%27s_lemma_(number_theory)
+    supports: Gauss's lemma ((a/p) = (−1)^n, n the number of a, 2a, …, ((p − 1)/2)a with remainder above p/2), the example p = 11, a = 7, and its proof with Euler's criterion
+  - url: https://en.wikipedia.org/wiki/Quadratic_reciprocity
+    supports: statement and meaning, Gauss's first published proofs (Disquisitiones Arithmeticae, 1801), his name "golden theorem", and that there are over 240 published proofs
+
+review:
+  statement: pending
+  explanation: pending

@@ -64,7 +64,7 @@ This is the form $a^p \equiv a$, which needs no condition on $a$. The other comm
 
 - **Builds on:** [The binomial theorem](../../../combinatorics/enumerative_combinatorics/binomial_theorem/README.md) · [Euclid's lemma](../euclid_lemma/README.md)
 - **Generalized by:** [Euler's theorem](../euler_totient_theorem/README.md)
-- **Related:** [Lagrange's theorem](../../../algebra/group_theory/lagrange_theorem/README.md) · [Wilson's theorem](../wilson_theorem/README.md)
+- **Related:** [Lagrange's theorem](../../../algebra/group_theory/lagrange_theorem/README.md) · [Law of quadratic reciprocity](../quadratic_reciprocity/README.md) · [Wilson's theorem](../wilson_theorem/README.md)
 - **Wanted (not in the library yet):** Fermat's little theorem in the form a^(p−1) ≡ 1 (mod p) when p does not divide a
 - **Wanted (not in the library yet):** Euler's theorem: a^φ(n) ≡ 1 (mod n) when gcd(a, n) = 1
 - **Wanted (not in the library yet):** Wilson's theorem: (p − 1)! ≡ −1 (mod p) for every prime p

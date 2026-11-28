@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the law of quadratic reciprocity (Level 5)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/elementary_number_theory/quadratic_reciprocity/`; generated pages; `fermat_little_theorem/README.md` (generated connections only); `ROADMAP.md`; `README.md`
+- **What:** Added `quadratic_reciprocity`: for primes p, q (as `Fact` instances) with p ≠ 2, q ≠ 2, p ≠ q, `legendreSym q p * legendreSym p q = (-1) ^ ((p - 1) / 2 * ((q - 1) / 2))`. The Lean proof follows Eisenstein's lattice-point proof: Mathlib's `ZMod.eisenstein_lemma` (built on Gauss's lemma and Euler's criterion) writes each symbol as −1 to a sum of floors, Mathlib's `ZMod.sum_mul_div_add_sum_mul_div_eq_mul` says the two sums count the lattice points of the (p − 1)/2 × (q − 1)/2 rectangle, and the proof combines them. It does not use Mathlib's `legendreSym.quadratic_reciprocity` (proved there with Gauss sums). The README explains Euler's criterion, Gauss's lemma, Eisenstein's lemma and the count. Includes a lattice-point diagram for p = 7, q = 11.
+- **Why:** Last Level 5 theorem of group 1 (algebra and number theory). Built on the `level-5` branch.
+- **Impact:** No id change. Confirms the planned connection `related: [fermat_little_theorem]`. Style is `explanatory`, with a note at the top of the proof README that the two main lemmas (Steps 2–4) are Mathlib building blocks rather than proved in Tau. Statement choice: exponent written (p − 1)/2 · (q − 1)/2 with natural-number arithmetic (exact, since p and q are odd), instead of Mathlib's p / 2 · (q / 2). Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add there are infinitely many primes of the form 4k + 3 (Level 5)
 
 - **Type:** theorem
