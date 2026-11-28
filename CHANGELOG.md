@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Bring the plan and backlog up to date
+
+- **Type:** docs
+- **Changed:** `PLAN.md`, `BACKLOG.md`
+- **What:** Ticked the Phase 2 and Phase 3 items in `PLAN.md` that are done (first batch chosen and built: Levels 0–4, 38 theorems; conventions adjusted along the way). Rewrote `BACKLOG.md`, which still said the first batch was "to be decided", to record Levels 0–4 as done and Level 5 as the current batch, in two groups.
+- **Why:** Both files had fallen behind the actual progress.
+- **Impact:** "Freeze conventions v1" stays open.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Relate the power rule to the binomial theorem
 
 - **Type:** explanation

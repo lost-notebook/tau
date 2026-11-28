@@ -122,12 +122,12 @@ Only maintainers may change `review` fields.
 - [x] One end-to-end example theorem, to test the whole pipeline (done with the four Level 0 theorems)
 
 ### Phase 2: Choose the starting list
-- [ ] Discuss and agree the first batch of theorems (`BACKLOG.md`)
-- [ ] Prefer a connected cluster, so the links can be tested
+- [x] Discuss and agree the first batch of theorems: the roadmap's Levels 0–4 (`ROADMAP.md`)
+- [x] Prefer a connected cluster, so the links can be tested (see "Chains to test" in `ROADMAP.md`)
 
 ### Phase 3: Pilot
-- [ ] Add the first batch through the agent pipeline
-- [ ] Record what went wrong at each step; adjust conventions and templates
+- [x] Add the first batch through the agent pipeline (38 theorems, Levels 0–4)
+- [x] Record what went wrong at each step; adjust conventions and templates (see `CHANGELOG.md`: module headers, folder layout, per-theorem commits)
 - [ ] Freeze conventions v1
 
 ### Phase 4: Open to contributors
