@@ -1,0 +1,56 @@
+id: roth_theorem_3ap
+title: Roth's theorem on arithmetic progressions
+aliases: ["Roth's theorem", "Roth theorem on 3-term arithmetic progressions", "dense sets of integers contain three-term arithmetic progressions", "r_3(N) = o(N)", "3AP theorem", "Salem–Spencer sets have density zero"]
+status: proven
+
+statement:
+  informal: >-
+    For every δ > 0 there is N₀ such that for every N ≥ N₀, every set of at
+    least δN numbers from {0, 1, …, N − 1} contains a three-term arithmetic
+    progression a, a + d, a + 2d with d > 0. Equivalently, the largest subset
+    of {1, …, N} with no three-term arithmetic progression has o(N) elements.
+  lean_reading: >-
+    For every real number δ with 0 < δ there is a natural number N₀ such that
+    for every natural number N with N₀ ≤ N and every finite set A of natural
+    numbers contained in {0, …, N − 1} (Finset.range N): if δ · N is at most the
+    number of elements of A, then there are natural numbers a and d with
+    0 < d such that a, a + d and a + 2d all belong to A.
+
+categories: [combinatorial_structures]
+level: 7
+
+primary_proof: from_corners
+proofs:
+  - id: from_corners
+    title: Proof from the corners theorem
+    style: explanatory
+    techniques: [construction, case_analysis]
+    difficulty: 2
+
+relations:
+  uses: [corners_theorem]
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Szemerédi's theorem: every subset of the integers with positive upper density contains arbitrarily long arithmetic progressions"
+  - "Roth's Fourier-analytic proof with a density increment, giving r₃(N) = O(N / log log N)"
+  - "Behrend's construction: subsets of {1, …, N} without three-term progressions of size N · e^(−c √log N)"
+  - "Van der Waerden's theorem: every finite colouring of the integers has arbitrarily long monochromatic arithmetic progressions"
+
+mathlib: [roth_3ap_theorem_nat, roth_3ap_theorem, rothNumberNat_isLittleO_id, ThreeAPFree, corners_theorem_nat, Finset.card_image_of_injOn]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Roth%27s_theorem_on_arithmetic_progressions
+    supports: statement (infinite version for positive upper density, and the finitary version r₃([N]) = o(N)), the history (van der Waerden 1927, the Erdős–Turán conjecture of 1936, Salem–Spencer 1942, Roth 1953 with Fourier analysis, Szemerédi 1975), Roth's density increment proof, and the later proof through the regularity lemma
+  - url: https://en.wikipedia.org/wiki/Corners_theorem
+    supports: that Roth's theorem on arithmetic progressions follows directly from the corners theorem
+  - url: https://github.com/leanprover-community/mathlib4/blob/master/Mathlib/Combinatorics/Additive/Corner/Roth.lean
+    supports: the deduction of Roth's theorem from the corners theorem through the set of pairs (x, y) with y − x in A, and Mathlib's versions roth_3ap_theorem_nat and rothNumberNat_isLittleO_id
+
+review:
+  statement: pending
+  explanation: pending

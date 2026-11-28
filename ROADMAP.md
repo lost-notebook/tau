@@ -126,7 +126,7 @@ Some of these form natural chains. They will be used later to test that the conn
 - **Groups into number theory (Level 5):** `lagrange_theorem` → `euler_totient_theorem`, which generalizes `fermat_little_theorem`. ✅ Built and verified: the Euler's theorem proof imports the library's Lagrange's theorem.
 - **Completeness of the reals (Level 5):** `bolzano_weierstrass` → `extreme_value_theorem`, the fact behind Rolle's theorem and so behind `mean_value_theorem`; `heine_borel` gives the same compactness in topological form. ✅ Built and verified: the extreme value theorem proof imports the library's Bolzano–Weierstrass theorem. `extreme_value_theorem` is *related* to `mean_value_theorem` (the mean value theorem proof takes Rolle's theorem from Mathlib), and `heine_borel` is *related* to `bolzano_weierstrass`: it is proved directly with open covers.
 - **Fixed points (Level 6):** `banach_fixed_point_theorem` → `picard_lindelof`. ✅ Built and verified: the Picard–Lindelöf proof imports the library's Banach fixed-point theorem and applies it to an iterate of the Picard map.
-- **Additive combinatorics (Level 7A):** `szemeredi_regularity_lemma` → `corners_theorem` → `roth_theorem_3ap`.
+- **Additive combinatorics (Level 7A):** `szemeredi_regularity_lemma` → `corners_theorem` → `roth_theorem_3ap`. ✅ `corners_theorem` → `roth_theorem_3ap` built and verified: the Roth proof imports the library's corners theorem and applies it to the set of points (t + a, t). The first link is only *related*: the corners proof applies Mathlib's corners theorem, whose triangle removal lemma uses Mathlib's own regularity lemma, so it cannot import the library's `szemeredi_regularity_lemma`.
 - **Fermat (Levels 2 → 7):** `pythagorean_theorem` → `fermat_last_theorem_four` → `fermat_last_theorem_three` → `fermat_last_theorem` (7B).
 
 ## Level 6: Graduate
@@ -172,7 +172,7 @@ Each of these has a full proof in Mathlib, so it can be added with a verified pr
 | Cauchy–Davenport theorem: \|A + B\| ≥ min(p, \|A\| + \|B\| − 1) in ℤ/pℤ | `cauchy_davenport` | `combinatorial_structures` | related `erdos_ginzburg_ziv` | [done](theorems/combinatorics/combinatorial_structures/cauchy_davenport/) |
 | Szemerédi's regularity lemma | `szemeredi_regularity_lemma` | `graph_theory`, `combinatorial_structures` | | [done](theorems/combinatorics/graph_theory/szemeredi_regularity_lemma/) |
 | Corners theorem: dense sets in a grid contain a corner (x, y), (x + d, y), (x, y + d) | `corners_theorem` | `combinatorial_structures` | related `szemeredi_regularity_lemma` | [done](theorems/combinatorics/combinatorial_structures/corners_theorem/) |
-| Roth's theorem: dense sets of integers contain three-term arithmetic progressions | `roth_theorem_3ap` | `combinatorial_structures` | special case of `corners_theorem` | planned |
+| Roth's theorem: dense sets of integers contain three-term arithmetic progressions | `roth_theorem_3ap` | `combinatorial_structures` | uses `corners_theorem` | [done](theorems/combinatorics/combinatorial_structures/roth_theorem_3ap/) |
 | Kruskal–Katona theorem | `kruskal_katona` | `enumerative_combinatorics`, `combinatorial_structures` | | [done](theorems/combinatorics/enumerative_combinatorics/kruskal_katona/) |
 
 ### 7B: Statements only (open, or not yet formalized)

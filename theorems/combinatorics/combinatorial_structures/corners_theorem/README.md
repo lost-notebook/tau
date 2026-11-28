@@ -55,6 +55,7 @@ The grid starts at 0 instead of 1, which only shifts every point by $(1, 1)$ and
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
+- **Used by:** [Roth's theorem on arithmetic progressions](../roth_theorem_3ap/README.md)
 - **Related:** [Szemerédi's regularity lemma](../../graph_theory/szemeredi_regularity_lemma/README.md)
 - **Wanted (not in the library yet):** Triangle removal lemma: for every ε > 0 there is δ > 0 such that a graph on n vertices with fewer than δn³ triangles can be made triangle-free by removing at most εn² edges
 - **Wanted (not in the library yet):** Multidimensional corners theorem and multidimensional Szemerédi theorem (via the hypergraph removal lemma)

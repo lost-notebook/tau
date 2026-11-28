@@ -4,19 +4,16 @@ Theorems planned next. The full list, by level, is in [`ROADMAP.md`](ROADMAP.md)
 
 ## Done
 
-Levels 0–6 of the roadmap: 73 theorems.
+Levels 0–6 and Level 7A of the roadmap: 82 theorems.
 
-## Last batch: Level 6 (graduate), done
+## Last batch: Level 7A (research results with complete Lean proofs), done
 
-The 19 theorems in the Level 6 table of [`ROADMAP.md`](ROADMAP.md), worked in two groups, all now in the library:
+The 9 theorems in the Level 7A table of [`ROADMAP.md`](ROADMAP.md), all now in the library: `fermat_last_theorem_four`, `fermat_last_theorem_three`, `ax_grothendieck`, `erdos_ginzburg_ziv`, `cauchy_davenport`, `szemeredi_regularity_lemma`, `corners_theorem`, `roth_theorem_3ap`, `kruskal_katona`.
 
-1. **Algebra and number theory:** `sylow_theorems`, `fundamental_theorem_of_galois_theory`, `galois_solvability_criterion`, `hilbert_basis_theorem`, `hilbert_nullstellensatz`, `spectral_theorem`, `hall_marriage_theorem`, `fermat_two_squares`, `lagrange_four_squares`, `dirichlet_primes_in_ap`
-2. **Analysis, topology and probability:** `cauchy_integral_formula`, `liouville_theorem`, `dominated_convergence_theorem`, `banach_fixed_point_theorem`, `baire_category_theorem`, `tychonoff_theorem`, `hahn_banach_theorem`, `picard_lindelof`, `strong_law_of_large_numbers`
+## Current batch
 
-## Current batch: Level 7A (research results with complete Lean proofs)
+None. Every planned theorem with a complete Lean proof is in the library.
 
-The 9 theorems in the Level 7A table of [`ROADMAP.md`](ROADMAP.md): `fermat_last_theorem_four`, `fermat_last_theorem_three`, `ax_grothendieck`, `erdos_ginzburg_ziv`, `cauchy_davenport`, `szemeredi_regularity_lemma`, `corners_theorem`, `roth_theorem_3ap`, `kruskal_katona`.
+## Waiting: Level 7B (statements only)
 
-## Next: Level 7B (statements only)
-
-Part 7B (5 statement-only problems) waits for the owner's approval.
+Part 7B (5 statement-only problems: `fermat_last_theorem`, `riemann_hypothesis`, `goldbach_conjecture`, `twin_prime_conjecture`, `collatz_conjecture`) still waits for the owner's approval.

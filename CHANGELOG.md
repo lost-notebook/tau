@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Roth's theorem on arithmetic progressions (Level 7); Level 7A complete
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/combinatorics/combinatorial_structures/roth_theorem_3ap/`; generated pages; `corners_theorem/README.md` (generated connections only); `ROADMAP.md` (its row, with the actual connection, and the "Additive combinatorics (Level 7A)" chain marked as built where it is); `README.md` (status: Levels 0–6 and Level 7A complete, 82 theorems; the five Level 7B problems await the owner's decision); `BACKLOG.md` (Level 7A done; no current batch; 7B still waits for approval)
+- **What:** Added `roth_theorem_3ap`: for every real δ > 0 there is N₀ such that for every N ≥ N₀ and every finite set A ⊆ {0, …, N − 1} of natural numbers with δN ≤ |A|, there are a and d > 0 with a, a + d, a + 2d ∈ A. The explanatory Lean proof imports the library's corners theorem: it applies it with density δ/4 to the set B = {(t + a, t) : a ∈ A, 0 ≤ t < N} in the grid of side 2N (|B| = N|A| ≥ (δ/4)(2N)²), and reads the corner's three points on the diagonals x − y = a₃ + d, a₃ + 2d, a₃ as a progression in A (in one order or the other according to the sign of d). Includes a figure of A = {0, 1, 3, 5} turned into B, with the corner giving 1, 3, 5.
+- **Why:** Last theorem of the Level 7A roadmap; it completes Level 7A (9 of 9). Built on the `level-5` branch.
+- **Impact:** No id change. The planned connection `special case of corners_theorem` becomes `uses: [corners_theorem]` (a real import; Roth's theorem is a consequence of the corners theorem rather than literally a special case), so the link `corners_theorem` → `roth_theorem_3ap` of the "Additive combinatorics" chain is built and verified; the link from `szemeredi_regularity_lemma` stays `related` (see the corners theorem entry), and `ROADMAP.md` says so. Statement choice: the finitary form with a threshold N₀ for each density δ, equivalent to r₃(N) = o(N) as the README explains. Mathlib's `roth_3ap_theorem_nat` is not used. Level 7B (five statement-only problems) was not started and still waits for the owner's approval. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the Kruskal–Katona theorem (Level 7)
 
 - **Type:** theorem

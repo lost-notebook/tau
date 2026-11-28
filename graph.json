@@ -920,6 +920,19 @@
       ]
     },
     {
+      "id": "roth_theorem_3ap",
+      "title": "Roth's theorem on arithmetic progressions",
+      "level": 7,
+      "categories": [
+        "combinatorial_structures"
+      ],
+      "path": "theorems/combinatorics/combinatorial_structures/roth_theorem_3ap",
+      "status": "proven",
+      "proofs": [
+        "from_corners"
+      ]
+    },
+    {
       "id": "spectral_theorem",
       "title": "Spectral theorem",
       "level": 6,
@@ -1395,6 +1408,11 @@
       "source": "quadratic_reciprocity",
       "target": "fermat_little_theorem",
       "type": "related"
+    },
+    {
+      "source": "roth_theorem_3ap",
+      "target": "corners_theorem",
+      "type": "uses"
     },
     {
       "source": "spectral_theorem",
