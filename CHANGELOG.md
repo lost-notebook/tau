@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Fermat's Last Theorem for n = 3 (Level 7)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/diophantine_equations/fermat_last_theorem_three/`; generated pages; `fermat_last_theorem_four/README.md` (generated connections only); `ROADMAP.md` (its row); `README.md` (75 theorems)
+- **What:** Added `fermat_last_theorem_three`: for all natural numbers a, b, c that are nonzero, a³ + b³ ≠ c³. The README explains the proof that Mathlib formalizes: cubes modulo 9 when 3 divides none of a, b, c, and otherwise a descent in the Eisenstein integers ℤ[ω] on the number of factors λ = ω − 1 in c, for the equation a³ + b³ = u c³ with a unit u (factor into (a + b)(a + ωb)(a + ω²b), each factor a unit times a cube, the relation (a + b) + ω(a + ωb) + ω²(a + ω²b) = 0, and the fact that only the units ±1 are congruent to an integer modulo 3). Case 2 is marked as a sketch. The Lean proof applies Mathlib's `fermatLastTheoremThree`. Includes a figure of the Eisenstein integer lattice with its units and λ.
+- **Why:** Next Level 7A theorem of the roadmap. Built on the `level-5` branch.
+- **Impact:** No id change. Planned connection `related: [fermat_last_theorem_four]` kept. Style is `mathlib`, stated at the top of the proof README. Fermat's Last Theorem in general (7B) stays under `wanted`. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Fermat's Last Theorem for n = 4 (Level 7)
 
 - **Type:** theorem

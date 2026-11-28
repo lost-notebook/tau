@@ -1,0 +1,52 @@
+id: fermat_last_theorem_three
+title: Fermat's Last Theorem for n = 3
+aliases: ["Fermat's Last Theorem for exponent 3", "FLT for n = 3", "cubic case of Fermat's Last Theorem", "a^3 + b^3 = c^3 has no solutions", "sum of two cubes cannot be a cube", "Euler's theorem on sums of two cubes"]
+status: proven
+
+statement:
+  informal: >-
+    There are no positive integers a, b and c with a³ + b³ = c³: the sum of
+    two cubes of positive integers is never a cube.
+  lean_reading: >-
+    For all natural numbers a, b and c, if a is not 0, b is not 0 and c is not
+    0, then a^3 + b^3 is not equal to c^3 (computed in the natural numbers).
+
+categories: [diophantine_equations]
+level: 7
+
+primary_proof: eisenstein_descent
+proofs:
+  - id: eisenstein_descent
+    title: Proof by descent in the Eisenstein integers
+    style: mathlib
+    techniques: [infinite_descent, case_analysis]
+    difficulty: 5
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [fermat_last_theorem_four]
+
+wanted:
+  - "Fermat's Last Theorem: xⁿ + yⁿ = zⁿ has no solutions in positive integers for n ≥ 3 (Wiles, 1995)"
+  - "The Eisenstein integers ℤ[ω] have unique factorization into primes (they form a Euclidean domain)"
+  - "Fermat's Last Theorem for n = 5 (Dirichlet and Legendre, around 1825)"
+
+mathlib: [fermatLastTheoremThree, FermatLastTheoremFor, fermatLastTheoremThree_case_1, fermatLastTheoremThree_of_three_dvd_only_c, FermatLastTheoremForThree_of_FermatLastTheoremThreeGen, FermatLastTheoremForThreeGen.exists_Solution_multiplicity_lt, IsCyclotomicExtension.Rat.Three.eq_one_or_neg_one_of_unit_of_congruent]
+
+sources:
+  - url: https://proofwiki.org/wiki/Fermat%27s_Last_Theorem/Cubic
+    supports: statement (a³ + b³ = c³ has no solutions in strictly positive integers), as a special case of Fermat's Last Theorem, proved by Euler
+  - url: https://en.wikipedia.org/wiki/Fermat%27s_Last_Theorem
+    supports: the general statement and its history (stated by Fermat around 1637 in a margin of the Arithmetica, proved by Wiles in 1995), the reduction to n = 4 and the odd primes, Euler's 1770 proof for p = 3 with a gap that his own work filled, and Lamé's and Kummer's use of factorizations with roots of unity and the role of unique factorization
+  - url: https://en.wikipedia.org/wiki/Eisenstein_integer
+    supports: the Eisenstein integers a + bω with ω = (−1 + i√3)/2 and ω² + ω + 1 = 0, their six units ±1, ±ω, ±ω², unique factorization into Eisenstein primes (they form a Euclidean domain), and the Eisenstein primes 1 − ω and 1 − ω², associates of each other, that divide 3
+  - url: https://en.wikipedia.org/wiki/Proof_of_Fermat%27s_Last_Theorem_for_specific_exponents
+    supports: Euler's proof for n = 3 by infinite descent (published 1770) and the list of later independent proofs
+
+review:
+  statement: pending
+  explanation: pending

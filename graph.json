@@ -374,6 +374,19 @@
       ]
     },
     {
+      "id": "fermat_last_theorem_three",
+      "title": "Fermat's Last Theorem for n = 3",
+      "level": 7,
+      "categories": [
+        "diophantine_equations"
+      ],
+      "path": "theorems/number_theory/diophantine_equations/fermat_last_theorem_three",
+      "status": "proven",
+      "proofs": [
+        "eisenstein_descent"
+      ]
+    },
+    {
       "id": "fermat_little_theorem",
       "title": "Fermat's little theorem",
       "level": 3,
@@ -1099,6 +1112,11 @@
     {
       "source": "fermat_last_theorem_four",
       "target": "pythagorean_theorem",
+      "type": "related"
+    },
+    {
+      "source": "fermat_last_theorem_three",
+      "target": "fermat_last_theorem_four",
       "type": "related"
     },
     {

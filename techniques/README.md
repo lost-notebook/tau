@@ -9,8 +9,8 @@ Every proof, by the method it uses.
 - Contrapositive (0): Prove 'not B implies not A' instead of 'A implies B'.
 - [Induction](induction.md) (11): Prove a base case and that each case implies the next.
 - [Strong induction](strong_induction.md) (7): Use all smaller cases to prove the next one.
-- [Infinite descent](infinite_descent.md) (2): Show a solution would give a smaller one forever, which is impossible.
-- [Case analysis](case_analysis.md) (8): Split into cases and prove each.
+- [Infinite descent](infinite_descent.md) (3): Show a solution would give a smaller one forever, which is impossible.
+- [Case analysis](case_analysis.md) (9): Split into cases and prove each.
 - [Construction](construction.md) (13): Prove existence by building the object explicitly.
 - Counterexample (0): Disprove a claim with one specific example.
 - [Algebraic manipulation](algebraic_manipulation.md) (19): The proof is mainly a calculation or rearrangement of expressions.
