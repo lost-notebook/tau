@@ -1,0 +1,51 @@
+id: reals_uncountable
+title: The real numbers are uncountable
+aliases: ["uncountability of the real numbers", "Cantor's diagonal argument", "the reals cannot be listed", "ℝ is uncountable"]
+status: proven
+
+statement:
+  informal: >-
+    The set of real numbers is uncountable: there is no sequence x₀, x₁, x₂, …
+    that contains every real number.
+  lean_reading: >-
+    It is not the case that the set of all real numbers is countable. (In
+    Mathlib, a set is countable when there is a one-to-one map from it into the
+    natural numbers; for a nonempty set this is the same as being listable as a
+    sequence x₀, x₁, x₂, ….)
+
+categories: [set_theory]
+level: 4
+
+primary_proof: diagonal_argument
+proofs:
+  - id: diagonal_argument
+    title: Cantor's diagonal argument
+    style: explanatory
+    techniques: [diagonalization, contradiction]
+    difficulty: 3
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Cantor's theorem: no set can be mapped onto the set of all its subsets"
+  - "The rational numbers are countable"
+  - "The real numbers have the same size as the set of all subsets of the natural numbers"
+  - "Cantor's first uncountability proof, with nested intervals"
+
+mathlib: [Cardinal.not_countable_real, Cardinal.cantorFunction_injective, Cardinal.cantorFunction, Set.countable_univ_iff, Function.Injective.countable, exists_surjective_nat]
+
+sources:
+  - url: https://proofwiki.org/wiki/Real_Numbers_are_Uncountable
+    supports: statement, and several proofs, including Cantor's diagonal argument and the proofs with ternary (base 3) digits that avoid the problem of numbers with two expansions
+  - url: https://en.wikipedia.org/wiki/Cantor%27s_diagonal_argument
+    supports: the diagonal argument for infinite sequences of binary digits (the flipped diagonal is in no list), the injection from those sequences into the real numbers that gives uncountability of the reals, and the history (1891, after Cantor's first proof of 1874)
+
+review:
+  statement: pending
+  explanation: pending

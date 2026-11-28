@@ -411,6 +411,19 @@
       ]
     },
     {
+      "id": "reals_uncountable",
+      "title": "The real numbers are uncountable",
+      "level": 4,
+      "categories": [
+        "set_theory"
+      ],
+      "path": "theorems/foundations/set_theory/reals_uncountable",
+      "status": "proven",
+      "proofs": [
+        "diagonal_argument"
+      ]
+    },
+    {
       "id": "sqrt_two_irrational",
       "title": "√2 is irrational",
       "level": 1,

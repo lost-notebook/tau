@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the real numbers are uncountable ; Level 4 complete
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/foundations/set_theory/reals_uncountable/`; generated pages; `ROADMAP.md` (its row, plus the Level 4 chains under "Chains to test"); `README.md` (Level 4 marked complete)
+- **What:** Added `reals_uncountable`: `¬ Set.Countable (Set.univ : Set ℝ)`. The explanatory Lean proof proves Cantor's diagonal argument for 0–1 sequences directly (no list `ℕ → (ℕ → Bool)` is onto), and turns 0–1 sequences into different reals by reading them as base-3 digits, using Mathlib's `Cardinal.cantorFunction_injective` for that one step. Includes a diagonal-table diagram.
+- **Why:** Last Level 4 theorem of the roadmap. Built on the separate `level-4` branch while Level 3 is written elsewhere. With this commit Level 4 is complete.
+- **Impact:** No id change. Proof choice that differs from the common textbook version: the diagonal is taken over 0–1 sequences, sent into ℝ with base-3 digits, instead of decimal expansions of reals, which avoids the problem of numbers with two expansions (0.0999… = 0.1); the proof README explains why. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the handshake lemma (Level 4)
 
 - **Type:** theorem

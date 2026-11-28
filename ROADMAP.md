@@ -87,7 +87,7 @@ Calculus, discrete mathematics.
 | The harmonic series 1 + ½ + ⅓ + … diverges | `harmonic_series_diverges` | `sequences_and_series` | | [done](theorems/analysis/sequences_and_series/harmonic_series_diverges/) |
 | e is irrational | `e_irrational` | `elementary_number_theory`, `real_analysis` | related `sqrt_two_irrational` | [done](theorems/number_theory/elementary_number_theory/e_irrational/) |
 | Handshake lemma: the sum of all vertex degrees in a graph is even | `handshake_lemma` | `graph_theory` | | [done](theorems/combinatorics/graph_theory/handshake_lemma/) |
-| The real numbers are uncountable (Cantor's diagonal argument) | `reals_uncountable` | `set_theory` | | planned |
+| The real numbers are uncountable (Cantor's diagonal argument) | `reals_uncountable` | `set_theory` | | [done](theorems/foundations/set_theory/reals_uncountable/) |
 
 The "Connects to" column shows the planned links. They will be confirmed when each theorem is written, because the actual proof decides what it uses.
 
@@ -98,7 +98,8 @@ Some of these form natural chains. They will be used later to test that the conn
 - **Primes:** `exists_prime_factor` → `infinitely_many_primes`, and `bezout_identity` → `euclid_lemma` → `fundamental_theorem_of_arithmetic` (which also uses `exists_prime_factor`). Also `euclid_lemma` → `sqrt_two_irrational`. ✅ Built and verified in Level 1.
 - **Algebra into geometry:** `square_of_sum` → `pythagorean_theorem` → `law_of_cosines`. In Level 2, `square_of_sum` → `quadratic_formula` was built and verified; `pythagorean_theorem` is only *related* to `square_of_sum`, because its Lean proof uses vectors and doesn't need it. In Level 3, `law_of_cosines` *generalizes* `pythagorean_theorem` but doesn't import it: its vector proof is the Pythagoras proof with the dot product kept.
 - **Sums into series:** `sum_first_n_naturals` → `geometric_series_sum`. In Level 3 this is only a *related* link: the telescoping proof of `geometric_series_sum` doesn't need the earlier sum.
-- **Algebra into counting into calculus:** `square_of_sum` → `binomial_theorem` → `derivative_of_power`. In Level 3, `binomial_theorem` *generalizes* `square_of_sum` (n = 2) and *uses* `pascal_rule` through a real import; `fermat_little_theorem` uses `binomial_theorem` and `euclid_lemma`. ✅ `pascal_rule` → `binomial_theorem` → `fermat_little_theorem` built and verified.
+- **Algebra into counting into calculus:** `square_of_sum` → `binomial_theorem` → `derivative_of_power`. In Level 3, `binomial_theorem` *generalizes* `square_of_sum` (n = 2) and *uses* `pascal_rule` through a real import; `fermat_little_theorem` uses `binomial_theorem` and `euclid_lemma`. ✅ `pascal_rule` → `binomial_theorem` → `fermat_little_theorem` built and verified. In Level 4, `derivative_of_power` was proved by induction with `product_rule` instead, so the link from `binomial_theorem` is recorded under `wanted`.
+- **Calculus:** `product_rule` → `derivative_of_power`, and `mean_value_theorem` → `fundamental_theorem_of_calculus`. ✅ Built and verified in Level 4.
 
 ## Levels 5 to 7
 

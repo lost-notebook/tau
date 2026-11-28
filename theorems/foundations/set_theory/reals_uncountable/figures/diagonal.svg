@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 480" width="680" height="480" font-family="Helvetica, Arial, sans-serif">
+  <title>Cantor's diagonal argument</title>
+  <desc>A table whose rows F 0 to F 6 are infinite sequences of 0s and 1s, continuing to the right and downwards. The entries on the diagonal (row n, place n) are highlighted in orange. Below the table, the blue sequence d is built by flipping each diagonal entry: 0 becomes 1 and 1 becomes 0. Since d differs from row n at place n, it is different from every row, so it is missing from the list.</desc>
+  <rect width="680" height="480" fill="#ffffff"/>
+  <text x="340.0" y="30.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#000">Cantor's diagonal: the flipped diagonal is in no row</text>
+  <text x="173.0" y="60.0" text-anchor="middle" font-size="11" fill="#000">place 0</text>
+  <text x="219.0" y="60.0" text-anchor="middle" font-size="11" fill="#000">place 1</text>
+  <text x="265.0" y="60.0" text-anchor="middle" font-size="11" fill="#000">place 2</text>
+  <text x="311.0" y="60.0" text-anchor="middle" font-size="11" fill="#000">place 3</text>
+  <text x="357.0" y="60.0" text-anchor="middle" font-size="11" fill="#000">place 4</text>
+  <text x="403.0" y="60.0" text-anchor="middle" font-size="11" fill="#000">place 5</text>
+  <text x="449.0" y="60.0" text-anchor="middle" font-size="11" fill="#000">place 6</text>
+  <text x="136.0" y="98.0" text-anchor="end" font-size="14" font-style="italic" fill="#000">F 0</text>
+  <rect x="150.0" y="70.0" width="46.0" height="46.0" fill="#f2b880" fill-opacity="0.7" stroke="#000" stroke-width="1"/>
+  <text x="173.0" y="99.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <rect x="196.0" y="70.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="219.0" y="99.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="242.0" y="70.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="265.0" y="99.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="288.0" y="70.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="311.0" y="99.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <rect x="334.0" y="70.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="357.0" y="99.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="380.0" y="70.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="403.0" y="99.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <rect x="426.0" y="70.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="449.0" y="99.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <text x="486.0" y="98.0" text-anchor="start" font-size="16" fill="#000">⋯</text>
+  <text x="136.0" y="144.0" text-anchor="end" font-size="14" font-style="italic" fill="#000">F 1</text>
+  <rect x="150.0" y="116.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="173.0" y="145.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="196.0" y="116.0" width="46.0" height="46.0" fill="#f2b880" fill-opacity="0.7" stroke="#000" stroke-width="1"/>
+  <text x="219.0" y="145.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="242.0" y="116.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="265.0" y="145.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="288.0" y="116.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="311.0" y="145.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="334.0" y="116.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="357.0" y="145.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <rect x="380.0" y="116.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="403.0" y="145.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <rect x="426.0" y="116.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="449.0" y="145.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <text x="486.0" y="144.0" text-anchor="start" font-size="16" fill="#000">⋯</text>
+  <text x="136.0" y="190.0" text-anchor="end" font-size="14" font-style="italic" fill="#000">F 2</text>
+  <rect x="150.0" y="162.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="173.0" y="191.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <rect x="196.0" y="162.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="219.0" y="191.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <rect x="242.0" y="162.0" width="46.0" height="46.0" fill="#f2b880" fill-opacity="0.7" stroke="#000" stroke-width="1"/>
+  <text x="265.0" y="191.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="288.0" y="162.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="311.0" y="191.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="334.0" y="162.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="357.0" y="191.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="380.0" y="162.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="403.0" y="191.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="426.0" y="162.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="449.0" y="191.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <text x="486.0" y="190.0" text-anchor="start" font-size="16" fill="#000">⋯</text>
+  <text x="136.0" y="236.0" text-anchor="end" font-size="14" font-style="italic" fill="#000">F 3</text>
+  <rect x="150.0" y="208.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="173.0" y="237.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="196.0" y="208.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="219.0" y="237.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="242.0" y="208.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="265.0" y="237.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <rect x="288.0" y="208.0" width="46.0" height="46.0" fill="#f2b880" fill-opacity="0.7" stroke="#000" stroke-width="1"/>
+  <text x="311.0" y="237.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <rect x="334.0" y="208.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="357.0" y="237.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <rect x="380.0" y="208.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="403.0" y="237.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="426.0" y="208.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="449.0" y="237.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <text x="486.0" y="236.0" text-anchor="start" font-size="16" fill="#000">⋯</text>
+  <text x="136.0" y="282.0" text-anchor="end" font-size="14" font-style="italic" fill="#000">F 4</text>
+  <rect x="150.0" y="254.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="173.0" y="283.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <rect x="196.0" y="254.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="219.0" y="283.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="242.0" y="254.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="265.0" y="283.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <rect x="288.0" y="254.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="311.0" y="283.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="334.0" y="254.0" width="46.0" height="46.0" fill="#f2b880" fill-opacity="0.7" stroke="#000" stroke-width="1"/>
+  <text x="357.0" y="283.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="380.0" y="254.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="403.0" y="283.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="426.0" y="254.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="449.0" y="283.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <text x="486.0" y="282.0" text-anchor="start" font-size="16" fill="#000">⋯</text>
+  <text x="136.0" y="328.0" text-anchor="end" font-size="14" font-style="italic" fill="#000">F 5</text>
+  <rect x="150.0" y="300.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="173.0" y="329.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="196.0" y="300.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="219.0" y="329.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="242.0" y="300.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="265.0" y="329.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="288.0" y="300.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="311.0" y="329.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <rect x="334.0" y="300.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="357.0" y="329.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <rect x="380.0" y="300.0" width="46.0" height="46.0" fill="#f2b880" fill-opacity="0.7" stroke="#000" stroke-width="1"/>
+  <text x="403.0" y="329.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <rect x="426.0" y="300.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="449.0" y="329.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <text x="486.0" y="328.0" text-anchor="start" font-size="16" fill="#000">⋯</text>
+  <text x="136.0" y="374.0" text-anchor="end" font-size="14" font-style="italic" fill="#000">F 6</text>
+  <rect x="150.0" y="346.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="173.0" y="375.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <rect x="196.0" y="346.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="219.0" y="375.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <rect x="242.0" y="346.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="265.0" y="375.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="288.0" y="346.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="311.0" y="375.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="334.0" y="346.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="357.0" y="375.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="380.0" y="346.0" width="46.0" height="46.0" fill="#ffffff" fill-opacity="1" stroke="#000" stroke-width="1"/>
+  <text x="403.0" y="375.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <rect x="426.0" y="346.0" width="46.0" height="46.0" fill="#f2b880" fill-opacity="0.7" stroke="#000" stroke-width="1"/>
+  <text x="449.0" y="375.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <text x="486.0" y="374.0" text-anchor="start" font-size="16" fill="#000">⋯</text>
+  <text x="311.0" y="410.0" text-anchor="middle" font-size="18" fill="#000">⋮</text>
+  <text x="136.0" y="460.0" text-anchor="end" font-size="15" font-style="italic" fill="#000">d</text>
+  <rect x="150.0" y="432.0" width="46.0" height="46.0" fill="#7fb3e0" fill-opacity="0.6" stroke="#000" stroke-width="1.5"/>
+  <text x="173.0" y="461.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#000">1</text>
+  <rect x="196.0" y="432.0" width="46.0" height="46.0" fill="#7fb3e0" fill-opacity="0.6" stroke="#000" stroke-width="1.5"/>
+  <text x="219.0" y="461.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#000">0</text>
+  <rect x="242.0" y="432.0" width="46.0" height="46.0" fill="#7fb3e0" fill-opacity="0.6" stroke="#000" stroke-width="1.5"/>
+  <text x="265.0" y="461.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#000">0</text>
+  <rect x="288.0" y="432.0" width="46.0" height="46.0" fill="#7fb3e0" fill-opacity="0.6" stroke="#000" stroke-width="1.5"/>
+  <text x="311.0" y="461.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#000">1</text>
+  <rect x="334.0" y="432.0" width="46.0" height="46.0" fill="#7fb3e0" fill-opacity="0.6" stroke="#000" stroke-width="1.5"/>
+  <text x="357.0" y="461.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#000">0</text>
+  <rect x="380.0" y="432.0" width="46.0" height="46.0" fill="#7fb3e0" fill-opacity="0.6" stroke="#000" stroke-width="1.5"/>
+  <text x="403.0" y="461.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#000">1</text>
+  <rect x="426.0" y="432.0" width="46.0" height="46.0" fill="#7fb3e0" fill-opacity="0.6" stroke="#000" stroke-width="1.5"/>
+  <text x="449.0" y="461.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#000">0</text>
+  <text x="486.0" y="460.0" text-anchor="start" font-size="13" fill="#000">⋯   d differs from row n at place n</text>
+</svg>
