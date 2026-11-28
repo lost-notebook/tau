@@ -56,6 +56,7 @@ Only this direction is stated (the converse is listed under "wanted" below).
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
+- **Used by:** [Fermat's theorem on sums of two squares](../../diophantine_equations/fermat_two_squares/README.md)
 - **Related:** [Fermat's little theorem](../fermat_little_theorem/README.md)
 - **Wanted (not in the library yet):** Converse of Wilson's theorem: if n > 1 and (n − 1)! ≡ −1 (mod n), then n is prime
 - **Wanted (not in the library yet):** Every nonzero remainder modulo a prime has a multiplicative inverse

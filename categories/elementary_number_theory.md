@@ -26,3 +26,9 @@ Divisibility, primes, GCD, congruences, irrationality.
 | [Law of quadratic reciprocity](../theorems/number_theory/elementary_number_theory/quadratic_reciprocity/README.md) | 5 | Elementary number theory | For distinct odd primes p and q, the Legendre symbols satisfy (p/q)(q/p) = (−1)^((p − 1)/2 · (q − 1)/2): p is a square modulo q exactly when q is a square modulo p, unless both p and q leave remainder 3 when divided by 4, in which case exactly one of them is a square modulo the other. |
 | [There are infinitely many primes of the form 4k + 3](../theorems/number_theory/elementary_number_theory/infinitely_many_primes_3_mod_4/README.md) | 5 | Elementary number theory | There are infinitely many prime numbers p that leave remainder 3 when divided by 4, that is, primes of the form 4k + 3. |
 | [Wilson's theorem](../theorems/number_theory/elementary_number_theory/wilson_theorem/README.md) | 5 | Elementary number theory | For every prime p, (p − 1)! ≡ −1 (mod p): the product 1 · 2 ⋯ (p − 1) is one less than a multiple of p. |
+
+## Also related to this area
+
+| Theorem | Level | Areas | Statement |
+|---|---|---|---|
+| [Fermat's theorem on sums of two squares](../theorems/number_theory/diophantine_equations/fermat_two_squares/README.md) | 6 | Diophantine equations, Elementary number theory | A prime number p is a sum of two squares of whole numbers, p = a² + b², if and only if p = 2 or p leaves remainder 1 when divided by 4. |

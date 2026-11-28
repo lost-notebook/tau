@@ -1,0 +1,51 @@
+id: fermat_two_squares
+title: Fermat's theorem on sums of two squares
+aliases: ["Fermat's two squares theorem", "Fermat's Christmas theorem", "Girard's theorem", "a prime p ≡ 1 (mod 4) is a sum of two squares", "Pythagorean primes"]
+status: proven
+
+statement:
+  informal: >-
+    A prime number p is a sum of two squares of whole numbers, p = a² + b², if
+    and only if p = 2 or p leaves remainder 1 when divided by 4.
+  lean_reading: >-
+    For every natural number p that is prime: p modulo 4 is not 3 if and only
+    if there are natural numbers a and b with a² + b² = p.
+
+categories: [diophantine_equations, elementary_number_theory]
+level: 6
+
+primary_proof: thue_lemma
+proofs:
+  - id: thue_lemma
+    title: Proof with Thue's lemma
+    style: explanatory
+    techniques: [pigeonhole, case_analysis]
+    difficulty: 3
+
+relations:
+  uses: [wilson_theorem, pigeonhole_principle]
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [infinitely_many_primes_3_mod_4]
+
+wanted:
+  - "Sum of two squares theorem: n is a sum of two squares exactly when every prime factor of n of the form 4k + 3 appears to an even power"
+  - "The representation p = a² + b² of a prime p ≡ 1 (mod 4) is unique up to order and signs"
+  - "Brahmagupta–Fibonacci identity: (a² + b²)(c² + d²) = (ac − bd)² + (ad + bc)²"
+  - "Zagier's one-sentence proof of Fermat's theorem on sums of two squares"
+
+mathlib: [Nat.Prime.sq_add_sq, ZMod.exists_sq_eq_neg_one_iff, Nat.sqrt_le, Nat.lt_succ_sqrt, ZMod.card, ZMod.intCast_zmod_eq_zero_iff_dvd, Finset.prod_range_reflect, Finset.prod_range_add_one_eq_factorial]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Fermat%27s_theorem_on_sums_of_two_squares
+    supports: statement (an odd prime p is a sum of two squares exactly when p ≡ 1 mod 4), the examples 5 = 1² + 2², 13 = 2² + 3², …, 41 = 4² + 5² and the primes 3, 7, 11, … ≡ 3 mod 4, the easy direction from squares being 0 or 1 modulo 4, the extension to all n via the product formula, and the history (Girard 1625, Fermat's letter to Mersenne of 25 December 1640, Euler's proof by descent around 1749)
+  - url: https://en.wikipedia.org/wiki/Thue%27s_lemma
+    supports: the proof used here (Thue's lemma, proved by a pigeonhole argument, applied to a prime p ≡ 1 mod 4 and an a with a² + 1 ≡ 0 mod p, whose existence follows from Wilson's theorem), and Thue's 1902 paper
+  - url: https://proofwiki.org/wiki/Fermat%27s_Two_Squares_Theorem
+    supports: statement (p is a sum of two squares exactly when p = 2 or p ≡ 1 mod 4) and the uniqueness of the representation up to order
+
+review:
+  statement: pending
+  explanation: pending

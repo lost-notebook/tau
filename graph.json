@@ -308,6 +308,20 @@
       ]
     },
     {
+      "id": "fermat_two_squares",
+      "title": "Fermat's theorem on sums of two squares",
+      "level": 6,
+      "categories": [
+        "diophantine_equations",
+        "elementary_number_theory"
+      ],
+      "path": "theorems/number_theory/diophantine_equations/fermat_two_squares",
+      "status": "proven",
+      "proofs": [
+        "thue_lemma"
+      ]
+    },
+    {
       "id": "first_isomorphism_theorem",
       "title": "First isomorphism theorem for groups",
       "level": 5,
@@ -919,6 +933,21 @@
       "source": "fermat_little_theorem",
       "target": "euclid_lemma",
       "type": "uses"
+    },
+    {
+      "source": "fermat_two_squares",
+      "target": "pigeonhole_principle",
+      "type": "uses"
+    },
+    {
+      "source": "fermat_two_squares",
+      "target": "wilson_theorem",
+      "type": "uses"
+    },
+    {
+      "source": "fermat_two_squares",
+      "target": "infinitely_many_primes_3_mod_4",
+      "type": "related"
     },
     {
       "source": "first_isomorphism_theorem",

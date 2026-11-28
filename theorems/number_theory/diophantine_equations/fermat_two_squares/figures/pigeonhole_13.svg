@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 350" width="650" height="350" font-family="Helvetica, Arial, sans-serif">
+  <title>The pigeonhole step of the proof for p = 13</title>
+  <desc>For p = 13 the number x = 5 satisfies x² = 25 ≡ −1 (mod 13). A 4 by 4 grid lists, for u and v from 0 to 3, the remainder of u − 5v modulo 13. There are 16 cells but only 13 possible remainders, so two cells agree. The cells (u, v) = (0, 0) and (2, 3) both give 0, highlighted in orange. Their differences a = 2 and b = 3 satisfy a ≡ 5b (mod 13), and a² + b² = 4 + 9 = 13.</desc>
+  <rect width="650" height="350" fill="#ffffff"/>
+  <text x="325" y="30" text-anchor="middle" font-size="15" font-weight="bold" fill="#000">p = 13, x = 5 (x² = 25 ≡ −1): remainders of u − 5v modulo 13</text>
+  <text x="138.0" y="70" text-anchor="middle" font-size="14" fill="#000">u = 0</text>
+  <text x="194.0" y="70" text-anchor="middle" font-size="14" fill="#000">u = 1</text>
+  <text x="250.0" y="70" text-anchor="middle" font-size="14" fill="#000">u = 2</text>
+  <text x="306.0" y="70" text-anchor="middle" font-size="14" fill="#000">u = 3</text>
+  <text x="98" y="113.0" text-anchor="end" font-size="14" fill="#000">v = 0</text>
+  <rect x="110" y="80" width="56" height="56" fill="#f2b880" stroke="#000" stroke-width="1.2"/>
+  <text x="138.0" y="114.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <rect x="166" y="80" width="56" height="56" fill="#e8f1fa" stroke="#000" stroke-width="1.2"/>
+  <text x="194.0" y="114.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <rect x="222" y="80" width="56" height="56" fill="#e8f1fa" stroke="#000" stroke-width="1.2"/>
+  <text x="250.0" y="114.0" text-anchor="middle" font-size="17" fill="#000">2</text>
+  <rect x="278" y="80" width="56" height="56" fill="#e8f1fa" stroke="#000" stroke-width="1.2"/>
+  <text x="306.0" y="114.0" text-anchor="middle" font-size="17" fill="#000">3</text>
+  <text x="98" y="169.0" text-anchor="end" font-size="14" fill="#000">v = 1</text>
+  <rect x="110" y="136" width="56" height="56" fill="#e8f1fa" stroke="#000" stroke-width="1.2"/>
+  <text x="138.0" y="170.0" text-anchor="middle" font-size="17" fill="#000">8</text>
+  <rect x="166" y="136" width="56" height="56" fill="#e8f1fa" stroke="#000" stroke-width="1.2"/>
+  <text x="194.0" y="170.0" text-anchor="middle" font-size="17" fill="#000">9</text>
+  <rect x="222" y="136" width="56" height="56" fill="#e8f1fa" stroke="#000" stroke-width="1.2"/>
+  <text x="250.0" y="170.0" text-anchor="middle" font-size="17" fill="#000">10</text>
+  <rect x="278" y="136" width="56" height="56" fill="#e8f1fa" stroke="#000" stroke-width="1.2"/>
+  <text x="306.0" y="170.0" text-anchor="middle" font-size="17" fill="#000">11</text>
+  <text x="98" y="225.0" text-anchor="end" font-size="14" fill="#000">v = 2</text>
+  <rect x="110" y="192" width="56" height="56" fill="#e8f1fa" stroke="#000" stroke-width="1.2"/>
+  <text x="138.0" y="226.0" text-anchor="middle" font-size="17" fill="#000">3</text>
+  <rect x="166" y="192" width="56" height="56" fill="#e8f1fa" stroke="#000" stroke-width="1.2"/>
+  <text x="194.0" y="226.0" text-anchor="middle" font-size="17" fill="#000">4</text>
+  <rect x="222" y="192" width="56" height="56" fill="#e8f1fa" stroke="#000" stroke-width="1.2"/>
+  <text x="250.0" y="226.0" text-anchor="middle" font-size="17" fill="#000">5</text>
+  <rect x="278" y="192" width="56" height="56" fill="#e8f1fa" stroke="#000" stroke-width="1.2"/>
+  <text x="306.0" y="226.0" text-anchor="middle" font-size="17" fill="#000">6</text>
+  <text x="98" y="281.0" text-anchor="end" font-size="14" fill="#000">v = 3</text>
+  <rect x="110" y="248" width="56" height="56" fill="#e8f1fa" stroke="#000" stroke-width="1.2"/>
+  <text x="138.0" y="282.0" text-anchor="middle" font-size="17" fill="#000">11</text>
+  <rect x="166" y="248" width="56" height="56" fill="#e8f1fa" stroke="#000" stroke-width="1.2"/>
+  <text x="194.0" y="282.0" text-anchor="middle" font-size="17" fill="#000">12</text>
+  <rect x="222" y="248" width="56" height="56" fill="#f2b880" stroke="#000" stroke-width="1.2"/>
+  <text x="250.0" y="282.0" text-anchor="middle" font-size="17" fill="#000">0</text>
+  <rect x="278" y="248" width="56" height="56" fill="#e8f1fa" stroke="#000" stroke-width="1.2"/>
+  <text x="306.0" y="282.0" text-anchor="middle" font-size="17" fill="#000">1</text>
+  <text x="375" y="100" font-size="14" font-weight="bold" fill="#000" xml:space="preserve">16 cells, only 13 remainders:</text>
+  <text x="375" y="126" font-size="14" fill="#000" xml:space="preserve">two cells must agree.</text>
+  <text x="375" y="178" font-size="14" fill="#000" xml:space="preserve">(0, 0) and (2, 3) both give 0, so</text>
+  <text x="375" y="204" font-size="14" fill="#000" xml:space="preserve">a = 2 − 0 = 2,  b = 3 − 0 = 3</text>
+  <text x="375" y="230" font-size="14" fill="#000" xml:space="preserve">a ≡ 5b (mod 13):  2 ≡ 15</text>
+  <text x="375" y="282" font-size="14" font-weight="bold" fill="#000" xml:space="preserve">a² + b² = 4 + 9 = 13</text>
+</svg>

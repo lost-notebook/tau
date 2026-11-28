@@ -14,3 +14,4 @@ Split into cases and prove each.
 | [Pascal's rule](../theorems/combinatorics/enumerative_combinatorics/pascal_rule/README.md) | [Splitting by the new element proof](../theorems/combinatorics/enumerative_combinatorics/pascal_rule/proofs/split_by_new_element/README.md) | 3 |
 | [Bolzano–Weierstrass theorem](../theorems/analysis/real_analysis/bolzano_weierstrass/README.md) | [Peak point proof](../theorems/analysis/real_analysis/bolzano_weierstrass/proofs/peak_points/README.md) | 5 |
 | [Wilson's theorem](../theorems/number_theory/elementary_number_theory/wilson_theorem/README.md) | [Pairing with inverses proof](../theorems/number_theory/elementary_number_theory/wilson_theorem/proofs/inverse_pairs/README.md) | 5 |
+| [Fermat's theorem on sums of two squares](../theorems/number_theory/diophantine_equations/fermat_two_squares/README.md) | [Proof with Thue's lemma](../theorems/number_theory/diophantine_equations/fermat_two_squares/proofs/thue_lemma/README.md) | 6 |

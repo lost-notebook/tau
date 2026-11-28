@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Fermat's theorem on sums of two squares (Level 6)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/diophantine_equations/fermat_two_squares/` (the first theorem under `diophantine_equations`); generated pages (including the new `categories/diophantine_equations.md` and `techniques/pigeonhole.md`); `wilson_theorem/README.md`, `pigeonhole_principle/README.md` and `infinitely_many_primes_3_mod_4/README.md` (generated connections only); `ROADMAP.md` (its row, with the actual connections); `README.md`
+- **What:** Added `fermat_two_squares`: for every prime p, `p % 4 ≠ 3 ↔ ∃ a b : ℕ, a ^ 2 + b ^ 2 = p`. The explanatory Lean proof is Thue's: for p = 4k + 1, x = (2k)! satisfies x² ≡ −1 (mod p) by the library's Wilson's theorem (pairing the factors of (4k)!); with s = ⌊√p⌋, the library's pigeonhole principle applied to (u, v) ↦ u − xv on {0, …, s}² finds a = u − u', b = v − v' with a ≡ xb, so p ∣ a² + b² < 2p and a² + b² = p. The converse checks squares modulo 4. It does not use Mathlib's `Nat.Prime.sq_add_sq` (Gaussian integers). Includes a figure of the pigeonhole step for p = 13.
+- **Why:** Next Level 6 theorem of the roadmap (group 1). Built on the `level-5` branch.
+- **Impact:** No id change. The planned connections were `related` to `infinitely_many_primes_3_mod_4` and `wilson_theorem`; the proof makes `wilson_theorem` a real `uses` (import) and adds `uses: [pigeonhole_principle]` (import); `related: [infinitely_many_primes_3_mod_4]` is kept. `ROADMAP.md` records this. Statement choice: both directions ("if and only if"), stronger than the roadmap's one-direction wording, as in the textbook statement for primes. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Hall's marriage theorem (Level 6)
 
 - **Type:** theorem
