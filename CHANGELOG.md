@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Fermat's Last Theorem as a statement (Level 7)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/diophantine_equations/fermat_last_theorem/` (no `proofs/`); generated pages; `fermat_last_theorem_four/meta.yaml` and `fermat_last_theorem_three/meta.yaml` (their `wanted` line for the general theorem removed, now satisfied) and their generated connections; `ROADMAP.md` (7B intro says the owner approved the five entries; FLT row → statement only; other 7B rows "needs approval" → "planned"; the Fermat chain marked as built); `README.md` (status: 82 proven theorems, Level 7B in progress, 1 of 5 added); `BACKLOG.md` (Level 7B is the current batch)
+- **What:** Added `fermat_last_theorem` with `status: statement_only`: for every natural number n ≥ 3 and all natural numbers a, b, c ≠ 0, aⁿ + bⁿ ≠ cⁿ. It is Mathlib's `FermatLastTheorem` written out (checked to be the same by `Iff.rfl` in a scratch file outside the repository). The README explains the statement with near misses such as 6³ + 8³ = 9³ − 1, why n ≥ 3 and a, b, c ≠ 0 are needed, the history, the route of Wiles's proof through elliptic curves and modularity, and what is formalized (only n = 3 and n = 4, in Mathlib and in this library). It says plainly that there is no proof here. `generalizes: [fermat_last_theorem_three, fermat_last_theorem_four]`.
+- **Why:** First Level 7B entry, approved by the owner. Fermat's Last Theorem was proved by Wiles with Taylor (1994–95), but the proof is not formalized in Lean yet; Mathlib's source says a formalization project is underway.
+- **Impact:** No id change. Nothing `uses` this entry, and validation forbids it. No Lean proof was added, so `check_axioms.py` has nothing new to check. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Support statement-only entries safely
 
 - **Type:** tooling

@@ -127,7 +127,7 @@ Some of these form natural chains. They will be used later to test that the conn
 - **Completeness of the reals (Level 5):** `bolzano_weierstrass` → `extreme_value_theorem`, the fact behind Rolle's theorem and so behind `mean_value_theorem`; `heine_borel` gives the same compactness in topological form. ✅ Built and verified: the extreme value theorem proof imports the library's Bolzano–Weierstrass theorem. `extreme_value_theorem` is *related* to `mean_value_theorem` (the mean value theorem proof takes Rolle's theorem from Mathlib), and `heine_borel` is *related* to `bolzano_weierstrass`: it is proved directly with open covers.
 - **Fixed points (Level 6):** `banach_fixed_point_theorem` → `picard_lindelof`. ✅ Built and verified: the Picard–Lindelöf proof imports the library's Banach fixed-point theorem and applies it to an iterate of the Picard map.
 - **Additive combinatorics (Level 7A):** `szemeredi_regularity_lemma` → `corners_theorem` → `roth_theorem_3ap`. ✅ `corners_theorem` → `roth_theorem_3ap` built and verified: the Roth proof imports the library's corners theorem and applies it to the set of points (t + a, t). The first link is only *related*: the corners proof applies Mathlib's corners theorem, whose triangle removal lemma uses Mathlib's own regularity lemma, so it cannot import the library's `szemeredi_regularity_lemma`.
-- **Fermat (Levels 2 → 7):** `pythagorean_theorem` → `fermat_last_theorem_four` → `fermat_last_theorem_three` → `fermat_last_theorem` (7B).
+- **Fermat (Levels 2 → 7):** `pythagorean_theorem` → `fermat_last_theorem_four` → `fermat_last_theorem_three` → `fermat_last_theorem` (7B). ✅ Built: `fermat_last_theorem` is stated (statement only, not proven) and generalizes the two proven cases `fermat_last_theorem_four` and `fermat_last_theorem_three`; `fermat_last_theorem_four` is *related* to `pythagorean_theorem`.
 
 ## Level 6: Graduate
 
@@ -177,13 +177,13 @@ Each of these has a full proof in Mathlib, so it can be added with a verified pr
 
 ### 7B: Statements only (open, or not yet formalized)
 
-These can be stated precisely in Lean but not proved here: four are open problems, and Fermat's Last Theorem is proved (Wiles, 1995) but the proof is not yet formalized in Lean. They would be added with `status: statement_only`, which `AGENTS.md` allows only when the owner explicitly asks for it. **Not started until the owner approves.**
+These can be stated precisely in Lean but not proved here: four are open problems, and Fermat's Last Theorem is proved (Wiles, 1995) but the proof is not yet formalized in Lean. They are added with `status: statement_only`, which `AGENTS.md` allows only when the owner explicitly asks for it; the owner approved these five. Each entry has a `Statement.lean` checked by Lean, a README explaining what is known, and no proof.
 
 | Problem | Planned id | Areas | Connects to | Status |
 |---|---|---|---|---|
-| Fermat's Last Theorem: xⁿ + yⁿ = zⁿ has no positive integer solutions for n ≥ 3 | `fermat_last_theorem` | `diophantine_equations` | generalizes `fermat_last_theorem_three`, `fermat_last_theorem_four` | needs approval |
-| Riemann hypothesis | `riemann_hypothesis` | `analytic_number_theory` | related `basel_problem`, `dirichlet_primes_in_ap` | needs approval |
-| Goldbach's conjecture: every even number greater than 2 is a sum of two primes | `goldbach_conjecture` | `elementary_number_theory` | | needs approval |
-| Twin prime conjecture: there are infinitely many primes p with p + 2 also prime | `twin_prime_conjecture` | `elementary_number_theory` | related `infinitely_many_primes` | needs approval |
-| Collatz conjecture | `collatz_conjecture` | `elementary_number_theory` | | needs approval |
+| Fermat's Last Theorem: xⁿ + yⁿ = zⁿ has no positive integer solutions for n ≥ 3 | `fermat_last_theorem` | `diophantine_equations` | generalizes `fermat_last_theorem_three`, `fermat_last_theorem_four` | [statement only](theorems/number_theory/diophantine_equations/fermat_last_theorem/) |
+| Riemann hypothesis | `riemann_hypothesis` | `analytic_number_theory` | related `basel_problem`, `dirichlet_primes_in_ap` | planned |
+| Goldbach's conjecture: every even number greater than 2 is a sum of two primes | `goldbach_conjecture` | `elementary_number_theory` | | planned |
+| Twin prime conjecture: there are infinitely many primes p with p + 2 also prime | `twin_prime_conjecture` | `elementary_number_theory` | related `infinitely_many_primes` | planned |
+| Collatz conjecture | `collatz_conjecture` | `elementary_number_theory` | | planned |
 

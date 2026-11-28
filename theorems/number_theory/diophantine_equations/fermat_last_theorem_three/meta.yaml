@@ -31,7 +31,6 @@ relations:
   related: [fermat_last_theorem_four]
 
 wanted:
-  - "Fermat's Last Theorem: xⁿ + yⁿ = zⁿ has no solutions in positive integers for n ≥ 3 (Wiles, 1995)"
   - "The Eisenstein integers ℤ[ω] have unique factorization into primes (they form a Euclidean domain)"
   - "Fermat's Last Theorem for n = 5 (Dirichlet and Legendre, around 1825)"
 

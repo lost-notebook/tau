@@ -65,8 +65,8 @@ The conditions $a, b, c \ne 0$ are needed: $0^4 + 1^4 = 1^4$. The statement is t
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
+- **Generalized by:** [Fermat's Last Theorem](../fermat_last_theorem/README.md)
 - **Related:** [Fermat's Last Theorem for n = 3](../fermat_last_theorem_three/README.md) · [Pythagorean theorem](../../../geometry/euclidean_geometry/pythagorean_theorem/README.md)
-- **Wanted (not in the library yet):** Fermat's Last Theorem: xⁿ + yⁿ = zⁿ has no solutions in positive integers for n ≥ 3 (Wiles, 1995)
 - **Wanted (not in the library yet):** Fermat's right triangle theorem: no right triangle with whole-number sides has an area that is a perfect square
 - **Wanted (not in the library yet):** x⁴ − y⁴ = z² has no solutions in positive integers
 <!-- END GENERATED: connections -->

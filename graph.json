@@ -415,6 +415,17 @@
       ]
     },
     {
+      "id": "fermat_last_theorem",
+      "title": "Fermat's Last Theorem",
+      "level": 7,
+      "categories": [
+        "diophantine_equations"
+      ],
+      "path": "theorems/number_theory/diophantine_equations/fermat_last_theorem",
+      "status": "statement_only",
+      "proofs": []
+    },
+    {
       "id": "fermat_last_theorem_four",
       "title": "Fermat's Last Theorem for n = 4",
       "level": 7,
@@ -1223,6 +1234,16 @@
       "source": "extreme_value_theorem",
       "target": "mean_value_theorem",
       "type": "related"
+    },
+    {
+      "source": "fermat_last_theorem",
+      "target": "fermat_last_theorem_four",
+      "type": "generalizes"
+    },
+    {
+      "source": "fermat_last_theorem",
+      "target": "fermat_last_theorem_three",
+      "type": "generalizes"
     },
     {
       "source": "fermat_last_theorem_four",

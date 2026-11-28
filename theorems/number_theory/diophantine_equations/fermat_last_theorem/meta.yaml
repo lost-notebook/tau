@@ -1,0 +1,46 @@
+id: fermat_last_theorem
+title: Fermat's Last Theorem
+aliases: ["FLT", "Fermat's great theorem", "Wiles's theorem", "Fermat–Wiles theorem", "x^n + y^n = z^n has no solutions for n > 2", "Fermat's conjecture"]
+status: statement_only
+status_note: >-
+  Proved by Andrew Wiles, with Richard Taylor, in 1994–95. That proof is not
+  yet formalized in Lean (a formalization project is underway), so this
+  library states the theorem without proving it.
+
+statement:
+  informal: >-
+    For every whole number n ≥ 3 there are no positive integers a, b and c
+    with aⁿ + bⁿ = cⁿ.
+  lean_reading: >-
+    For every natural number n with 3 ≤ n, and for all natural numbers a, b
+    and c, if a is not 0, b is not 0 and c is not 0, then a^n + b^n is not
+    equal to c^n (computed in the natural numbers).
+
+categories: [diophantine_equations]
+level: 7
+
+relations:
+  uses: []
+  generalizes: [fermat_last_theorem_three, fermat_last_theorem_four]
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "The modularity theorem: every elliptic curve over the rational numbers is modular (Wiles, Taylor–Wiles, Breuil–Conrad–Diamond–Taylor)"
+  - "Ribet's theorem: the elliptic curve that Frey built from a solution of Fermat's equation would not be modular"
+
+mathlib: [FermatLastTheorem, FermatLastTheoremFor, FermatLastTheoremWith, fermatLastTheoremFor_iff_int, FermatLastTheoremFor.mono, fermatLastTheoremThree, fermatLastTheoremFour, not_fermatLastTheoremFor_two]
+
+sources:
+  - url: https://proofwiki.org/wiki/Fermat%27s_Last_Theorem
+    supports: statement (for positive integers a, b, c and n > 2, aⁿ + bⁿ = cⁿ has no solutions), Fermat's marginal note of about 1637, and the proof by Andrew Wiles in 1994 (Annals of Mathematics, volume 141)
+  - url: https://en.wikipedia.org/wiki/Fermat%27s_Last_Theorem
+    supports: statement and history (stated around 1637 in the margin of the Arithmetica; proof released by Wiles in 1994 and published in 1995, with a gap repaired together with Richard Taylor), the route through the Taniyama–Shimura (modularity) conjecture and the link found by Frey, Serre and Ribet, the reduction to n = 4 and odd primes, the cases 3, 5, 7, Lamé's failed factorization approach and Kummer's ideal numbers and regular primes, and the computer-assisted proofs for prime exponents up to four million
+  - url: https://github.com/leanprover-community/mathlib4/blob/master/Mathlib/NumberTheory/FLT/Basic.lean
+    supports: Mathlib's definitions FermatLastTheoremWith, FermatLastTheoremFor and FermatLastTheorem (for all n ≥ 3, no a, b, c ≠ 0 in ℕ with aⁿ + bⁿ = cⁿ), and the note that the proof by Wiles assisted by Taylor (1994) is being formalized in Lean in an ongoing project
+
+review:
+  statement: pending
+  explanation: pending

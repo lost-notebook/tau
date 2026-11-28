@@ -60,8 +60,8 @@ The conditions $a, b, c \ne 0$ are needed: $0^3 + 1^3 = 1^3$. The statement is t
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
+- **Generalized by:** [Fermat's Last Theorem](../fermat_last_theorem/README.md)
 - **Related:** [Fermat's Last Theorem for n = 4](../fermat_last_theorem_four/README.md)
-- **Wanted (not in the library yet):** Fermat's Last Theorem: xⁿ + yⁿ = zⁿ has no solutions in positive integers for n ≥ 3 (Wiles, 1995)
 - **Wanted (not in the library yet):** The Eisenstein integers ℤ[ω] have unique factorization into primes (they form a Euclidean domain)
 - **Wanted (not in the library yet):** Fermat's Last Theorem for n = 5 (Dirichlet and Legendre, around 1825)
 <!-- END GENERATED: connections -->
