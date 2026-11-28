@@ -12,7 +12,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 
 ## Number theory
 
-- [Elementary number theory](elementary_number_theory.md) (10)
+- [Elementary number theory](elementary_number_theory.md) (11)
 - Diophantine equations (0)
 - Analytic number theory (0)
 - Algebraic number theory (0)
@@ -45,7 +45,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 ## Analysis
 
 - [Inequalities](inequalities.md) (3)
-- [Real analysis and calculus](real_analysis.md) (4)
+- [Real analysis and calculus](real_analysis.md) (5)
 - [Sequences and series](sequences_and_series.md) (4)
 - Complex analysis (0)
 - Measure and integration (0)

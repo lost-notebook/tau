@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add e is irrational (Level 4)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/elementary_number_theory/e_irrational/`; generated pages; `theorems/number_theory/elementary_number_theory/sqrt_two_irrational/README.md` (generated connections only); `ROADMAP.md`; `README.md`
+- **What:** Added `e_irrational`: `Irrational (Real.exp 1)`. Mathlib (v4.36.0) has no proof of this, so the Lean proof is a new, explanatory formalization of Fourier's proof: if e = p/q, then q!·(e − S_q), with S_q = ∑_{k≤q} 1/k!, is an integer strictly between 0 and 1. It uses Mathlib's bounds on partial sums of the exponential series (`Real.sum_le_exp_of_nonneg`, `Real.exp_bound`) as building blocks. Includes a diagram of the partial sums.
+- **Why:** Next Level 4 theorem of the roadmap. Built on the separate `level-4` branch while Level 3 is written elsewhere.
+- **Impact:** No id change. Confirms the planned connection: `related: [sqrt_two_irrational]`. The proof README notes one difference from the textbook proof: the tail of the series is bounded with Mathlib's `Real.exp_bound`, giving x ≤ (q + 2)/(q + 1)², instead of the geometric-series bound 1/q. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the harmonic series diverges (Level 4)
 
 - **Type:** theorem

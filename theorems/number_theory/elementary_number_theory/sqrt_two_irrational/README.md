@@ -48,6 +48,7 @@ Read in plain English:
 ## Connections
 
 - **Builds on:** [Euclid's lemma](../euclid_lemma/README.md)
+- **Related:** [e is irrational](../e_irrational/README.md)
 - **Wanted (not in the library yet):** The square root of any prime is irrational
 - **Wanted (not in the library yet):** The square root of a natural number is either a whole number or irrational
 <!-- END GENERATED: connections -->

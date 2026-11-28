@@ -1,0 +1,48 @@
+id: e_irrational
+title: e is irrational
+aliases: ["irrationality of e", "Euler's number is irrational", "e is not a fraction", "Fourier's proof that e is irrational"]
+status: proven
+
+statement:
+  informal: >-
+    Euler's number e = 1 + 1/1! + 1/2! + 1/3! + ⋯ ≈ 2.71828 is irrational: it
+    cannot be written as a fraction p/q of integers.
+  lean_reading: >-
+    The real number Real.exp 1 (the exponential function at 1) is irrational,
+    meaning it is not equal to any rational number.
+
+categories: [elementary_number_theory, real_analysis]
+level: 4
+
+primary_proof: fourier
+proofs:
+  - id: fourier
+    title: Fourier's proof
+    style: explanatory
+    techniques: [contradiction]
+    difficulty: 3
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [sqrt_two_irrational]
+
+wanted:
+  - "e is transcendental (Hermite, 1873)"
+  - "π is irrational"
+  - "e² and every eʳ for rational r ≠ 0 are irrational"
+
+mathlib: [Real.exp_bound, Real.sum_le_exp_of_nonneg, Rat.cast_def, Nat.dvd_factorial, Nat.factorial_dvd_factorial]
+
+sources:
+  - url: https://proofwiki.org/wiki/Euler%27s_Number_is_Irrational
+    supports: statement, and the proof by contradiction that multiplies e = m/n by n!, finds an integer equal to 1/(n + 1) + 1/((n + 1)(n + 2)) + ⋯, and bounds it strictly between 0 and 1 with a geometric series
+  - url: https://en.wikipedia.org/wiki/Proof_that_e_is_irrational
+    supports: statement, Fourier's proof (the scaled gap between e and its b-th partial sum is an integer strictly between 0 and 1), and the history (Euler, 1737)
+
+review:
+  statement: pending
+  explanation: pending

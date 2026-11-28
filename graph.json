@@ -134,6 +134,20 @@
       ]
     },
     {
+      "id": "e_irrational",
+      "title": "e is irrational",
+      "level": 4,
+      "categories": [
+        "elementary_number_theory",
+        "real_analysis"
+      ],
+      "path": "theorems/number_theory/elementary_number_theory/e_irrational",
+      "status": "proven",
+      "proofs": [
+        "fourier"
+      ]
+    },
+    {
       "id": "euclid_lemma",
       "title": "Euclid's lemma",
       "level": 1,
@@ -498,6 +512,11 @@
     {
       "source": "difference_of_squares",
       "target": "square_of_sum",
+      "type": "related"
+    },
+    {
+      "source": "e_irrational",
+      "target": "sqrt_two_irrational",
       "type": "related"
     },
     {
