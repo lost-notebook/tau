@@ -1,0 +1,57 @@
+id: hilbert_nullstellensatz
+title: Hilbert's Nullstellensatz
+aliases: ["Nullstellensatz", "strong Nullstellensatz", "Hilbert's zero theorem", "theorem of zeros", "I(V(J)) = rad J"]
+status: proven
+
+statement:
+  informal: >-
+    Let k be an algebraically closed field and I an ideal of the polynomial
+    ring k[x₁, …, xₙ]. A polynomial f vanishes at every common zero of the
+    polynomials in I if and only if some power of f lies in I; that is, the
+    ideal of polynomials vanishing on the zero set of I is the radical of I.
+  lean_reading: >-
+    For every type k (in the lowest universe) with a field structure that is
+    algebraically closed, every natural number n, every ideal I of the ring
+    MvPolynomial (Fin n) k of polynomials in the n variables x₀, …, xₙ₋₁ with
+    coefficients in k, and every such polynomial f, the following are
+    equivalent: (a) for every point x : Fin n → k (a list of n elements of k)
+    such that every g in I evaluates to 0 at x, f evaluates to 0 at x;
+    (b) there is a natural number m with f^m in I.
+
+categories: [algebraic_geometry, ring_theory]
+level: 6
+
+primary_proof: maximal_ideals
+proofs:
+  - id: maximal_ideals
+    title: Proof with maximal ideals
+    style: mathlib
+    techniques: [direct]
+    difficulty: 4
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [hilbert_basis_theorem, fundamental_theorem_of_algebra]
+
+wanted:
+  - "Weak Nullstellensatz: over an algebraically closed field k, every maximal ideal of k[x₁, …, xₙ] is (x₁ − a₁, …, xₙ − aₙ) for a point a of kⁿ"
+  - "Zariski's lemma: a field that is finitely generated as an algebra over a field k is a finite extension of k"
+  - "The Nullstellensatz gives an order-reversing bijection between algebraic sets in kⁿ and radical ideals of k[x₁, …, xₙ]"
+
+mathlib: [MvPolynomial.vanishingIdeal_zeroLocus_eq_radical, MvPolynomial.eq_vanishingIdeal_singleton_of_isMaximal, MvPolynomial.radical_le_vanishingIdeal_zeroLocus, Ideal.radical_eq_jacobson, MvPolynomial.comp_C_integral_of_surjective_of_isJacobsonRing, IsAlgClosed.lift, MvPolynomial.mem_vanishingIdeal_iff, MvPolynomial.mem_zeroLocus_iff]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Hilbert%27s_Nullstellensatz
+    supports: statement (for an algebraically closed field K and an ideal J of K[X₁, …, Xₙ], the ideal of polynomials vanishing on the zero set V(J) is the radical of J), the weak Nullstellensatz and its proof from Zariski's lemma (every maximal ideal is (X₁ − a₁, …, Xₙ − aₙ)), the radical as the intersection of the maximal ideals containing it (Jacobson rings), the case n = 1 as a restatement of the fundamental theorem of algebra, the correspondence between algebraic sets and radical ideals, and the history (Hilbert 1893, in his second major paper on invariant theory)
+  - url: https://proofwiki.org/wiki/Hilbert%27s_Nullstellensatz
+    supports: statement (for an algebraically closed field k and every ideal J of k[x₁, …, xₙ], the ideal of the zero locus of J equals the radical of J) and a proof that first shows the maximal ideals are the ideals of points and then writes the radical as an intersection of maximal ideals
+  - url: https://mathworld.wolfram.com/HilbertsNullstellensatz.html
+    supports: the equivalent form "if a polynomial vanishes at every common zero of I, then some power of it lies in I", and the weak Nullstellensatz (every proper ideal has a common zero)
+
+review:
+  statement: pending
+  explanation: pending

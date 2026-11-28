@@ -17,3 +17,4 @@ Rings, ideals, modules, commutative algebra.
 | Theorem | Level | Areas | Statement |
 |---|---|---|---|
 | [Chinese remainder theorem](../theorems/number_theory/elementary_number_theory/chinese_remainder_theorem/README.md) | 5 | Elementary number theory, Rings and modules | If m and n are coprime, then for all integers a and b the congruences x ≡ a (mod m) and x ≡ b (mod n) have a common solution x, and the solution is unique modulo mn. |
+| [Hilbert's Nullstellensatz](../theorems/geometry/algebraic_geometry/hilbert_nullstellensatz/README.md) | 6 | Algebraic geometry, Rings and modules | Let k be an algebraically closed field and I an ideal of the polynomial ring k[x₁, …, xₙ]. A polynomial f vanishes at every common zero of the polynomials in I if and only if some power of f lies in I; that is, the ideal of polynomials vanishing on the zero set of I is the radical of I. |

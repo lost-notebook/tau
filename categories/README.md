@@ -23,7 +23,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 - [Polynomials](polynomials.md) (2)
 - [Linear algebra](linear_algebra.md) (2)
 - [Group theory](group_theory.md) (7)
-- [Rings and modules](ring_theory.md) (2)
+- [Rings and modules](ring_theory.md) (3)
 - [Field theory](field_theory.md) (2)
 - Order and lattices (0)
 
@@ -34,7 +34,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 - Coordinate geometry (0)
 - Convex and discrete geometry (0)
 - Differential geometry (0)
-- Algebraic geometry (0)
+- [Algebraic geometry](algebraic_geometry.md) (1)
 
 ## Topology
 

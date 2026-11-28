@@ -455,6 +455,20 @@
       ]
     },
     {
+      "id": "hilbert_nullstellensatz",
+      "title": "Hilbert's Nullstellensatz",
+      "level": 6,
+      "categories": [
+        "algebraic_geometry",
+        "ring_theory"
+      ],
+      "path": "theorems/geometry/algebraic_geometry/hilbert_nullstellensatz",
+      "status": "proven",
+      "proofs": [
+        "maximal_ideals"
+      ]
+    },
+    {
       "id": "infinitely_many_primes",
       "title": "There are infinitely many primes",
       "level": 1,
@@ -931,6 +945,16 @@
     {
       "source": "heine_borel",
       "target": "bolzano_weierstrass",
+      "type": "related"
+    },
+    {
+      "source": "hilbert_nullstellensatz",
+      "target": "fundamental_theorem_of_algebra",
+      "type": "related"
+    },
+    {
+      "source": "hilbert_nullstellensatz",
+      "target": "hilbert_basis_theorem",
       "type": "related"
     },
     {

@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add Hilbert's Nullstellensatz (Level 6)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/geometry/algebraic_geometry/hilbert_nullstellensatz/` (the first theorem under `algebraic_geometry`); generated pages (including the new `categories/algebraic_geometry.md`); `hilbert_basis_theorem/README.md` and `fundamental_theorem_of_algebra/README.md` (generated connections only); `ROADMAP.md` (its row, with the added connection); `README.md`
+- **What:** Added `hilbert_nullstellensatz`: for an algebraically closed field k (in `Type`), n variables, an ideal I of `MvPolynomial (Fin n) k` and a polynomial f, f vanishes at every point x : Fin n → k where all g ∈ I vanish if and only if f^m ∈ I for some m. The README explains the proof with maximal ideals that Mathlib follows: Zariski's lemma, every maximal ideal is the ideal of a point, and the radical is the intersection of the maximal ideals containing I. The Lean proof applies Mathlib's `MvPolynomial.vanishingIdeal_zeroLocus_eq_radical` and unfolds I(V(I)) and √I. Includes a figure of the circle x² + y² = 1 and its tangent x = 1, whose ideal contains y² but not y.
+- **Why:** Next Level 6 theorem of the roadmap (group 1). Built on the `level-5` branch.
+- **Impact:** No id change. Confirms the planned connection `related: [hilbert_basis_theorem]` and adds `related: [fundamental_theorem_of_algebra]` (the one-variable case over ℂ contains it); `ROADMAP.md` records both. Style is `mathlib`, stated at the top of the proof README. Statement choice: the strong Nullstellensatz written out pointwise ("f vanishes on the zero set ⇔ a power of f is in I") rather than with Mathlib's `vanishingIdeal`, `zeroLocus` and `radical`; variables indexed by `Fin n`, coefficients and points in the same algebraically closed field. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Hilbert's basis theorem (Level 6)
 
 - **Type:** theorem

@@ -139,7 +139,7 @@ Graduate algebra, analysis, topology, probability, combinatorics and number theo
 | Fundamental theorem of Galois theory: intermediate fields correspond to subgroups of the Galois group | `fundamental_theorem_of_galois_theory` | `field_theory`, `group_theory` | related `first_isomorphism_theorem` | [done](theorems/algebra/field_theory/fundamental_theorem_of_galois_theory/) |
 | Galois's criterion: if a polynomial is solvable by radicals, its Galois group is solvable | `galois_solvability_criterion` | `field_theory`, `group_theory` | related `quadratic_formula`, `fundamental_theorem_of_galois_theory` | [done](theorems/algebra/field_theory/galois_solvability_criterion/) |
 | Hilbert's basis theorem: polynomials over a Noetherian ring form a Noetherian ring | `hilbert_basis_theorem` | `ring_theory` | [done](theorems/algebra/ring_theory/hilbert_basis_theorem/) |
-| Hilbert's Nullstellensatz | `hilbert_nullstellensatz` | `algebraic_geometry`, `ring_theory` | related `hilbert_basis_theorem` | planned |
+| Hilbert's Nullstellensatz | `hilbert_nullstellensatz` | `algebraic_geometry`, `ring_theory` | related `hilbert_basis_theorem`, `fundamental_theorem_of_algebra` | [done](theorems/geometry/algebraic_geometry/hilbert_nullstellensatz/) |
 | Spectral theorem: a symmetric (self-adjoint) operator has an orthonormal basis of eigenvectors | `spectral_theorem` | `linear_algebra`, `functional_analysis` | related `cayley_hamilton` | planned |
 | Cauchy's integral formula | `cauchy_integral_formula` | `complex_analysis` | | planned |
 | Liouville's theorem: a bounded entire function is constant | `liouville_theorem` | `complex_analysis` | related `fundamental_theorem_of_algebra`, `cauchy_integral_formula` | planned |

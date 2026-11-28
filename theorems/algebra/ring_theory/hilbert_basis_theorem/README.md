@@ -56,6 +56,7 @@ The several-variable version follows by applying the theorem $n$ times, since $R
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
+- **Related:** [Hilbert's Nullstellensatz](../../../geometry/algebraic_geometry/hilbert_nullstellensatz/README.md)
 - **Wanted (not in the library yet):** Hilbert's basis theorem in several variables: R[X₁, …, Xₙ] is Noetherian when R is
 - **Wanted (not in the library yet):** Every finitely generated module over a Noetherian ring is a Noetherian module
 - **Wanted (not in the library yet):** A ring is Noetherian exactly when every increasing chain of ideals stops growing
