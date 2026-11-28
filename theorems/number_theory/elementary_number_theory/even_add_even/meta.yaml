@@ -1,0 +1,45 @@
+id: even_add_even
+title: The sum of two even numbers is even
+aliases: ["even plus even is even", "sum of even integers", "even + even = even"]
+status: proven
+
+statement:
+  informal: >-
+    If m and n are even integers, then m + n is even.
+  lean_reading: >-
+    For all integers m and n: if m is even and n is even, then m + n is even.
+    In Mathlib, "x is even" means there is an integer r with x = r + r.
+
+categories: [elementary_number_theory]
+level: 1
+
+primary_proof: pairing
+proofs:
+  - id: pairing
+    title: Pairing proof
+    style: explanatory
+    techniques: [direct, algebraic_manipulation]
+    difficulty: 1
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "The sum of an even number and an odd number is odd"
+
+mathlib: [Even.add]
+
+sources:
+  - url: https://proofwiki.org/wiki/Sum_of_Even_Integers_is_Even
+    supports: statement (for any finite number of even integers) and proof
+  - url: https://en.wikipedia.org/wiki/Parity_(mathematics)
+    supports: definition of even and odd, and the rule even ± even = even
+
+review:
+  statement: pending
+  explanation: pending

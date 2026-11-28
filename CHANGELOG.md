@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the sum of two even numbers is even (Level 1)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/elementary_number_theory/even_add_even/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** For integers m and n, if both are even then m + n is even. Pairing proof: m = a + a and n = b + b regroup as (a + b) + (a + b). Includes a dot diagram of 6 + 4 = 10 in two equal rows.
+- **Why:** Level 1 of the roadmap, easy to hard.
+- **Impact:** None. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Rename the project from LeanBook to Tau
 
 - **Type:** docs

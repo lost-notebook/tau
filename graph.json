@@ -41,6 +41,19 @@
       ]
     },
     {
+      "id": "even_add_even",
+      "title": "The sum of two even numbers is even",
+      "level": 1,
+      "categories": [
+        "elementary_number_theory"
+      ],
+      "path": "theorems/number_theory/elementary_number_theory/even_add_even",
+      "status": "proven",
+      "proofs": [
+        "pairing"
+      ]
+    },
+    {
       "id": "injective_comp",
       "title": "The composition of one-to-one functions is one-to-one",
       "level": 0,

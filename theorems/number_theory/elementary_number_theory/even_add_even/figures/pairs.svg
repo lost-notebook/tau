@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200" font-family="Helvetica, Arial, sans-serif">
+  <title>The sum of two even numbers is even</title>
+  <desc>Six dots in two rows of three, plus four dots in two rows of two, make ten dots in two rows of five. Both rows stay equal.</desc>
+  <rect width="600" height="200" fill="#ffffff"/>
+  <text x="300" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#000">Even + even: every dot already has a partner</text>
+  <circle cx="60" cy="70" r="9" fill="#7fb3e0" stroke="#000"/>
+  <circle cx="60" cy="98" r="9" fill="#7fb3e0" stroke="#000"/>
+  <circle cx="88" cy="70" r="9" fill="#7fb3e0" stroke="#000"/>
+  <circle cx="88" cy="98" r="9" fill="#7fb3e0" stroke="#000"/>
+  <circle cx="116" cy="70" r="9" fill="#7fb3e0" stroke="#000"/>
+  <circle cx="116" cy="98" r="9" fill="#7fb3e0" stroke="#000"/>
+  <text x="88" y="140" text-anchor="middle" font-size="15" font-weight="normal" fill="#000">6 = 3 + 3</text>
+  <text x="175" y="90" text-anchor="middle" font-size="26" font-weight="normal" fill="#000">+</text>
+  <circle cx="220" cy="70" r="9" fill="#f2b880" stroke="#000"/>
+  <circle cx="220" cy="98" r="9" fill="#f2b880" stroke="#000"/>
+  <circle cx="248" cy="70" r="9" fill="#f2b880" stroke="#000"/>
+  <circle cx="248" cy="98" r="9" fill="#f2b880" stroke="#000"/>
+  <text x="234" y="140" text-anchor="middle" font-size="15" font-weight="normal" fill="#000">4 = 2 + 2</text>
+  <text x="310" y="90" text-anchor="middle" font-size="26" font-weight="normal" fill="#000">=</text>
+  <circle cx="350" cy="70" r="9" fill="#7fb3e0" stroke="#000"/>
+  <circle cx="350" cy="98" r="9" fill="#7fb3e0" stroke="#000"/>
+  <circle cx="378" cy="70" r="9" fill="#7fb3e0" stroke="#000"/>
+  <circle cx="378" cy="98" r="9" fill="#7fb3e0" stroke="#000"/>
+  <circle cx="406" cy="70" r="9" fill="#7fb3e0" stroke="#000"/>
+  <circle cx="406" cy="98" r="9" fill="#7fb3e0" stroke="#000"/>
+  <circle cx="434" cy="70" r="9" fill="#f2b880" stroke="#000"/>
+  <circle cx="434" cy="98" r="9" fill="#f2b880" stroke="#000"/>
+  <circle cx="462" cy="70" r="9" fill="#f2b880" stroke="#000"/>
+  <circle cx="462" cy="98" r="9" fill="#f2b880" stroke="#000"/>
+  <text x="434" y="140" text-anchor="middle" font-size="15" font-weight="normal" fill="#000">10 = 5 + 5</text>
+  <text x="300" y="180" text-anchor="middle" font-size="13" font-weight="normal" fill="#000">Top row and bottom row stay equal, so the sum is still two equal halves.</text>
+</svg>
