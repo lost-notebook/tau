@@ -12,3 +12,4 @@ The proof is mainly a calculation or rearrangement of expressions.
 | [Euclid's lemma](../theorems/number_theory/elementary_number_theory/euclid_lemma/README.md) | [Proof using Bézout's identity](../theorems/number_theory/elementary_number_theory/euclid_lemma/proofs/bezout/README.md) | 1 |
 | [The sum of two even numbers is even](../theorems/number_theory/elementary_number_theory/even_add_even/README.md) | [Pairing proof](../theorems/number_theory/elementary_number_theory/even_add_even/proofs/pairing/README.md) | 1 |
 | [The sum of two odd numbers is even](../theorems/number_theory/elementary_number_theory/odd_add_odd/README.md) | [Pairing proof](../theorems/number_theory/elementary_number_theory/odd_add_odd/proofs/pairing/README.md) | 1 |
+| [Square of a sum](../theorems/algebra/elementary_algebra/square_of_sum/README.md) | [Distributive law proof](../theorems/algebra/elementary_algebra/square_of_sum/proofs/distributive_law/README.md) | 2 |

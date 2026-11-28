@@ -1,0 +1,46 @@
+id: square_of_sum
+title: Square of a sum
+aliases: ["(a + b)^2 = a^2 + 2ab + b^2", "binomial square", "square of a binomial", "first binomial formula"]
+status: proven
+
+statement:
+  informal: >-
+    For all real numbers a and b, (a + b)² = a² + 2ab + b².
+  lean_reading: >-
+    For all real numbers a and b, (a + b) to the power 2 equals a to the power 2,
+    plus 2 times a times b, plus b to the power 2.
+
+categories: [elementary_algebra]
+level: 2
+
+primary_proof: distributive_law
+proofs:
+  - id: distributive_law
+    title: Distributive law proof
+    style: explanatory
+    techniques: [algebraic_manipulation]
+    difficulty: 1
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Square of a difference: (a − b)² = a² − 2ab + b²"
+  - "The binomial theorem: (a + b)ⁿ expanded with binomial coefficients (generalizes this theorem)"
+
+mathlib: [add_sq, add_mul, mul_add]
+
+sources:
+  - url: https://proofwiki.org/wiki/Square_of_Sum
+    supports: statement for real numbers, the proof by the distributive law, and the geometric proof (Euclid, Elements II.4)
+  - url: https://en.wikipedia.org/wiki/Binomial_theorem
+    supports: the expansion (x + y)² = x² + 2xy + y² as the case n = 2, and the picture of a square of side a + b cut into four pieces
+
+review:
+  statement: pending
+  explanation: pending

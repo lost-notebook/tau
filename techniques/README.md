@@ -13,7 +13,7 @@ Every proof, by the method it uses.
 - [Case analysis](case_analysis.md) (3): Split into cases and prove each.
 - [Construction](construction.md) (1): Prove existence by building the object explicitly.
 - Counterexample (0): Disprove a claim with one specific example.
-- [Algebraic manipulation](algebraic_manipulation.md) (4): The proof is mainly a calculation or rearrangement of expressions.
+- [Algebraic manipulation](algebraic_manipulation.md) (5): The proof is mainly a calculation or rearrangement of expressions.
 - Double counting (0): Count the same set in two ways.
 - [Bijection](bijection.md) (1): Match two sets one-to-one to show they have the same size.
 - Pigeonhole principle (0): More objects than boxes forces two objects into one box.

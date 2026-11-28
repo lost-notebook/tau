@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the square of a sum (Level 2)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/algebra/elementary_algebra/square_of_sum/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** For all real numbers a and b, (a + b)^2 = a^2 + 2ab + b^2. The proof multiplies out (a + b)(a + b) with the distributive law, one calc line per step. Includes an area model: a square of side a + b cut into a^2, b^2 and two ab rectangles.
+- **Why:** Level 2 of the roadmap, easy to hard.
+- **Impact:** None. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add fundamental theorem of arithmetic; Level 1 complete
 
 - **Type:** theorem

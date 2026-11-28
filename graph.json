@@ -169,6 +169,19 @@
       "proofs": [
         "lowest_terms"
       ]
+    },
+    {
+      "id": "square_of_sum",
+      "title": "Square of a sum",
+      "level": 2,
+      "categories": [
+        "elementary_algebra"
+      ],
+      "path": "theorems/algebra/elementary_algebra/square_of_sum",
+      "status": "proven",
+      "proofs": [
+        "distributive_law"
+      ]
     }
   ],
   "edges": [

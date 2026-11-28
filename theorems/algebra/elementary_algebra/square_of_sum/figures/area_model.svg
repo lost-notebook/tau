@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Helvetica, Arial, sans-serif">
+  <title>A square of side a + b cut into four pieces</title>
+  <desc>A large square with side a + b is split by one vertical and one horizontal line into four pieces: a square of side a (area a squared), a square of side b (area b squared), and two rectangles with sides a and b (area ab each). Total area: a squared plus 2ab plus b squared.</desc>
+  <rect width="400" height="400" fill="#ffffff"/>
+  <text x="200" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#000">(a + b)² = a² + 2ab + b²</text>
+  <!-- pieces: square starts at (60,60), a = 180, b = 120 -->
+  <rect x="60" y="60" width="180" height="180" fill="#7fb3e0" fill-opacity="0.45" stroke="#000" stroke-width="1.5"/>
+  <rect x="240" y="60" width="120" height="180" fill="#f2b880" fill-opacity="0.55" stroke="#000" stroke-width="1.5"/>
+  <rect x="60" y="240" width="180" height="120" fill="#f2b880" fill-opacity="0.55" stroke="#000" stroke-width="1.5"/>
+  <rect x="240" y="240" width="120" height="120" fill="#7fb3e0" fill-opacity="0.45" stroke="#000" stroke-width="1.5"/>
+  <g font-size="22" text-anchor="middle" fill="#000">
+    <text x="150" y="158">a²</text>
+    <text x="300" y="158">ab</text>
+    <text x="150" y="308">ab</text>
+    <text x="300" y="308">b²</text>
+  </g>
+  <g font-size="17" text-anchor="middle" fill="#000" font-style="italic">
+    <text x="150" y="52">a</text>
+    <text x="300" y="52">b</text>
+    <text x="44" y="156">a</text>
+    <text x="44" y="306">b</text>
+  </g>
+  <text x="200" y="388" text-anchor="middle" font-size="14" fill="#000">The whole square has side a + b</text>
+</svg>
