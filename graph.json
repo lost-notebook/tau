@@ -224,6 +224,19 @@
       ]
     },
     {
+      "id": "pigeonhole_principle",
+      "title": "The pigeonhole principle",
+      "level": 3,
+      "categories": [
+        "enumerative_combinatorics"
+      ],
+      "path": "theorems/combinatorics/enumerative_combinatorics/pigeonhole_principle",
+      "status": "proven",
+      "proofs": [
+        "counting_images"
+      ]
+    },
+    {
       "id": "pythagorean_theorem",
       "title": "Pythagorean theorem",
       "level": 2,

@@ -1,0 +1,50 @@
+id: pigeonhole_principle
+title: The pigeonhole principle
+aliases: ["Dirichlet's box principle", "Dirichlet's drawer principle", "box principle", "drawer principle", "Schubfachprinzip", "more pigeons than holes"]
+status: proven
+
+statement:
+  informal: >-
+    If n objects are put into m boxes and n > m, then at least one box contains
+    at least two objects. Equivalently: a function from a finite set to a
+    smaller finite set sends two different elements to the same element.
+  lean_reading: >-
+    For all types α and β that are finite (Fintype), and every function f from
+    α to β: if the number of elements of β is less than the number of elements
+    of α, then there are elements x and y of α with x ≠ y and f x = f y.
+
+categories: [enumerative_combinatorics]
+level: 3
+
+primary_proof: counting_images
+proofs:
+  - id: counting_images
+    title: Counting the occupied boxes proof
+    style: explanatory
+    techniques: [contradiction, bijection]
+    difficulty: 1
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Generalized pigeonhole principle: if n objects are put into k boxes, some box holds at least ⌈n/k⌉ of them"
+  - "Infinite pigeonhole principle: infinitely many objects in finitely many boxes put infinitely many in one box"
+  - "Dirichlet's approximation theorem (proved with the pigeonhole principle)"
+
+mathlib: [Fintype.exists_ne_map_eq_of_card_lt, Fintype.card_le_of_injective, Finset.card_image_of_injective, Finset.card_le_univ]
+
+sources:
+  - url: https://proofwiki.org/wiki/Dirichlet%27s_Box_Principle/Corollary
+    supports: statement (n objects partitioned into k subsets with 0 < k < n put at least two in one subset), and the names pigeonhole principle and Dirichlet's box principle
+  - url: https://en.wikipedia.org/wiki/Pigeonhole_principle
+    supports: statement, the formulation "there is no injective function from a larger finite set to a smaller one", examples, and history (Leurechon 1622, Dirichlet 1834)
+
+review:
+  statement: pending
+  explanation: pending

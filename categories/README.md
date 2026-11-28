@@ -55,7 +55,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 
 ## Combinatorics
 
-- [Counting](enumerative_combinatorics.md) (3)
+- [Counting](enumerative_combinatorics.md) (4)
 - Graph theory (0)
 - Combinatorial structures (0)
 

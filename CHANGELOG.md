@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the pigeonhole principle (Level 3)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/combinatorics/enumerative_combinatorics/pigeonhole_principle/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** Added `pigeonhole_principle`: for finite types α, β with |β| < |α|, every f : α → β has x ≠ y with f x = f y. The `explanatory` proof is by contradiction: otherwise f is one-to-one, so the set of occupied boxes has |α| elements, yet it is a subset of β. A diagram of five pigeons in four holes; two allowlisted sources.
+- **Why:** Next Level 3 theorem.
+- **Impact:** No id change. Statement choice: the function form (as in Wikipedia's formal version) rather than "n objects in m boxes"; the two are the same thing with f sending each object to its box. No connections (none were planned). Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the binomial theorem (Level 3)
 
 - **Type:** theorem

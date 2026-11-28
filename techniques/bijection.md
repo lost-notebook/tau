@@ -10,3 +10,4 @@ Match two sets one-to-one to show they have the same size.
 |---|---|---|
 | [A set with n elements has 2ⁿ subsets](../theorems/foundations/set_theory/card_powerset/README.md) | [Adding one element proof](../theorems/foundations/set_theory/card_powerset/proofs/add_one_element/README.md) | 0 |
 | [Pascal's rule](../theorems/combinatorics/enumerative_combinatorics/pascal_rule/README.md) | [Splitting by the new element proof](../theorems/combinatorics/enumerative_combinatorics/pascal_rule/proofs/split_by_new_element/README.md) | 3 |
+| [The pigeonhole principle](../theorems/combinatorics/enumerative_combinatorics/pigeonhole_principle/README.md) | [Counting the occupied boxes proof](../theorems/combinatorics/enumerative_combinatorics/pigeonhole_principle/proofs/counting_images/README.md) | 3 |
