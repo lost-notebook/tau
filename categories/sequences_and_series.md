@@ -12,3 +12,4 @@ Convergence, sums of series, summation formulas.
 |---|---|---|---|
 | [Sum of the first n natural numbers](../theorems/analysis/sequences_and_series/sum_first_n_naturals/README.md) | 2 | Sequences and series, Elementary algebra | For every natural number n, 1 + 2 + ⋯ + n = n(n + 1)/2. |
 | [Sum of the first n odd numbers](../theorems/analysis/sequences_and_series/sum_first_n_odds/README.md) | 2 | Sequences and series, Elementary algebra | For every natural number n, the sum of the first n odd numbers is n²: 1 + 3 + 5 + ⋯ + (2n − 1) = n². |
+| [Sum of a geometric series](../theorems/analysis/sequences_and_series/geometric_series_sum/README.md) | 3 | Sequences and series | For every real number r ≠ 1 and every natural number n, 1 + r + r² + ⋯ + r^(n−1) = (rⁿ − 1)/(r − 1). |

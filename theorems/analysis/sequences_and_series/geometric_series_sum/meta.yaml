@@ -1,0 +1,48 @@
+id: geometric_series_sum
+title: Sum of a geometric series
+aliases: ["geometric sum", "finite geometric series", "sum of a geometric progression", "sum of a geometric sequence", "1 + r + r^2 + ... + r^(n-1) = (r^n - 1)/(r - 1)"]
+status: proven
+
+statement:
+  informal: >-
+    For every real number r ≠ 1 and every natural number n,
+    1 + r + r² + ⋯ + r^(n−1) = (rⁿ − 1)/(r − 1).
+  lean_reading: >-
+    For every real number r and every natural number n: if r is not 1, then the
+    sum of r^i over i = 0, 1, ..., n − 1 (the numbers in range n) equals
+    (r^n − 1) divided by (r − 1). For n = 0 the sum is empty, so it is 0.
+
+categories: [sequences_and_series]
+level: 3
+
+primary_proof: telescoping
+proofs:
+  - id: telescoping
+    title: Telescoping proof
+    style: explanatory
+    techniques: [algebraic_manipulation]
+    difficulty: 2
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [sum_first_n_naturals]
+
+wanted:
+  - "Sum of an infinite geometric series: 1 + r + r² + ⋯ = 1/(1 − r) when |r| < 1"
+  - "Factorization xⁿ − yⁿ = (x − y)(xⁿ⁻¹ + xⁿ⁻²y + ⋯ + yⁿ⁻¹)"
+
+mathlib: [geom_sum_eq, geom_sum_mul, Finset.sum_range_sub, Finset.mul_sum]
+
+sources:
+  - url: https://proofwiki.org/wiki/Sum_of_Geometric_Sequence
+    supports: statement (x ≠ 1, the sum of x^j for j = 0 to n − 1 equals (x^n − 1)/(x − 1)), and the proof that multiplies the sum by x − 1 so that the terms cancel
+  - url: https://en.wikipedia.org/wiki/Geometric_series
+    supports: the closed form of the finite sum for r ≠ 1, its derivation by subtracting r times the sum, Zeno's halving paradox, and uses of geometric series
+
+review:
+  statement: pending
+  explanation: pending

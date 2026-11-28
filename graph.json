@@ -145,6 +145,19 @@
       ]
     },
     {
+      "id": "geometric_series_sum",
+      "title": "Sum of a geometric series",
+      "level": 3,
+      "categories": [
+        "sequences_and_series"
+      ],
+      "path": "theorems/analysis/sequences_and_series/geometric_series_sum",
+      "status": "proven",
+      "proofs": [
+        "telescoping"
+      ]
+    },
+    {
       "id": "infinitely_many_primes",
       "title": "There are infinitely many primes",
       "level": 1,
@@ -327,6 +340,11 @@
       "source": "fundamental_theorem_of_arithmetic",
       "target": "exists_prime_factor",
       "type": "uses"
+    },
+    {
+      "source": "geometric_series_sum",
+      "target": "sum_first_n_naturals",
+      "type": "related"
     },
     {
       "source": "infinitely_many_primes",

@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the sum of a geometric series (Level 3)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/analysis/sequences_and_series/geometric_series_sum/`; generated pages; `ROADMAP.md`; `README.md`
+- **What:** Added `geometric_series_sum`: for real r ≠ 1, 1 + r + ⋯ + r^(n−1) = (rⁿ − 1)/(r − 1). Lean statement, an `explanatory` telescoping proof (multiply by r − 1, neighbouring powers cancel, divide), theorem and proof READMEs, a diagram of 1 + 1/2 + 1/4 + 1/8, and two allowlisted sources.
+- **Why:** First theorem of Level 3 on the roadmap.
+- **Impact:** No id change. The statement includes n = 0 (empty sum, both sides 0); r = 1 is excluded because Lean's division by zero would make the right side 0. `related` to `sum_first_n_naturals` as planned. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the Pythagorean theorem; Level 2 complete
 
 - **Type:** theorem

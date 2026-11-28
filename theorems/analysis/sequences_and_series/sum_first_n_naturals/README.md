@@ -62,7 +62,7 @@ Two choices differ from the textbook form, and neither changes the mathematics:
 <!-- BEGIN GENERATED: connections -->
 ## Connections
 
-- **Related:** [Sum of the first n odd numbers](../sum_first_n_odds/README.md)
+- **Related:** [Sum of a geometric series](../geometric_series_sum/README.md) · [Sum of the first n odd numbers](../sum_first_n_odds/README.md)
 - **Wanted (not in the library yet):** Sum of an arithmetic progression: a + (a + d) + ⋯ + (a + nd)
 - **Wanted (not in the library yet):** Sum of the first n squares: 1² + 2² + ⋯ + n² = n(n + 1)(2n + 1)/6
 <!-- END GENERATED: connections -->
