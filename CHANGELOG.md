@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the intermediate value theorem (Level 5)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/analysis/real_analysis/intermediate_value_theorem/`; generated pages (including the new `techniques/epsilon_delta.md`, the first proof with this technique); `ROADMAP.md`; `README.md`
+- **What:** Added `intermediate_value_theorem`: for f : ℝ → ℝ continuous on [a, b] with a ≤ b, and y between f a and f b in either order, there is c ∈ [a, b] with f c = y. The explanatory Lean proof is the least upper bound argument: c = sSup {x ∈ [a, b] | f x ≤ y}, and continuity at c (written with ε and δ) rules out f c > y and f c < y; the other order follows by applying this to −f and −y. It does not use Mathlib's `intermediate_value_Icc`. Includes a graph of a curve crossing the level y, with the set S and its least upper bound c.
+- **Why:** Next Level 5 theorem of the roadmap. Built on the `level-5` branch.
+- **Impact:** No id change; no connections (none were planned, and the proof uses no other Tau theorem). Statement choice: non-strict inequalities and c in the closed interval [a, b], instead of the textbook's strict version with c in (a, b); the README explains why they are equivalent. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Cantor's theorem (Level 5)
 
 - **Type:** theorem

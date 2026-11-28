@@ -371,6 +371,19 @@
       ]
     },
     {
+      "id": "intermediate_value_theorem",
+      "title": "Intermediate value theorem",
+      "level": 5,
+      "categories": [
+        "real_analysis"
+      ],
+      "path": "theorems/analysis/real_analysis/intermediate_value_theorem",
+      "status": "proven",
+      "proofs": [
+        "supremum"
+      ]
+    },
+    {
       "id": "lagrange_theorem",
       "title": "Lagrange's theorem",
       "level": 5,

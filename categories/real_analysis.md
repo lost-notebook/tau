@@ -14,6 +14,7 @@ Limits, continuity, derivatives, integrals of real functions.
 | [Mean value theorem](../theorems/analysis/real_analysis/mean_value_theorem/README.md) | 4 | Real analysis and calculus | Let a < b and let f be a real function that is continuous on the closed interval [a, b] and differentiable on the open interval (a, b). Then there is a point c with a < c < b such that f'(c) = (f(b) − f(a)) / (b − a). |
 | [The derivative of xⁿ is nxⁿ⁻¹](../theorems/analysis/real_analysis/derivative_of_power/README.md) | 4 | Real analysis and calculus | For every natural number n, the function x ↦ xⁿ on the real numbers is differentiable everywhere, and its derivative at x is n·xⁿ⁻¹ (for n = 0 the derivative is 0). |
 | [The product rule for derivatives](../theorems/analysis/real_analysis/product_rule/README.md) | 4 | Real analysis and calculus | If two real functions f and g are differentiable at a point x, then their product f·g is differentiable at x, and (f·g)'(x) = f'(x)·g(x) + f(x)·g'(x). |
+| [Intermediate value theorem](../theorems/analysis/real_analysis/intermediate_value_theorem/README.md) | 5 | Real analysis and calculus | Let a ≤ b and let f be a real function that is continuous on the closed interval [a, b]. If the real number y lies between f(a) and f(b), then f(c) = y for some c with a ≤ c ≤ b. |
 
 ## Also related to this area
 

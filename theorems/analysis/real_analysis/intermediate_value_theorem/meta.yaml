@@ -1,0 +1,53 @@
+id: intermediate_value_theorem
+title: Intermediate value theorem
+aliases: ["IVT", "Bolzano's theorem", "intermediate value property of continuous functions", "Weierstrass intermediate value theorem"]
+status: proven
+
+statement:
+  informal: >-
+    Let a ≤ b and let f be a real function that is continuous on the closed
+    interval [a, b]. If the real number y lies between f(a) and f(b), then
+    f(c) = y for some c with a ≤ c ≤ b.
+  lean_reading: >-
+    For every function f from the real numbers to the real numbers and all real
+    numbers a, b and y: if a ≤ b, f is continuous on the closed interval [a, b]
+    (the set of x with a ≤ x ≤ b), and either f(a) ≤ y ≤ f(b) or
+    f(b) ≤ y ≤ f(a), then there is a real number c with a ≤ c ≤ b and
+    f(c) = y.
+
+categories: [real_analysis]
+level: 5
+
+primary_proof: supremum
+proofs:
+  - id: supremum
+    title: Least upper bound proof
+    style: explanatory
+    techniques: [epsilon_delta, contradiction]
+    difficulty: 3
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Every polynomial of odd degree with real coefficients has a real root"
+  - "A continuous function from [0, 1] to [0, 1] has a fixed point (Brouwer's fixed point theorem in dimension one)"
+  - "The image of an interval under a continuous function is an interval (connectedness form of this theorem)"
+  - "Darboux's theorem: every derivative has the intermediate value property"
+
+mathlib: [intermediate_value_Icc, intermediate_value_Icc', le_csSup, csSup_le, exists_lt_of_lt_csSup, Metric.continuousWithinAt_iff]
+
+sources:
+  - url: https://proofwiki.org/wiki/Intermediate_Value_Theorem
+    supports: statement (f continuous on an interval, k between f(a) and f(b) in either order, then f(c) = k), the name Bolzano's theorem, and the history (Bolzano 1817, a complete proof by Weierstrass)
+  - url: https://en.wikipedia.org/wiki/Intermediate_value_theorem
+    supports: statement for u between f(a) and f(b), the proof with the supremum c of the set of x in [a, b] where f(x) − u ≤ 0 and continuity at c ruling out f(c) < u and f(c) > u, that the theorem rests on the completeness of the real numbers and fails for the rationals (x² = 2), and Bolzano's 1817 proof
+
+review:
+  statement: pending
+  explanation: pending
