@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the strong law of large numbers (Level 6)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/probability_statistics/probability/strong_law_of_large_numbers/` (the first theorem under `probability`); generated pages (including the new `categories/probability.md`); `ROADMAP.md`; `README.md`
+- **What:** Added `strong_law_of_large_numbers`: on a probability space, for real random variables X 0, X 1, … with X 0 integrable, X i and X j independent for all i ≠ j, and every X i identically distributed with X 0, almost surely (X 0 + ⋯ + X (n − 1)) / n → ∫ X 0 dμ. The README explains Etemadi's proof (reduction to nonnegative variables, truncation at level n, Chebyshev's inequality and the Borel–Cantelli lemma along ⌊cᵐ⌋, filling the gaps by monotonicity), with a figure of simulated running averages of die rolls. The Lean proof applies Mathlib's `ProbabilityTheory.strong_law_ae_real`.
+- **Why:** Next Level 6 theorem of the roadmap (group 2). Built on the `level-5` branch.
+- **Impact:** No id change. No planned connections. Style is `mathlib`, stated at the top of the proof README. Statement choice: Etemadi's version with **pairwise** independence, which is what Mathlib proves; it is stronger than the textbook i.i.d. version (mutual independence) and contains it, as the README explains. The statement keeps a probability measure, which Mathlib's theorem does not need. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the Hahn–Banach theorem (Level 6)
 
 - **Type:** theorem

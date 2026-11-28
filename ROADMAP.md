@@ -149,7 +149,7 @@ Graduate algebra, analysis, topology, probability, combinatorics and number theo
 | Tychonoff's theorem: a product of compact spaces is compact | `tychonoff_theorem` | `general_topology` | related `heine_borel` | [done](theorems/topology/general_topology/tychonoff_theorem/) |
 | Hahn–Banach theorem | `hahn_banach_theorem` | `functional_analysis` | | [done](theorems/analysis/functional_analysis/hahn_banach_theorem/) |
 | Picard–Lindelöf theorem: existence and uniqueness of solutions of ODEs | `picard_lindelof` | `differential_equations` | related `banach_fixed_point_theorem` | planned |
-| Strong law of large numbers | `strong_law_of_large_numbers` | `probability` | | planned |
+| Strong law of large numbers | `strong_law_of_large_numbers` | `probability` | | [done](theorems/probability_statistics/probability/strong_law_of_large_numbers/) |
 | Hall's marriage theorem | `hall_marriage_theorem` | `combinatorial_structures`, `graph_theory` | related `pigeonhole_principle` | [done](theorems/combinatorics/combinatorial_structures/hall_marriage_theorem/) |
 | Fermat's theorem on sums of two squares: a prime p ≢ 3 (mod 4) is a sum of two squares | `fermat_two_squares` | `diophantine_equations`, `elementary_number_theory` | uses `wilson_theorem`, `pigeonhole_principle`; related `infinitely_many_primes_3_mod_4` | [done](theorems/number_theory/diophantine_equations/fermat_two_squares/) |
 | Lagrange's four-square theorem: every natural number is a sum of four squares | `lagrange_four_squares` | `diophantine_equations` | related `fermat_two_squares` | [done](theorems/number_theory/diophantine_equations/lagrange_four_squares/) |

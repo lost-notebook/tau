@@ -61,7 +61,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 
 ## Probability and statistics
 
-- Probability (0)
+- [Probability](probability.md) (1)
 - Statistics (0)
 
 ## Applied mathematics and computation

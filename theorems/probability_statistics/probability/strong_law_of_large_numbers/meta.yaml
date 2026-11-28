@@ -1,0 +1,61 @@
+id: strong_law_of_large_numbers
+title: Strong law of large numbers
+aliases: ["SLLN", "Kolmogorov's strong law", "Kolmogorov's law", "Etemadi's strong law of large numbers", "law of large numbers"]
+status: proven
+
+statement:
+  informal: >-
+    Let X₁, X₂, X₃, … be identically distributed real random variables with a
+    finite expected value μ = E[X₁], independent of each other (pairwise
+    independence is enough). Then, with probability 1, the averages
+    (X₁ + ⋯ + Xₙ)/n converge to μ as n tends to infinity.
+  lean_reading: >-
+    For every type Ω with a σ-algebra and every probability measure μ on it,
+    and every sequence X 0, X 1, X 2, … of functions from Ω to the real
+    numbers: if X 0 is integrable with respect to μ, and for all i ≠ j the
+    functions X i and X j are independent with respect to μ (Mathlib's
+    IndepFun), and every X i has the same distribution as X 0 (Mathlib's
+    IdentDistrib, which includes that X i and X 0 are almost everywhere
+    measurable), then for μ-almost every ω, the sequence
+    n ↦ (X 0 ω + ⋯ + X (n − 1) ω) / n tends to the integral of X 0 with
+    respect to μ as n tends to infinity. (For n = 0 the term is 0 / 0, which
+    Lean evaluates to 0; one term does not affect the limit.)
+
+categories: [probability]
+level: 6
+
+primary_proof: etemadi
+proofs:
+  - id: etemadi
+    title: Etemadi's proof with truncation and geometric subsequences
+    style: mathlib
+    techniques: [direct]
+    difficulty: 4
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: []
+
+wanted:
+  - "Weak law of large numbers: the averages of i.i.d. integrable random variables converge in probability to the mean"
+  - "Borel–Cantelli lemma: if the probabilities of events Aₙ have a finite sum, then with probability 1 only finitely many Aₙ occur"
+  - "Chebyshev's inequality: P(|X − E[X]| ≥ t) ≤ Var(X)/t²"
+  - "Central limit theorem"
+
+mathlib: [ProbabilityTheory.strong_law_ae_real, ProbabilityTheory.strong_law_ae, ProbabilityTheory.IndepFun, ProbabilityTheory.IdentDistrib, MeasureTheory.ae_eventually_notMem]
+
+sources:
+  - url: https://en.wikipedia.org/wiki/Law_of_large_numbers
+    supports: statement of the strong law (for i.i.d. integrable random variables, the sample average converges almost surely to the expected value), that mutual independence can be replaced by pairwise independence (Etemadi 1981), that finite variance is not needed, the failure for the Cauchy distribution, the example of coin tossing, and the history (Jacob Bernoulli, Ars Conjectandi 1713, for a binary random variable; Kolmogorov proved the strong law for i.i.d. variables in 1930)
+  - url: https://proofwiki.org/wiki/Strong_Law_of_Large_Numbers
+    supports: statement of the strong law (Kolmogorov's law; under the extra assumption of finite variance), and a proof that reduces to nonnegative variables Xₙ⁺, Xₙ⁻ and controls the averages along the subsequence ⌊(1 + ε)ᵏ⌋ with Chebyshev's inequality and the Borel–Cantelli lemma
+  - url: https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/StrongLaw.html
+    supports: Mathlib's statement (strong_law_ae_real and strong_law_ae, Etemadi's version with pairwise independence) and the outline of Etemadi's proof (reduction to nonnegative variables, truncation Yₙ of Xₙ at n with ∑ P(Xₙ ≠ Yₙ) finite, variance control along n = cᵏ, Cesàro, filling the gaps by monotonicity)
+
+review:
+  statement: pending
+  explanation: pending

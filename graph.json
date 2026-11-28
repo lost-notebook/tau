@@ -853,6 +853,19 @@
       ]
     },
     {
+      "id": "strong_law_of_large_numbers",
+      "title": "Strong law of large numbers",
+      "level": 6,
+      "categories": [
+        "probability"
+      ],
+      "path": "theorems/probability_statistics/probability/strong_law_of_large_numbers",
+      "status": "proven",
+      "proofs": [
+        "etemadi"
+      ]
+    },
+    {
       "id": "sum_first_n_naturals",
       "title": "Sum of the first n natural numbers",
       "level": 2,
