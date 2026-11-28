@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the twin prime conjecture as a statement (Level 7)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/number_theory/elementary_number_theory/twin_prime_conjecture/` (no `proofs/`) with a figure; generated pages; `infinitely_many_primes/README.md` (generated connections only); `ROADMAP.md` (its 7B row); `README.md` (status: 3 of 5 Level 7B problems added); `BACKLOG.md` (added so far)
+- **What:** Added `twin_prime_conjecture` with `status: statement_only`: the set of natural numbers p with p and p + 2 both prime is infinite. The README lists the first twin pairs, explains the form 6k ± 1, has a number-line figure of the twin pairs up to 100, and separates what is known (bounded gaps: Zhang 2013, Maynard, the Polymath bound 246; Brun's theorem; numerical evidence) from the open conjecture. It says plainly that there is no proof here. `related: [infinitely_many_primes]`, whose statement it strengthens.
+- **Why:** Third Level 7B entry, approved by the owner.
+- **Impact:** No id change. Nothing `uses` this entry, and validation forbids it. No Lean proof was added. The status note gives the established bounded-gaps bound, 246; the Prime gap source reports unreviewed 2026 claims of smaller bounds, mentioned in the README as claims only. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add Goldbach's conjecture as a statement (Level 7)
 
 - **Type:** theorem

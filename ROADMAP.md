@@ -184,6 +184,6 @@ These can be stated precisely in Lean but not proved here: four are open problem
 | Fermat's Last Theorem: xⁿ + yⁿ = zⁿ has no positive integer solutions for n ≥ 3 | `fermat_last_theorem` | `diophantine_equations` | generalizes `fermat_last_theorem_three`, `fermat_last_theorem_four` | [statement only](theorems/number_theory/diophantine_equations/fermat_last_theorem/) |
 | Riemann hypothesis | `riemann_hypothesis` | `analytic_number_theory` | related `basel_problem`, `dirichlet_primes_in_ap` | planned |
 | Goldbach's conjecture: every even number greater than 2 is a sum of two primes | `goldbach_conjecture` | `elementary_number_theory` | | [statement only](theorems/number_theory/elementary_number_theory/goldbach_conjecture/) |
-| Twin prime conjecture: there are infinitely many primes p with p + 2 also prime | `twin_prime_conjecture` | `elementary_number_theory` | related `infinitely_many_primes` | planned |
+| Twin prime conjecture: there are infinitely many primes p with p + 2 also prime | `twin_prime_conjecture` | `elementary_number_theory` | related `infinitely_many_primes` | [statement only](theorems/number_theory/elementary_number_theory/twin_prime_conjecture/) |
 | Collatz conjecture | `collatz_conjecture` | `elementary_number_theory` | | planned |
 

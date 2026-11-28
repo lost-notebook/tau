@@ -1,0 +1,45 @@
+id: twin_prime_conjecture
+title: Twin prime conjecture
+aliases: ["twin primes conjecture", "infinitely many twin primes", "de Polignac's conjecture for gap 2", "Landau's second problem"]
+status: statement_only
+status_note: >-
+  Open problem. It is known that some gap between consecutive primes of at
+  most 246 occurs infinitely often (Zhang, Maynard, Polymath, 2013–2014),
+  but not that the gap 2 does.
+
+statement:
+  informal: >-
+    There are infinitely many prime numbers p such that p + 2 is also prime.
+  lean_reading: >-
+    The set of natural numbers p such that p is prime and p + 2 is prime is
+    an infinite set.
+
+categories: [elementary_number_theory]
+level: 7
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [infinitely_many_primes]
+
+wanted:
+  - "Brun's theorem: the sum of the reciprocals of the twin primes converges (1915)"
+  - "Zhang's theorem on bounded gaps between primes: some gap below 70 million occurs between infinitely many pairs of primes (2013)"
+  - "Polignac's conjecture: for every even k there are infinitely many pairs of consecutive primes that differ by k"
+
+mathlib: [Nat.Prime, Set.Infinite, Nat.infinite_setOfPred_prime]
+
+sources:
+  - url: https://proofwiki.org/wiki/Twin_Prime_Conjecture
+    supports: statement (there are infinitely many pairs of primes that differ by 2), as Landau's second problem and part of Hilbert's eighth problem
+  - url: https://en.wikipedia.org/wiki/Twin_prime
+    supports: definition of twin primes and the first pairs (3, 5), (5, 7), (11, 13), …, every pair after (3, 5) has the form (6n − 1, 6n + 1), the conjecture as an open problem, Brun's theorem (1915), Polignac's conjecture (1849), Zhang's 2013 result with a gap below 70 million, its improvement to 246 by the Polymath project and Maynard, and the Hardy–Littlewood conjecture with the numerical evidence up to 4.35 × 10¹⁵
+  - url: https://en.wikipedia.org/wiki/Prime_gap
+    supports: the bounded-gaps results (Goldston–Pintz–Yıldırım 2005, Zhang 2013 with 70 million, Polymath 4680, Maynard 600, Polymath 246), and that later claimed improvements made in 2026 had not been peer-reviewed as of September 2026, leaving the established bound at 246
+
+review:
+  statement: pending
+  explanation: pending

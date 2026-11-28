@@ -12,4 +12,4 @@ The 9 theorems in the Level 7A table of [`ROADMAP.md`](ROADMAP.md), all now in t
 
 ## Current batch: Level 7B (statements only)
 
-The 5 statement-only problems in the Level 7B table of [`ROADMAP.md`](ROADMAP.md), approved by the owner: `fermat_last_theorem`, `riemann_hypothesis`, `goldbach_conjecture`, `twin_prime_conjecture`, `collatz_conjecture`. Each gets a precise `Statement.lean`, a README with what is known, and no proof (`status: statement_only`). Added so far: `fermat_last_theorem`, `goldbach_conjecture`.
+The 5 statement-only problems in the Level 7B table of [`ROADMAP.md`](ROADMAP.md), approved by the owner: `fermat_last_theorem`, `riemann_hypothesis`, `goldbach_conjecture`, `twin_prime_conjecture`, `collatz_conjecture`. Each gets a precise `Statement.lean`, a README with what is known, and no proof (`status: statement_only`). Added so far: `fermat_last_theorem`, `goldbach_conjecture`, `twin_prime_conjecture`.

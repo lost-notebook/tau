@@ -27,6 +27,7 @@ Divisibility, primes, GCD, congruences, irrationality.
 | [There are infinitely many primes of the form 4k + 3](../theorems/number_theory/elementary_number_theory/infinitely_many_primes_3_mod_4/README.md) | 5 | Elementary number theory | There are infinitely many prime numbers p that leave remainder 3 when divided by 4, that is, primes of the form 4k + 3. |
 | [Wilson's theorem](../theorems/number_theory/elementary_number_theory/wilson_theorem/README.md) | 5 | Elementary number theory | For every prime p, (p − 1)! ≡ −1 (mod p): the product 1 · 2 ⋯ (p − 1) is one less than a multiple of p. |
 | [Goldbach's conjecture](../theorems/number_theory/elementary_number_theory/goldbach_conjecture/README.md) *(statement only, not proven)* | 7 | Elementary number theory | Every even whole number greater than 2 is the sum of two prime numbers. |
+| [Twin prime conjecture](../theorems/number_theory/elementary_number_theory/twin_prime_conjecture/README.md) *(statement only, not proven)* | 7 | Elementary number theory | There are infinitely many prime numbers p such that p + 2 is also prime. |
 
 ## Also related to this area
 

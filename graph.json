@@ -1089,6 +1089,17 @@
       ]
     },
     {
+      "id": "twin_prime_conjecture",
+      "title": "Twin prime conjecture",
+      "level": 7,
+      "categories": [
+        "elementary_number_theory"
+      ],
+      "path": "theorems/number_theory/elementary_number_theory/twin_prime_conjecture",
+      "status": "statement_only",
+      "proofs": []
+    },
+    {
       "id": "tychonoff_theorem",
       "title": "Tychonoff's theorem",
       "level": 6,
@@ -1464,6 +1475,11 @@
     {
       "source": "sylow_theorems",
       "target": "lagrange_theorem",
+      "type": "related"
+    },
+    {
+      "source": "twin_prime_conjecture",
+      "target": "infinitely_many_primes",
       "type": "related"
     },
     {

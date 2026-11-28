@@ -56,7 +56,7 @@ Mathlib defines "infinite" as "not finite". The proof uses a convenient equivale
 
 - **Builds on:** [Every number greater than 1 has a prime factor](../exists_prime_factor/README.md)
 - **Generalized by:** [Dirichlet's theorem on primes in arithmetic progressions](../../analytic_number_theory/dirichlet_primes_in_ap/README.md)
-- **Related:** [There are infinitely many primes of the form 4k + 3](../infinitely_many_primes_3_mod_4/README.md)
+- **Related:** [There are infinitely many primes of the form 4k + 3](../infinitely_many_primes_3_mod_4/README.md) · [Twin prime conjecture](../twin_prime_conjecture/README.md)
 <!-- END GENERATED: connections -->
 
 ## Sources
