@@ -30,7 +30,7 @@ Every theorem, by subject. A theorem appears under each of its areas.
 ## Geometry
 
 - [Euclidean geometry](euclidean_geometry.md) (2)
-- Trigonometry (0)
+- [Trigonometry](trigonometry.md) (1)
 - Coordinate geometry (0)
 - Convex and discrete geometry (0)
 - Differential geometry (0)

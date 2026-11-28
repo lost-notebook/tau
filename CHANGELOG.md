@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-28: Add the Pythagorean identity sin²x + cos²x = 1 (Level 3)
+
+- **Type:** theorem
+- **Changed:** new folder `theorems/geometry/trigonometry/pythagorean_identity/`; generated pages (including the connections section of `pythagorean_theorem`); `ROADMAP.md`; `README.md`
+- **What:** Added `pythagorean_identity`: for every real x, sin² x + cos² x = 1. The theorem README explains it with the unit circle and the Pythagorean theorem (with a diagram); the `explanatory` Lean proof uses the algebraic argument cos 0 = cos(x − x) = cos x · cos x + sin x · sin x (`Real.cos_sub`). Two allowlisted sources.
+- **Why:** Next Level 3 theorem; first theorem in the `trigonometry` area.
+- **Impact:** No id change. The READMEs say plainly that Mathlib defines sine and cosine by power series (through the complex exponential), not by the unit circle, so the Lean proof is not the circle picture; they also note that `Real.cos_sub` is proved from the exponential's addition rule and does not depend on this identity. `related` to `pythagorean_theorem` as planned. Awaits maintainer review.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the pigeonhole principle (Level 3)
 
 - **Type:** theorem

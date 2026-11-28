@@ -237,6 +237,19 @@
       ]
     },
     {
+      "id": "pythagorean_identity",
+      "title": "The Pythagorean identity",
+      "level": 3,
+      "categories": [
+        "trigonometry"
+      ],
+      "path": "theorems/geometry/trigonometry/pythagorean_identity",
+      "status": "proven",
+      "proofs": [
+        "cosine_of_difference"
+      ]
+    },
+    {
       "id": "pythagorean_theorem",
       "title": "Pythagorean theorem",
       "level": 2,
@@ -409,6 +422,11 @@
     {
       "source": "pascal_rule",
       "target": "card_powerset",
+      "type": "related"
+    },
+    {
+      "source": "pythagorean_identity",
+      "target": "pythagorean_theorem",
       "type": "related"
     },
     {

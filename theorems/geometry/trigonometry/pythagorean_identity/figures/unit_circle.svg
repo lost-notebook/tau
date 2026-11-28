@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 420" width="460" height="420" font-family="Helvetica, Arial, sans-serif">
+  <title>The unit circle and the point (cos x, sin x)</title>
+  <desc>A circle of radius 1 centred at the origin O. The point P on the circle at angle x from the positive horizontal axis has coordinates (cos x, sin x). Dropping a vertical line from P to the horizontal axis makes a right triangle, shaded blue, with horizontal leg cos x, vertical leg sin x and hypotenuse 1. The Pythagorean theorem in this triangle gives cos² x + sin² x = 1.</desc>
+  <rect width="460" height="420" fill="#ffffff"/>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker></defs>
+  <text x="230.0" y="30.0" text-anchor="middle" font-size="18" fill="#000" font-weight="bold">sin² x + cos² x = 1</text>
+  <line x1="30.0" y1="230.0" x2="400.0" y2="230.0" stroke="#000" stroke-width="1.3" marker-end="url(#ar)"/>
+  <line x1="200.0" y1="385.0" x2="200.0" y2="55.0" stroke="#000" stroke-width="1.3" marker-end="url(#ar)"/>
+  <circle cx="200" cy="230" r="150" fill="none" stroke="#000" stroke-width="1.6"/>
+  <polygon points="200,230 292.3,230 292.3,111.8" fill="#7fb3e0" fill-opacity="0.35" stroke="none"/>
+  <line x1="200.0" y1="230.0" x2="292.3" y2="230.0" stroke="#3a7fc0" stroke-width="3.5"/>
+  <line x1="292.3" y1="230.0" x2="292.3" y2="111.8" stroke="#d9822b" stroke-width="3.5"/>
+  <line x1="200.0" y1="230.0" x2="292.3" y2="111.8" stroke="#000" stroke-width="2.2"/>
+  <path d="M280.3,230 L280.3,218 L292.3,218" fill="none" stroke="#000" stroke-width="1.2"/>
+  <path d="M238,230 A38,38 0 0 0 223.4,200.1" fill="none" stroke="#000" stroke-width="1.4"/>
+  <text x="250.0" y="216.0" text-anchor="middle" font-size="16" fill="#000" font-weight="normal" font-style="italic">x</text>
+  <circle cx="292.3" cy="111.8" r="4.5" fill="#000"/>
+  <text x="304.3" y="101.8" text-anchor="start" font-size="15" fill="#000" font-weight="normal">P = (cos x, sin x)</text>
+  <text x="246.2" y="254.0" text-anchor="middle" font-size="15" fill="#3a7fc0" font-weight="bold">cos x</text>
+  <text x="300.3" y="208.0" text-anchor="start" font-size="15" fill="#d9822b" font-weight="bold">sin x</text>
+  <text x="230.2" y="164.9" text-anchor="middle" font-size="16" fill="#000" font-weight="bold">1</text>
+  <text x="188.0" y="250.0" text-anchor="middle" font-size="15" fill="#000" font-weight="normal">O</text>
+  <text x="360.0" y="250.0" text-anchor="middle" font-size="14" fill="#000" font-weight="normal">1</text>
+  <text x="230.0" y="410.0" text-anchor="middle" font-size="15" fill="#000" font-weight="normal">Pythagoras in the shaded triangle: cos² x + sin² x = 1²</text>
+</svg>

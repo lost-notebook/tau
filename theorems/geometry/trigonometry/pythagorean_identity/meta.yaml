@@ -1,0 +1,48 @@
+id: pythagorean_identity
+title: The Pythagorean identity
+aliases: ["sin²x + cos²x = 1", "Pythagorean trigonometric identity", "sum of squares of sine and cosine", "sin^2 + cos^2 = 1"]
+status: proven
+
+statement:
+  informal: >-
+    For every real number x (an angle in radians), sin² x + cos² x = 1.
+  lean_reading: >-
+    For every real number x, the square of Real.sin x plus the square of
+    Real.cos x equals 1. Real.sin and Real.cos are Mathlib's sine and cosine
+    functions on the real numbers, with x measured in radians.
+
+categories: [trigonometry]
+level: 3
+
+primary_proof: cosine_of_difference
+proofs:
+  - id: cosine_of_difference
+    title: Cosine of a difference proof
+    style: explanatory
+    techniques: [direct, algebraic_manipulation]
+    difficulty: 1
+
+relations:
+  uses: []
+  generalizes: []
+  special_case_of: []
+  converse_of: []
+  equivalent_to: []
+  related: [pythagorean_theorem]
+
+wanted:
+  - "Angle addition formulas: sin(x + y) = sin x cos y + cos x sin y and cos(x + y) = cos x cos y − sin x sin y"
+  - "Double angle formulas: sin 2x = 2 sin x cos x and cos 2x = cos² x − sin² x"
+  - "1 + tan² x = sec² x (when cos x ≠ 0)"
+
+mathlib: [Real.sin_sq_add_cos_sq, Real.cos_sub, Real.cos_zero]
+
+sources:
+  - url: https://proofwiki.org/wiki/Sum_of_Squares_of_Sine_and_Cosine
+    supports: statement, the algebraic proof from cos 0 = cos(x − x) and the formula for the cosine of a sum, and the unit circle proof
+  - url: https://en.wikipedia.org/wiki/Pythagorean_trigonometric_identity
+    supports: statement, its link to the Pythagorean theorem through right triangles and the unit circle, and the definition of sine and cosine by power series
+
+review:
+  statement: pending
+  explanation: pending
