@@ -1,7 +1,7 @@
 name = "tau"
 defaultTargets = ["Tau"]
 license = "Apache-2.0"  # code only; content is CC BY 4.0 (see README.md)
-licenseFiles = ["LICENSE"]
+licenseFiles = ["LICENSE", "NOTICE"]
 
 [leanOptions]
 autoImplicit = false

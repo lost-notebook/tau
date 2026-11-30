@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-30: Name Ash310u as creator and copyright holder
+
+- **Type:** docs
+- **Changed:** new `NOTICE`; `README.md` (copyright line, credit example, key files), `lakefile.toml` (`NOTICE` added to the licence files)
+- **What:** The copyright notice now reads "Ash310u and the Tau contributors" instead of only "the Tau contributors", and names Ash310u as Tau's creator and maintainer. `NOTICE` also gives the contact email already public in the git history. Contributors keep the copyright in their own contributions.
+- **Why:** The owner asked to be named. The earlier notice, added the same day, didn't name them. Apache-2.0 requires redistributed versions to keep the applicable notices from `NOTICE`, and CC BY 4.0 requires credit to the named creators.
+- **Impact:** Anyone who reuses Tau must now credit Ash310u as each licence requires. The licences and what they cover are unchanged.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-30: Add licences: Apache-2.0 for code, CC BY 4.0 for content
 
 - **Type:** docs

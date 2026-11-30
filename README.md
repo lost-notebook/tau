@@ -26,10 +26,13 @@ Contributions are made with an AI coding agent (Claude Code, Codex, …). Clone 
 | [`BACKLOG.md`](BACKLOG.md) | Theorems planned next |
 | [`CHANGELOG.md`](CHANGELOG.md) | Every change, with what and why |
 | [`LICENSE`](LICENSE), [`LICENSE-CONTENT`](LICENSE-CONTENT) | The two licences, explained below |
+| [`NOTICE`](NOTICE) | Copyright, creator and contact details |
 
 ## Licence
 
-Copyright 2026 the Tau contributors. Tau contains both code and written content, so it uses two licences:
+Copyright 2026 [Ash310u](https://github.com/Ash310u) and the Tau contributors. Tau was created and is maintained by Ash310u; contributors keep the copyright in their own contributions. The full notice is in [`NOTICE`](NOTICE).
+
+Tau contains both code and written content, so it uses two licences:
 
 | What | Licence |
 |---|---|
@@ -38,6 +41,6 @@ Copyright 2026 the Tau contributors. Tau contains both code and written content,
 
 The same split applies inside `templates/`. Both licences allow sharing, changes and commercial use, as long as you follow their terms. The licence texts themselves are not covered by this split.
 
-To credit Tau when you reuse its content, for example: *"From [Tau](https://github.com/lost-notebook/tau) by the Tau contributors, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."* Link to the theorem's page if you can, and say if you changed anything.
+To credit Tau when you reuse its content, for example: *"From [Tau](https://github.com/lost-notebook/tau) by Ash310u and the Tau contributors, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."* Link to the theorem's page if you can, and say if you changed anything.
 
 Neither licence covers the mathematical facts themselves, marked quotations, or the websites Tau cites. Mathlib and the other dependencies are downloaded separately and keep their own licences.
