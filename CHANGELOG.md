@@ -2,6 +2,15 @@
 
 Every change to Tau, newest first. Format and rules: [`AGENTS.md` → Recording changes](AGENTS.md#recording-changes).
 
+## 2026-11-30: Add licences: Apache-2.0 for code, CC BY 4.0 for content
+
+- **Type:** docs
+- **Changed:** new `LICENSE` and `LICENSE-CONTENT`; `README.md`, `CONTRIBUTING.md`, `PLAN.md` (new decision D12, licence removed from the open decisions, Phase 1 item ticked), `lakefile.toml` (licence metadata)
+- **What:** Added the official, unmodified texts of Apache-2.0 (`LICENSE`) and CC BY 4.0 (`LICENSE-CONTENT`). The README says what each one covers and how to credit Tau. `CONTRIBUTING.md` says contributions are made under the same licences, and that text or images from CC BY-SA sources must not be copied or adapted. `lakefile.toml` declares Apache-2.0 for the Lean package.
+- **Why:** The owner asked for licences that suit this kind of repository. Without one, others had no clear permission to reuse Tau. Code and written content need different licences: Apache-2.0 matches Mathlib, and CC BY 4.0 allows open reuse, including in datasets, with credit. CC BY-SA was the alternative for content, but its share-alike condition would restrict reuse of adapted content. This was already the preferred option in `PLAN.md`.
+- **Impact:** Applies to the whole repository. No theorem, proof or metadata changes. Future contributions are made under these terms.
+- **By:** Owner, via Claude Code
+
 ## 2026-11-28: Add the Riemann hypothesis as a statement (Level 7); Level 7 complete
 
 - **Type:** theorem

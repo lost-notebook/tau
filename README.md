@@ -25,3 +25,19 @@ Contributions are made with an AI coding agent (Claude Code, Codex, …). Clone 
 | [`ROADMAP.md`](ROADMAP.md) | Every topic and theorem planned, easy to hard, by level |
 | [`BACKLOG.md`](BACKLOG.md) | Theorems planned next |
 | [`CHANGELOG.md`](CHANGELOG.md) | Every change, with what and why |
+| [`LICENSE`](LICENSE), [`LICENSE-CONTENT`](LICENSE-CONTENT) | The two licences, explained below |
+
+## Licence
+
+Copyright 2026 the Tau contributors. Tau contains both code and written content, so it uses two licences:
+
+| What | Licence |
+|---|---|
+| **Code:** Lean files (`*.lean`), `scripts/`, build and CI configuration (`lakefile.toml`, `lake-manifest.json`, `lean-toolchain`, `.github/`, `.gitignore`), and Lean or other code shown in the explanations | [Apache License 2.0](LICENSE), the same as Mathlib |
+| **Content:** everything else, including explanations and docs (`*.md`), diagrams (`*.svg`), theorem metadata (`meta.yaml`), `taxonomy.yaml`, `sources.yaml` and the generated pages and `graph.json` | [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CONTENT) |
+
+The same split applies inside `templates/`. Both licences allow sharing, changes and commercial use, as long as you follow their terms. The licence texts themselves are not covered by this split.
+
+To credit Tau when you reuse its content, for example: *"From [Tau](https://github.com/lost-notebook/tau) by the Tau contributors, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."* Link to the theorem's page if you can, and say if you changed anything.
+
+Neither licence covers the mathematical facts themselves, marked quotations, or the websites Tau cites. Mathlib and the other dependencies are downloaded separately and keep their own licences.

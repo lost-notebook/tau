@@ -17,3 +17,9 @@ You don't need to know Lean to contribute, but your AI agent does the Lean work 
 - **Report errors** by opening an issue.
 - **Request theorems** by adding them to [`BACKLOG.md`](BACKLOG.md) or opening an issue.
 - **Propose taxonomy changes** following [`docs/categorization.md`](docs/categorization.md#6-changing-the-taxonomy).
+
+## Licence of contributions
+
+By submitting a contribution, you agree to license it under Tau's licences: code under [Apache-2.0](LICENSE), everything else under [CC BY 4.0](LICENSE-CONTENT). [`README.md`](README.md#licence) lists what each one covers. You keep the copyright in your work.
+
+Only submit work you have the right to license this way. Write explanations in your own words and draw your own diagrams. In particular, don't copy or adapt text or images from Wikipedia or ProofWiki: their CC BY-SA licences don't allow adapted material to be released under CC BY. Cite them as sources instead. This applies to your agent's output too.

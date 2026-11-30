@@ -40,6 +40,7 @@ Existing Lean datasets (Mathlib, Lean Workbook, miniF2F, PutnamBench, Compfiles,
 | D9 | **`uses` relations are checked against Lean imports.** | Dependencies become verified facts, not claims. |
 | D10 | **CI is the enforcement; `AGENTS.md` is guidance.** | We can't control contributors' agents, only what gets merged. |
 | D11 | **Explanations are original writing.** Sources are cited, never copied. | Licensing, and quality. |
+| D12 | **Two licences: Apache-2.0 for code, CC BY 4.0 for content.** | Apache-2.0 matches Mathlib. CC BY 4.0 lets people, websites and datasets reuse the content, with credit. |
 
 ## Repository layout (target)
 
@@ -118,7 +119,7 @@ Only maintainers may change `review` fields.
 - [x] Check that `uses` relations match Lean imports (part of `validate.py`)
 - [x] GitHub Actions CI running all of the above on every pull request (written; first run happens on push)
 - [x] Git repository + GitHub remote
-- [ ] Licence decision (see open decisions)
+- [x] Licence decision (see D12)
 - [x] One end-to-end example theorem, to test the whole pipeline (done with the four Level 0 theorems)
 
 ### Phase 2: Choose the starting list
@@ -148,7 +149,6 @@ Only maintainers may change `review` fields.
 
 | Topic | Options | Leaning |
 |---|---|---|
-| Licence | Content CC BY 4.0 or CC BY-SA 4.0; Lean code Apache-2.0 (same as Mathlib) | CC BY 4.0 + Apache-2.0 |
 | Policy when Mathlib already proves the theorem | Allow a one-line `mathlib` proof only alongside an `explanatory` proof, or allow it alone | Allow it alone, but mark it, and prefer an explanatory proof |
 | Who are the maintainers | Just the owner at first | Owner |
 | Website stack | Decide in Phase 5 | — |
